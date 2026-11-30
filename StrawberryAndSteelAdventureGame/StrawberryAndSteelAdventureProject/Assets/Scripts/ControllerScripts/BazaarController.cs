@@ -1,8 +1,10 @@
 
 using System;
+using System.Collections;
 using System.Collections.Generic;
 using System.Globalization;
 using System.Linq;
+using System.Text;
 using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
@@ -21,8 +23,13 @@ public class BazaarController : MonoBehaviour
     [Tooltip("ItemTypeId values excluded from the bazaar.")]
     [SerializeField] private int[] excludedItemTypeIds;
 
+    private const string FallbackSpritePath =
+        "Items/NotFound/NotAvailable";
+
     private int coinItemId;
     private int diamondItemId;
+
+    private bool isOpening;
 
     private class BazaarCandidate
     {
@@ -31,6 +38,7 @@ public class BazaarController : MonoBehaviour
     }
 
     private PlayerMarket currentMarket;
+    private Button closeButtonComponent;
 
     public event Action<int> OnBuyRequested;
 
@@ -53,6 +61,32 @@ public class BazaarController : MonoBehaviour
             Debug.LogWarning("[Bazaar] Button component not found on this GameObject.");
         }
 
+        if (bazaarPanelCloseButton != null)
+        {
+            closeButtonComponent =
+                bazaarPanelCloseButton.GetComponent<Button>();
+
+            if (closeButtonComponent == null)
+            {
+                closeButtonComponent =
+                    bazaarPanelCloseButton.GetComponentInChildren<Button>(true);
+            }
+
+            if (closeButtonComponent != null)
+            {
+                closeButtonComponent.onClick.AddListener(CloseBazaar);
+                Debug.Log("[Bazaar] Close button listener assigned.");
+            }
+            else
+            {
+                Debug.LogError("[Bazaar] Button component not found on close button object!");
+            }
+        }
+        else
+        {
+            Debug.LogWarning("[Bazaar] Close button reference is NULL.");
+        }
+
         if (bazaarPanelController != null)
         {
             bazaarPanelController.OnBuyRequested += HandleBuyRequested;
@@ -72,6 +106,9 @@ public class BazaarController : MonoBehaviour
 
         if (button != null)
             button.onClick.RemoveListener(OpenBazaar);
+
+        if (closeButtonComponent != null)
+            closeButtonComponent.onClick.RemoveListener(CloseBazaar);
 
         if (bazaarPanelController != null)
             bazaarPanelController.OnBuyRequested -= HandleBuyRequested;
@@ -115,20 +152,56 @@ public class BazaarController : MonoBehaviour
 
     public void OpenBazaar()
     {
-        Debug.Log("[Bazaar] OpenBazaar started.");
+        Debug.Log("[Bazaar] OpenBazaar requested.");
 
-        int playerId = Bootstrapper.GameSession.CurrentPlayerId;
-
-        Debug.Log("[Bazaar] Current Player ID: " + playerId);
-
-        if (playerId <= 0)
+        if (isOpening)
         {
-            Debug.LogError("[Bazaar] Valid player not found.");
+            Debug.Log("[Bazaar] Opening is already in progress. Request ignored.");
             return;
         }
 
+        isOpening = true;
+
+        if (bazaarPanel != null)
+        {
+            bazaarPanel.SetActive(true);
+        }
+        else
+        {
+            Debug.LogError("[Bazaar] Bazaar panel reference is NULL!");
+        }
+
+        if (bazaarPanelCloseButton != null)
+        {
+            bazaarPanelCloseButton.SetActive(true);
+        }
+        else
+        {
+            Debug.LogWarning("[Bazaar] Close button reference is NULL.");
+        }
+
+        StartCoroutine(OpenBazaarRoutine());
+    }
+
+    private IEnumerator OpenBazaarRoutine()
+    {
+        yield return null;
+
         try
         {
+            if (Bootstrapper == null)
+                throw new InvalidOperationException("GameBootstrapper is NULL.");
+
+            if (Bootstrapper.GameSession == null)
+                throw new InvalidOperationException("GameSession is NULL.");
+
+            int playerId = Bootstrapper.GameSession.CurrentPlayerId;
+
+            Debug.Log("[Bazaar] Current Player ID: " + playerId);
+
+            if (playerId <= 0)
+                throw new InvalidOperationException("Valid player not found.");
+
             LoadCurrencyItemIds();
 
             currentMarket =
@@ -161,25 +234,6 @@ public class BazaarController : MonoBehaviour
 
             LoadSlots();
 
-            if (bazaarPanel != null)
-            {
-                bazaarPanel.SetActive(true);
-                Debug.Log("[Bazaar] Bazaar panel activated.");
-            }
-            else
-            {
-                Debug.LogError("[Bazaar] Bazaar panel reference is NULL!");
-            }
-
-            if (bazaarPanelCloseButton != null)
-            {
-                bazaarPanelCloseButton.SetActive(true);
-            }
-            else
-            {
-                Debug.LogWarning("[Bazaar] Close button reference is NULL.");
-            }
-
             Debug.Log("[Bazaar] OpenBazaar completed.");
         }
         catch (Exception exception)
@@ -189,6 +243,32 @@ public class BazaarController : MonoBehaviour
                 exception
             );
         }
+        finally
+        {
+            isOpening = false;
+        }
+    }
+
+    public void CloseBazaar()
+    {
+        Debug.Log("[Bazaar] CloseBazaar started.");
+
+        if (bazaarPanel != null)
+        {
+            bazaarPanel.SetActive(false);
+            Debug.Log("[Bazaar] Bazaar panel deactivated.");
+        }
+        else
+        {
+            Debug.LogError("[Bazaar] Bazaar panel reference is NULL!");
+        }
+
+        if (bazaarPanelCloseButton != null)
+        {
+            bazaarPanelCloseButton.SetActive(false);
+        }
+
+        Debug.Log("[Bazaar] CloseBazaar completed.");
     }
 
     private void CreateFirstMarket(int playerId)
@@ -453,6 +533,75 @@ public class BazaarController : MonoBehaviour
         return required;
     }
 
+    private string BuildItemStateText(int itemId)
+    {
+        List<ItemStatModifier> modifiers =
+            Bootstrapper.ItemStatModifierService.GetModifiersByItemId(itemId);
+
+        if (modifiers == null || modifiers.Count == 0)
+            return "No additional stats";
+
+        StringBuilder builder = new StringBuilder();
+
+        foreach (ItemStatModifier modifier in modifiers)
+        {
+            string statName = GetStatDisplayName(modifier.StatType);
+
+            string value = modifier.ModifierValue.ToString(
+                "+0.##;-0.##;0",
+                CultureInfo.InvariantCulture
+            );
+
+            if (builder.Length > 0)
+                builder.AppendLine();
+
+            builder.Append(statName);
+            builder.Append(": ");
+            builder.Append(value);
+        }
+
+        return builder.ToString();
+    }
+
+    private string GetStatDisplayName(StatType statType)
+    {
+        switch (statType)
+        {
+            case StatType.Attack:
+                return "Attack";
+
+            case StatType.Defense:
+                return "Defense";
+
+            case StatType.MaxHealth:
+                return "Max Health";
+
+            case StatType.MaxMana:
+                return "Max Mana";
+
+            case StatType.MovementSpeed:
+                return "Movement Speed";
+
+            case StatType.AttackSpeed:
+                return "Attack Speed";
+
+            case StatType.CriticalChance:
+                return "Critical Chance";
+
+            case StatType.CriticalDamage:
+                return "Critical Damage";
+
+            case StatType.RangedAttack:
+                return "Ranged Attack";
+
+            case StatType.MagicAttack:
+                return "Magic Attack";
+
+            default:
+                return statType.ToString();
+        }
+    }
+
     private void LoadSlots()
     {
         Debug.Log("[Bazaar] LoadSlots started.");
@@ -545,12 +694,28 @@ public class BazaarController : MonoBehaviour
 
             if (itemSprite == null)
             {
-                Debug.LogError(
-                    "[Bazaar] Sprite not found in Resources. Item: " +
-                    item.ItemName +
-                    " | Resource path: " +
-                    item.ItemImage
+                Debug.LogWarning(
+                    "[Bazaar] Item sprite not found. Loading fallback sprite. " +
+                    "Item: " + item.ItemName +
+                    " | Resource path: " + item.ItemImage
                 );
+
+                itemSprite = Resources.Load<Sprite>(FallbackSpritePath);
+
+                if (itemSprite == null)
+                {
+                    Debug.LogError(
+                        "[Bazaar] Fallback sprite not found in Resources. " +
+                        "Fallback path: " + FallbackSpritePath
+                    );
+                }
+                else
+                {
+                    Debug.Log(
+                        "[Bazaar] Fallback sprite loaded for item: " +
+                        item.ItemName
+                    );
+                }
             }
             else
             {
@@ -562,11 +727,13 @@ public class BazaarController : MonoBehaviour
                 );
             }
 
+            string itemStateText = BuildItemStateText(item.ItemId);
+
             slotData[i] = new BazaarPanelController.BazaarSlotData
             {
                 ItemImage = itemSprite,
                 ItemName = item.ItemName,
-                Damage = 0,
+                ItemStateText = itemStateText,
                 CoinPrice = offer.CoinPrice,
                 DiamondPrice = offer.DiamondPrice,
                 IsPurchased = false
@@ -576,6 +743,7 @@ public class BazaarController : MonoBehaviour
                 "[Bazaar] Slot data prepared: " +
                 slotNumber +
                 " | Item: " + slotData[i].ItemName +
+                " | Stats: " + itemStateText +
                 " | Coin: " + slotData[i].CoinPrice +
                 " | Diamond: " + slotData[i].DiamondPrice +
                 " | Purchased: " + slotData[i].IsPurchased

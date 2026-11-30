@@ -1,3 +1,4 @@
+
 using SQLite;
 
 [Table("ItemStatModifier")]
@@ -9,8 +10,8 @@ public class ItemStatModifier
     [NotNull]
     public int ItemId { get; set; }
 
-    [NotNull]
-    public string StatType { get; set; }
+    [Column("StatTypeId"), NotNull]
+    public StatType StatType { get; set; }
 
     [NotNull]
     public float ModifierValue { get; set; }

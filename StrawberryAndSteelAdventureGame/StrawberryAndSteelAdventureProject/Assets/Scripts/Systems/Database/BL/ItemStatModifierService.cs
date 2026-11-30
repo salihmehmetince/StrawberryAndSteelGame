@@ -1,3 +1,5 @@
+
+using System;
 using System.Collections.Generic;
 
 public class ItemStatModifierService
@@ -36,13 +38,13 @@ public class ItemStatModifierService
             return 0;
 
         if (modifier.ItemId <= 0 ||
-            string.IsNullOrWhiteSpace(modifier.StatType) ||
+            !Enum.IsDefined(typeof(StatType), modifier.StatType) ||
             modifier.ModifierValue <= 0 ||
             float.IsNaN(modifier.ModifierValue) ||
             float.IsInfinity(modifier.ModifierValue))
+        {
             return 0;
-
-        modifier.StatType = modifier.StatType.Trim();
+        }
 
         return modifierRepository.Add(modifier);
     }
@@ -54,13 +56,13 @@ public class ItemStatModifierService
 
         if (modifier.ItemStatModifierId <= 0 ||
             modifier.ItemId <= 0 ||
-            string.IsNullOrWhiteSpace(modifier.StatType) ||
+            !Enum.IsDefined(typeof(StatType), modifier.StatType) ||
             modifier.ModifierValue <= 0 ||
             float.IsNaN(modifier.ModifierValue) ||
             float.IsInfinity(modifier.ModifierValue))
+        {
             return false;
-
-        modifier.StatType = modifier.StatType.Trim();
+        }
 
         return modifierRepository.Update(modifier);
     }

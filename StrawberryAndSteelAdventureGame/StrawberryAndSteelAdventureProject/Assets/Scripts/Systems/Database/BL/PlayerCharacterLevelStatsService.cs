@@ -26,7 +26,6 @@ public class PlayerCharacterLevelStatsService
         this.modifierService = modifierService;
     }
 
-
     public PlayerCharacterLevelStats GetLevelStats(int playerId)
     {
         if (playerId <= 0)
@@ -80,18 +79,18 @@ public class PlayerCharacterLevelStatsService
             definition.MovementSpeedIncrease;
 
         float totalDefense =
-            GetEquipmentModifier(playerId, 1, "Defense") +
-            GetEquipmentModifier(playerId, 2, "Defense") +
-            GetEquipmentModifier(playerId, 3, "Defense") +
-            GetEquipmentModifier(playerId, 4, "Defense") +
-            GetEquipmentModifier(playerId, 5, "Defense") +
-            GetEquipmentModifier(playerId, 6, "Defense");
+            GetEquipmentModifier(playerId, 1, StatType.Defense) +
+            GetEquipmentModifier(playerId, 2, StatType.Defense) +
+            GetEquipmentModifier(playerId, 3, StatType.Defense) +
+            GetEquipmentModifier(playerId, 4, StatType.Defense) +
+            GetEquipmentModifier(playerId, 5, StatType.Defense) +
+            GetEquipmentModifier(playerId, 6, StatType.Defense);
 
         float swordAttack =
-            GetEquipmentModifier(playerId, 7, "Attack");
+            GetEquipmentModifier(playerId, 7, StatType.Attack);
 
         float weaponAttack =
-            GetEquipmentModifier(playerId, 8, "Attack");
+            GetEquipmentModifier(playerId, 8, StatType.Attack);
 
         return new PlayerCharacterLevelStats
         {
@@ -103,11 +102,11 @@ public class PlayerCharacterLevelStatsService
             MovementSpeed = baseMovementSpeed
         };
     }
-    // Mevcut metodun geri kalan kýsmý burada ayný kalacak.
+
     private float GetEquipmentModifier(
         int playerId,
         int equipmentSlotId,
-        string statType)
+        StatType statType)
     {
         PlayerEquipment equipment =
             equipmentService.GetBySlot(playerId, equipmentSlotId);

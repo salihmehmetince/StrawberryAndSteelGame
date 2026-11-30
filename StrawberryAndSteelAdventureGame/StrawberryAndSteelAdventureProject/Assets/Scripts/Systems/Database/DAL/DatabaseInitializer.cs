@@ -3,7 +3,9 @@ using SQLite;
 
 public static class DatabaseInitializer
 {
-    private const int CurrentSchemaVersion = 9;
+    private const int CurrentSchemaVersion = 11;
+
+    private const int RangedWeaponItemTypeId = 5;
 
     public static void Initialize(DatabaseContext context)
     {
@@ -45,11 +47,73 @@ public static class DatabaseInitializer
         else
         {
             CreateTables(database);
+
+            UpdateAdditionalWeaponImagePaths(database);
+            UpdateAdditionalWeaponTypes(database);
         }
 
         UnityEngine.Debug.Log(
             "Database initialization completed. Version: " +
             CurrentSchemaVersion
+        );
+    }
+
+    private static void UpdateAdditionalWeaponImagePaths(
+        SQLiteConnection database)
+    {
+        string[] weaponNames =
+        {
+            "Dagger",
+            "Axe",
+            "Spear",
+            "Hammer",
+            "Scythe",
+            "Katana",
+            "Rapier",
+            "Mace"
+        };
+
+        foreach (string weaponName in weaponNames)
+        {
+            database.Execute(
+                "UPDATE Item SET ItemImage = ? WHERE ItemName = ?",
+                "Items/AdditionalWeapons/" + weaponName,
+                weaponName
+            );
+        }
+
+        database.Execute(
+            "UPDATE Item SET ItemImage = ? WHERE ItemName = ?",
+            "Items/RangedWeapon/Crossbow",
+            "Crossbow"
+        );
+
+        database.Execute(
+            "UPDATE Item SET ItemImage = ? WHERE ItemName = ?",
+            "Items/RangedWeapon/Staff",
+            "Staff"
+        );
+    }
+
+    private static void UpdateAdditionalWeaponTypes(
+        SQLiteConnection database)
+    {
+        database.Execute(
+            "INSERT OR IGNORE INTO ItemTypes (ItemTypeId, ItemTypeName) VALUES (?, ?)",
+            RangedWeaponItemTypeId,
+            "RangedWeapon"
+        );
+
+        database.Execute(
+            "UPDATE Item SET ItemTypeId = ? WHERE ItemName = ?",
+            RangedWeaponItemTypeId,
+            "Crossbow"
+        );
+
+        database.Execute(
+            "UPDATE Item SET ItemTypeId = ? WHERE ItemName = ?",
+            RangedWeaponItemTypeId,
+            "Staff"
         );
     }
 
@@ -80,20 +144,25 @@ public static class DatabaseInitializer
         database.Execute("DROP TABLE IF EXISTS PlayerHasSpell;");
         database.Execute("DROP TABLE IF EXISTS PlayerEquipment;");
         database.Execute("DROP TABLE IF EXISTS PlayerLevelCompletion;");
-        database.Execute("DROP TABLE IF EXISTS PlayerCharacterStats;");
         database.Execute("DROP TABLE IF EXISTS PlayerHasItem;");
+        database.Execute("DROP TABLE IF EXISTS PlayerCharacterStats;");
         database.Execute("DROP TABLE IF EXISTS PlayerProgress;");
+
+        database.Execute("DROP TABLE IF EXISTS PlayerMarketOffer;");
         database.Execute("DROP TABLE IF EXISTS ShopOffer;");
-        database.Execute("DROP TABLE IF EXISTS SpellEffect;");
+
         database.Execute("DROP TABLE IF EXISTS ItemStatModifier;");
+        database.Execute("DROP TABLE IF EXISTS SpellEffect;");
+
+        database.Execute("DROP TABLE IF EXISTS PlayerMarket;");
+        database.Execute("DROP TABLE IF EXISTS MarketSettings;");
+        database.Execute("DROP TABLE IF EXISTS StatType;");
         database.Execute("DROP TABLE IF EXISTS Spell;");
         database.Execute("DROP TABLE IF EXISTS Item;");
         database.Execute("DROP TABLE IF EXISTS CharacterLevelDefinition;");
         database.Execute("DROP TABLE IF EXISTS EquipmentSlot;");
         database.Execute("DROP TABLE IF EXISTS ItemTypes;");
-        database.Execute("DROP TABLE IF EXISTS MarketSettings;");
-        database.Execute("DROP TABLE IF EXISTS PlayerMarket;");
-        database.Execute("DROP TABLE IF EXISTS PlayerMarketOffer;");
+
         database.Execute("DROP TABLE IF EXISTS GameSettings;");
         database.Execute("DROP TABLE IF EXISTS PlayerSettings;");
         database.Execute("DROP TABLE IF EXISTS Player;");
@@ -141,6 +210,7 @@ public static class DatabaseInitializer
                     CHECK (RefreshIntervalMinutes > 0)
             );
         ");
+
         database.Execute(@"
             CREATE TABLE IF NOT EXISTS PlayerMarket
             (
@@ -154,6 +224,7 @@ public static class DatabaseInitializer
                     ON DELETE CASCADE
             );
         ");
+
         database.Execute(@"
             CREATE TABLE IF NOT EXISTS PlayerMarketOffer
             (
@@ -198,21 +269,21 @@ public static class DatabaseInitializer
         ");
 
         database.Execute(@"
-    CREATE TABLE IF NOT EXISTS CharacterLevelDefinition
-    (
-        CharacterLevelDefinitionId INTEGER PRIMARY KEY AUTOINCREMENT,
-        Level INTEGER NOT NULL UNIQUE,
-        RequiredTotalXP INTEGER NOT NULL UNIQUE,
-        BaseMaxHealth INTEGER NOT NULL,
-        BaseMaxMana INTEGER NOT NULL,
-        HealthIncrease INTEGER NOT NULL,
-        ManaIncrease INTEGER NOT NULL,
-        BaseStrength INTEGER NOT NULL,
-        StrengthIncrease INTEGER NOT NULL,
-        BaseMovementSpeed REAL NOT NULL,
-        MovementSpeedIncrease REAL NOT NULL
-    );
-");
+            CREATE TABLE IF NOT EXISTS CharacterLevelDefinition
+            (
+                CharacterLevelDefinitionId INTEGER PRIMARY KEY AUTOINCREMENT,
+                Level INTEGER NOT NULL UNIQUE,
+                RequiredTotalXP INTEGER NOT NULL UNIQUE,
+                BaseMaxHealth INTEGER NOT NULL,
+                BaseMaxMana INTEGER NOT NULL,
+                HealthIncrease INTEGER NOT NULL,
+                ManaIncrease INTEGER NOT NULL,
+                BaseStrength INTEGER NOT NULL,
+                StrengthIncrease INTEGER NOT NULL,
+                BaseMovementSpeed REAL NOT NULL,
+                MovementSpeedIncrease REAL NOT NULL
+            );
+        ");
 
         database.Execute(@"
             CREATE TABLE IF NOT EXISTS Item
@@ -303,18 +374,29 @@ public static class DatabaseInitializer
         ");
 
         database.Execute(@"
+            CREATE TABLE IF NOT EXISTS StatType
+            (
+                StatTypeId INTEGER PRIMARY KEY,
+                StatTypeName TEXT NOT NULL UNIQUE
+            );
+        ");
+
+        database.Execute(@"
             CREATE TABLE IF NOT EXISTS ItemStatModifier
             (
                 ItemStatModifierId INTEGER PRIMARY KEY AUTOINCREMENT,
                 ItemId INTEGER NOT NULL,
-                StatType TEXT NOT NULL,
+                StatTypeId INTEGER NOT NULL,
                 ModifierValue REAL NOT NULL,
 
-                UNIQUE (ItemId, StatType),
+                UNIQUE (ItemId, StatTypeId),
 
                 FOREIGN KEY (ItemId)
                     REFERENCES Item(ItemId)
-                    ON DELETE CASCADE
+                    ON DELETE CASCADE,
+
+                FOREIGN KEY (StatTypeId)
+                    REFERENCES StatType(StatTypeId)
             );
         ");
 
@@ -451,13 +533,10 @@ public static class DatabaseInitializer
         InsertEquipmentSlots(database);
         InsertCharacterLevels(database);
         InsertSpells(database);
+        InsertStatTypes(database);
         InsertItems(database);
         InsertShopOffers(database);
     }
-
-    // ==================================================
-    // GAME SETTINGS
-    // ==================================================
 
     private static void InsertGameSettings(SQLiteConnection database)
     {
@@ -470,10 +549,6 @@ public static class DatabaseInitializer
         });
     }
 
-    // ==================================================
-    // MARKET SETTINGS
-    // ==================================================
-
     private static void InsertMarketSettings(SQLiteConnection database)
     {
         database.Insert(new MarketSettings
@@ -484,10 +559,6 @@ public static class DatabaseInitializer
             RefreshIntervalMinutes = 30
         });
     }
-
-    // ==================================================
-    // ITEM TYPES
-    // ==================================================
 
     private static void InsertItemTypes(SQLiteConnection database)
     {
@@ -514,11 +585,13 @@ public static class DatabaseInitializer
             ItemTypeId = 4,
             ItemTypeName = "Magic"
         });
-    }
 
-    // ==================================================
-    // EQUIPMENT SLOTS
-    // ==================================================
+        database.Insert(new ItemType
+        {
+            ItemTypeId = RangedWeaponItemTypeId,
+            ItemTypeName = "RangedWeapon"
+        });
+    }
 
     private static void InsertEquipmentSlots(SQLiteConnection database)
     {
@@ -544,19 +617,15 @@ public static class DatabaseInitializer
         }
     }
 
-    // ==================================================
-    // CHARACTER LEVELS
-    // ==================================================
-
     private static void InsertCharacterLevels(SQLiteConnection database)
     {
         int[] requiredXP =
         {
-        0, 100, 300, 600, 1000,
-        1500, 2100, 2800, 3600, 4500,
-        5500, 6600, 7800, 9100, 10500,
-        12000, 13600, 15300, 17100, 19000
-    };
+            0, 100, 300, 600, 1000,
+            1500, 2100, 2800, 3600, 4500,
+            5500, 6600, 7800, 9100, 10500,
+            12000, 13600, 15300, 17100, 19000
+        };
 
         for (int level = 1; level <= 20; level++)
         {
@@ -579,6 +648,7 @@ public static class DatabaseInitializer
             });
         }
     }
+
     // ==================================================
     // SPELLS
     // ==================================================
@@ -687,10 +757,6 @@ public static class DatabaseInitializer
         InsertSpellEffects(database);
     }
 
-    // ==================================================
-    // SPELL EFFECTS
-    // ==================================================
-
     private static void InsertSpellEffects(SQLiteConnection database)
     {
         AddSpellEffect(database, "Fireball", "Burn", 8f, 3f);
@@ -724,6 +790,25 @@ public static class DatabaseInitializer
             EffectValue = effectValue,
             Duration = duration
         });
+    }
+
+    // ==================================================
+    // STAT TYPES
+    // ==================================================
+
+    private static void InsertStatTypes(SQLiteConnection database)
+    {
+        foreach (StatType statType in Enum.GetValues(typeof(StatType)))
+        {
+            int statTypeId = Convert.ToInt32(statType);
+            string statTypeName = Enum.GetName(typeof(StatType), statType);
+
+            database.Execute(
+                "INSERT OR IGNORE INTO StatType (StatTypeId, StatTypeName) VALUES (?, ?)",
+                statTypeId,
+                statTypeName
+            );
+        }
     }
 
     // ==================================================
@@ -834,7 +919,7 @@ public static class DatabaseInitializer
                     materials[materialIndex] + " " +
                     armorParts[partIndex] + ".",
                     GetArmorImagePath(armorParts[partIndex], itemName),
-                    "Defense",
+                    StatType.Defense,
                     defense,
                     uniqueness[0],
                     uniqueness[1],
@@ -881,7 +966,7 @@ public static class DatabaseInitializer
                 7,
                 materials[i] + " sword.",
                 "Items/Sword/" + materials[i] + "Sword",
-                "Attack",
+                StatType.Attack,
                 attackValues[i],
                 uniqueness[0],
                 uniqueness[1],
@@ -927,7 +1012,7 @@ public static class DatabaseInitializer
                 8,
                 materials[i] + " bow with built-in unlimited ammunition. No separate ammunition is required.",
                 "Items/RangedWeapon/" + materials[i] + "Bow",
-                "Attack",
+                StatType.Attack,
                 attackValues[i],
                 uniqueness[0],
                 uniqueness[1],
@@ -983,18 +1068,22 @@ public static class DatabaseInitializer
 
         for (int i = 0; i < weaponNames.Length; i++)
         {
+            bool isRangedWeapon =
+                weaponNames[i] == "Crossbow" ||
+                weaponNames[i] == "Staff";
+
             AddEquipmentItem(
                 database,
                 weaponNames[i],
-                3,
+                isRangedWeapon ? RangedWeaponItemTypeId : 3,
                 8,
                 weaponNames[i] == "Crossbow"
                     ? "Crossbow with built-in unlimited ammunition. No separate ammunition is required."
                     : weaponNames[i] + " weapon.",
-                weaponNames[i] == "Crossbow"
-                    ? "Items/RangedWeapon/Crossbow"
-                    : "Items/Sword/" + weaponNames[i],
-                "Attack",
+                isRangedWeapon
+                    ? "Items/RangedWeapon/" + weaponNames[i]
+                    : "Items/AdditionalWeapons/" + weaponNames[i],
+                StatType.Attack,
                 attackValues[i],
                 itemUniquenessValues[i],
                 coinUniquenessValues[i],
@@ -1070,7 +1159,7 @@ public static class DatabaseInitializer
         int equipmentSlotId,
         string description,
         string itemImage,
-        string statType,
+        StatType statType,
         float modifierValue,
         int itemUniqueness,
         int coinUniqueness,
@@ -1179,10 +1268,6 @@ public static class DatabaseInitializer
         InsertSpellShopOffers(database);
     }
 
-    // --------------------------------------------------
-    // ARMOR SHOP OFFERS
-    // --------------------------------------------------
-
     private static void InsertArmorShopOffers(
         SQLiteConnection database)
     {
@@ -1241,9 +1326,7 @@ public static class DatabaseInitializer
                 );
             }
         }
-    }// --------------------------------------------------
-    // SWORD SHOP OFFERS
-    // --------------------------------------------------
+    }
 
     private static void InsertSwordShopOffers(
         SQLiteConnection database)
@@ -1285,10 +1368,6 @@ public static class DatabaseInitializer
         }
     }
 
-    // --------------------------------------------------
-    // BOW SHOP OFFERS
-    // --------------------------------------------------
-
     private static void InsertBowShopOffers(
         SQLiteConnection database)
     {
@@ -1328,10 +1407,6 @@ public static class DatabaseInitializer
             );
         }
     }
-
-    // --------------------------------------------------
-    // ADDITIONAL WEAPON SHOP OFFERS
-    // --------------------------------------------------
 
     private static void InsertAdditionalWeaponShopOffers(
         SQLiteConnection database)
@@ -1373,10 +1448,6 @@ public static class DatabaseInitializer
         }
     }
 
-    // --------------------------------------------------
-    // SPELL SHOP OFFERS
-    // --------------------------------------------------
-
     private static void InsertSpellShopOffers(
         SQLiteConnection database)
     {
@@ -1416,10 +1487,6 @@ public static class DatabaseInitializer
             );
         }
     }
-
-    // --------------------------------------------------
-    // SHOP OFFER HELPERS
-    // --------------------------------------------------
 
     private static void AddItemShopOffer(
         SQLiteConnection database,
