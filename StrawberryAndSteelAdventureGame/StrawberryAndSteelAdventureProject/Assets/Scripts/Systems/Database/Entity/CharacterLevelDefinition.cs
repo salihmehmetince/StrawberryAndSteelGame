@@ -26,14 +26,32 @@ public class CharacterLevelDefinition
     public int ManaIncrease { get; set; }
 
     [NotNull]
-    public int BaseStrength { get; set; } = 10;
-
-    [NotNull]
-    public int StrengthIncrease { get; set; }
-
-    [NotNull]
     public float BaseMovementSpeed { get; set; } = 30f;
 
     [NotNull]
     public float MovementSpeedIncrease { get; set; }
+
+    [NotNull]
+    public int BaseAttack { get; set; } = 50;
+
+    [NotNull]
+    public int BaseDefense { get; set; } = 0;
+
+    [NotNull]
+    public float BaseAttackSpeed { get; set; } = 1f;
+
+    [NotNull]
+    public float BaseCriticalChance { get; set; } = 5f;
+
+    [NotNull]
+    public float BaseCriticalDamage { get; set; } = 1.5f;
+
+    [NotNull]
+    public int BaseRangedAttack { get; set; } = 50;
+
+    [NotNull]
+    public int BaseSpellAttack { get; set; } = 0;
+
+    [NotNull]
+    public int BaseHealingPower { get; set; } = 0;
 }

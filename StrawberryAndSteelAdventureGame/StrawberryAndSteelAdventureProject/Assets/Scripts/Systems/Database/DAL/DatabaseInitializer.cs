@@ -3,7 +3,7 @@ using SQLite;
 
 public static class DatabaseInitializer
 {
-    private const int CurrentSchemaVersion = 11;
+    private const int CurrentSchemaVersion = 12;
 
     private const int RangedWeaponItemTypeId = 5;
 
@@ -274,12 +274,21 @@ public static class DatabaseInitializer
                 CharacterLevelDefinitionId INTEGER PRIMARY KEY AUTOINCREMENT,
                 Level INTEGER NOT NULL UNIQUE,
                 RequiredTotalXP INTEGER NOT NULL UNIQUE,
+
                 BaseMaxHealth INTEGER NOT NULL,
                 BaseMaxMana INTEGER NOT NULL,
                 HealthIncrease INTEGER NOT NULL,
                 ManaIncrease INTEGER NOT NULL,
-                BaseStrength INTEGER NOT NULL,
-                StrengthIncrease INTEGER NOT NULL,
+
+                BaseAttack REAL NOT NULL,
+                BaseDefense REAL NOT NULL,
+                BaseAttackSpeed REAL NOT NULL,
+                BaseCriticalChance REAL NOT NULL,
+                BaseCriticalDamage REAL NOT NULL,
+                BaseRangedAttack REAL NOT NULL,
+                BaseSpellAttack REAL NOT NULL,
+                BaseHealingPower REAL NOT NULL,
+
                 BaseMovementSpeed REAL NOT NULL,
                 MovementSpeedIncrease REAL NOT NULL
             );
@@ -640,8 +649,14 @@ public static class DatabaseInitializer
                 HealthIncrease = (level - 1) * 10,
                 ManaIncrease = (level - 1) * 5,
 
-                BaseStrength = 10,
-                StrengthIncrease = (level - 1) * 5,
+                BaseAttack = 50,
+                BaseDefense = 0,
+                BaseAttackSpeed = 1f,
+                BaseCriticalChance = 5f,
+                BaseCriticalDamage = 1.5f,
+                BaseRangedAttack = 50,
+                BaseSpellAttack = 0,
+                BaseHealingPower = 0,
 
                 BaseMovementSpeed = 30f,
                 MovementSpeedIncrease = (level - 1) * 1f
@@ -919,13 +934,62 @@ public static class DatabaseInitializer
                     materials[materialIndex] + " " +
                     armorParts[partIndex] + ".",
                     GetArmorImagePath(armorParts[partIndex], itemName),
-                    StatType.Defense,
-                    defense,
                     uniqueness[0],
                     uniqueness[1],
-                    uniqueness[2]
+                    uniqueness[2],
+                    new StatModifier(StatType.Defense, defense),
+                    GetArmorSecondaryModifier(partIndex, materialDefense[materialIndex])
                 );
             }
+        }
+    }
+
+    private static StatModifier GetArmorSecondaryModifier(
+        int partIndex,
+        int materialValue)
+    {
+        switch (partIndex)
+        {
+            case 0:
+                return new StatModifier(
+                    StatType.CriticalChance,
+                    materialValue * 0.1f
+                );
+
+            case 1:
+                return new StatModifier(
+                    StatType.AttackSpeed,
+                    materialValue * 0.01f
+                );
+
+            case 2:
+                return new StatModifier(
+                    StatType.Attack,
+                    materialValue * 0.5f
+                );
+
+            case 3:
+                return new StatModifier(
+                    StatType.MaxHealth,
+                    materialValue * 2f
+                );
+
+            case 4:
+                return new StatModifier(
+                    StatType.MovementSpeed,
+                    materialValue * 0.1f
+                );
+
+            case 5:
+                return new StatModifier(
+                    StatType.CriticalDamage,
+                    materialValue * 0.02f
+                );
+
+            default:
+                throw new InvalidOperationException(
+                    "Unknown armor part index: " + partIndex
+                );
         }
     }
 
@@ -966,11 +1030,12 @@ public static class DatabaseInitializer
                 7,
                 materials[i] + " sword.",
                 "Items/Sword/" + materials[i] + "Sword",
-                StatType.Attack,
-                attackValues[i],
                 uniqueness[0],
                 uniqueness[1],
-                uniqueness[2]
+                uniqueness[2],
+                new StatModifier(StatType.Attack, attackValues[i]),
+                new StatModifier(StatType.CriticalChance, 0.5f + i * 0.15f),
+                new StatModifier(StatType.HealingPower, i * 0.25f)
             );
         }
     }
@@ -1012,11 +1077,12 @@ public static class DatabaseInitializer
                 8,
                 materials[i] + " bow with built-in unlimited ammunition. No separate ammunition is required.",
                 "Items/RangedWeapon/" + materials[i] + "Bow",
-                StatType.Attack,
-                attackValues[i],
                 uniqueness[0],
                 uniqueness[1],
-                uniqueness[2]
+                uniqueness[2],
+                new StatModifier(StatType.RangedAttack, attackValues[i]),
+                new StatModifier(StatType.CriticalChance, 0.5f + i * 0.1f),
+                new StatModifier(StatType.AttackSpeed, 0.02f + i * 0.01f)
             );
         }
     }
@@ -1068,27 +1134,61 @@ public static class DatabaseInitializer
 
         for (int i = 0; i < weaponNames.Length; i++)
         {
-            bool isRangedWeapon =
-                weaponNames[i] == "Crossbow" ||
-                weaponNames[i] == "Staff";
+            string weaponName = weaponNames[i];
 
-            AddEquipmentItem(
-                database,
-                weaponNames[i],
-                isRangedWeapon ? RangedWeaponItemTypeId : 3,
-                8,
-                weaponNames[i] == "Crossbow"
-                    ? "Crossbow with built-in unlimited ammunition. No separate ammunition is required."
-                    : weaponNames[i] + " weapon.",
-                isRangedWeapon
-                    ? "Items/RangedWeapon/" + weaponNames[i]
-                    : "Items/AdditionalWeapons/" + weaponNames[i],
-                StatType.Attack,
-                attackValues[i],
-                itemUniquenessValues[i],
-                coinUniquenessValues[i],
-                diamondUniquenessValues[i]
-            );
+            bool isCrossbow = weaponName == "Crossbow";
+            bool isStaff = weaponName == "Staff";
+            bool isRangedWeapon = isCrossbow || isStaff;
+
+            if (isCrossbow)
+            {
+                AddEquipmentItem(
+                    database,
+                    weaponName,
+                    RangedWeaponItemTypeId,
+                    8,
+                    "Crossbow with built-in unlimited ammunition. No separate ammunition is required.",
+                    "Items/RangedWeapon/Crossbow",
+                    itemUniquenessValues[i],
+                    coinUniquenessValues[i],
+                    diamondUniquenessValues[i],
+                    new StatModifier(StatType.RangedAttack, attackValues[i]),
+                    new StatModifier(StatType.CriticalDamage, 0.15f)
+                );
+            }
+            else if (isStaff)
+            {
+                AddEquipmentItem(
+                    database,
+                    weaponName,
+                    RangedWeaponItemTypeId,
+                    8,
+                    "Staff weapon.",
+                    "Items/RangedWeapon/Staff",
+                    itemUniquenessValues[i],
+                    coinUniquenessValues[i],
+                    diamondUniquenessValues[i],
+                    new StatModifier(StatType.MagicAttack, attackValues[i]),
+                    new StatModifier(StatType.HealingPower, 5f)
+                );
+            }
+            else
+            {
+                AddEquipmentItem(
+                    database,
+                    weaponName,
+                    3,
+                    8,
+                    weaponName + " weapon.",
+                    "Items/AdditionalWeapons/" + weaponName,
+                    itemUniquenessValues[i],
+                    coinUniquenessValues[i],
+                    diamondUniquenessValues[i],
+                    new StatModifier(StatType.Attack, attackValues[i]),
+                    new StatModifier(StatType.AttackSpeed, 0.05f),
+                    new StatModifier(StatType.CriticalChance, 1f)
+                );
+            }
         }
     }
 
@@ -1159,11 +1259,10 @@ public static class DatabaseInitializer
         int equipmentSlotId,
         string description,
         string itemImage,
-        StatType statType,
-        float modifierValue,
         int itemUniqueness,
         int coinUniqueness,
-        int diamondUniqueness)
+        int diamondUniqueness,
+        params StatModifier[] modifiers)
     {
         Item item = new Item
         {
@@ -1180,12 +1279,27 @@ public static class DatabaseInitializer
 
         database.Insert(item);
 
-        database.Insert(new ItemStatModifier
+        foreach (StatModifier modifier in modifiers)
         {
-            ItemId = item.ItemId,
-            StatType = statType,
-            ModifierValue = modifierValue
-        });
+            database.Insert(new ItemStatModifier
+            {
+                ItemId = item.ItemId,
+                StatType = modifier.StatType,
+                ModifierValue = modifier.ModifierValue
+            });
+        }
+    }
+
+    private struct StatModifier
+    {
+        public StatType StatType { get; }
+        public float ModifierValue { get; }
+
+        public StatModifier(StatType statType, float modifierValue)
+        {
+            StatType = statType;
+            ModifierValue = modifierValue;
+        }
     }
 
     // ==================================================

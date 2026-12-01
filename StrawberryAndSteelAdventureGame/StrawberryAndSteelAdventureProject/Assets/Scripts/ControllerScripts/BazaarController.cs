@@ -16,6 +16,7 @@ public class BazaarController : MonoBehaviour
     [SerializeField] private GameObject bazaarPanel;
     [SerializeField] private GameObject bazaarPanelCloseButton;
     [SerializeField] private TMP_Text refreshCountdownText;
+    [SerializeField] private LevelSelectionSceneCollectables levelSelectionSceneCollectables;
 
     [Header("Market Settings")]
     [SerializeField] private int refreshDurationMinutes = 30;
@@ -96,8 +97,6 @@ public class BazaarController : MonoBehaviour
         {
             Debug.LogError("[Bazaar] BazaarPanelController reference is NULL!");
         }
-
-        Debug.Log("[Bazaar] Awake completed.");
     }
 
     private void OnDestroy()
@@ -877,6 +876,9 @@ public class BazaarController : MonoBehaviour
             Debug.Log("[Bazaar] Purchase successful. Slot: " + slotNumber);
 
             LoadSlots();
+
+            if (levelSelectionSceneCollectables != null)
+                levelSelectionSceneCollectables.RefreshCounts();
         }
         catch (Exception exception)
         {

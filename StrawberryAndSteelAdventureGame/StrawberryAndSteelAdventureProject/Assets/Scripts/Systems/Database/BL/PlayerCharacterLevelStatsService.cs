@@ -1,5 +1,6 @@
 
 using System.Collections.Generic;
+using UnityEngine;
 
 public class PlayerCharacterLevelStatsService
 {
@@ -30,7 +31,7 @@ public class PlayerCharacterLevelStatsService
     {
         if (playerId <= 0)
         {
-            UnityEngine.Debug.LogError(
+            Debug.LogError(
                 "GetLevelStats: Invalid PlayerId: " + playerId
             );
             return null;
@@ -41,15 +42,12 @@ public class PlayerCharacterLevelStatsService
 
         if (characterStats == null)
         {
-            UnityEngine.Debug.LogError(
-                "GetLevelStats: PlayerCharacterStats not found. PlayerId: " + playerId
+            Debug.LogError(
+                "GetLevelStats: PlayerCharacterStats not found. PlayerId: " +
+                playerId
             );
             return null;
         }
-
-        UnityEngine.Debug.Log(
-            "GetLevelStats: TotalXP = " + characterStats.TotalXP
-        );
 
         CharacterLevelDefinition definition =
             levelDefinitionService.GetDefinitionByTotalXP(
@@ -58,49 +56,79 @@ public class PlayerCharacterLevelStatsService
 
         if (definition == null)
         {
-            UnityEngine.Debug.LogError(
+            Debug.LogError(
                 "GetLevelStats: CharacterLevelDefinition not found. TotalXP: " +
                 characterStats.TotalXP
             );
             return null;
         }
 
-        int baseHealth =
-            definition.BaseMaxHealth + definition.HealthIncrease;
-
-        int baseMana =
-            definition.BaseMaxMana + definition.ManaIncrease;
-
-        float baseStrength =
-            definition.BaseStrength + definition.StrengthIncrease;
-
-        float baseMovementSpeed =
-            definition.BaseMovementSpeed +
-            definition.MovementSpeedIncrease;
-
-        float totalDefense =
-            GetEquipmentModifier(playerId, 1, StatType.Defense) +
-            GetEquipmentModifier(playerId, 2, StatType.Defense) +
-            GetEquipmentModifier(playerId, 3, StatType.Defense) +
-            GetEquipmentModifier(playerId, 4, StatType.Defense) +
-            GetEquipmentModifier(playerId, 5, StatType.Defense) +
-            GetEquipmentModifier(playerId, 6, StatType.Defense);
-
-        float swordAttack =
-            GetEquipmentModifier(playerId, 7, StatType.Attack);
-
-        float weaponAttack =
-            GetEquipmentModifier(playerId, 8, StatType.Attack);
-
         return new PlayerCharacterLevelStats
         {
             Level = definition.Level,
-            MaxHealth = baseHealth + (int)totalDefense,
-            MaxMana = baseMana,
-            SwordPower = baseStrength + swordAttack,
-            WeaponPower = baseStrength + weaponAttack,
-            MovementSpeed = baseMovementSpeed
+
+            MaxHealth =
+                definition.BaseMaxHealth +
+                definition.HealthIncrease,
+
+            MaxMana =
+                definition.BaseMaxMana +
+                definition.ManaIncrease,
+
+            Attack =
+                definition.BaseAttack +
+                GetTotalEquipmentModifier(playerId, StatType.Attack),
+
+            Defense =
+                definition.BaseDefense +
+                GetTotalEquipmentModifier(playerId, StatType.Defense),
+
+            MovementSpeed =
+                definition.BaseMovementSpeed +
+                definition.MovementSpeedIncrease,
+
+            AttackSpeed =
+                definition.BaseAttackSpeed +
+                GetTotalEquipmentModifier(playerId, StatType.AttackSpeed),
+
+            CriticalChance =
+                definition.BaseCriticalChance +
+                GetTotalEquipmentModifier(playerId, StatType.CriticalChance),
+
+            CriticalDamage =
+                definition.BaseCriticalDamage +
+                GetTotalEquipmentModifier(playerId, StatType.CriticalDamage),
+
+            RangedAttack =
+                definition.BaseRangedAttack +
+                GetTotalEquipmentModifier(playerId, StatType.RangedAttack),
+
+            SpellAttack =
+                definition.BaseSpellAttack +
+                GetTotalEquipmentModifier(playerId, StatType.MagicAttack),
+
+            HealingPower =
+                definition.BaseHealingPower +
+                GetTotalEquipmentModifier(playerId, StatType.HealingPower)
         };
+    }
+
+    private float GetTotalEquipmentModifier(
+        int playerId,
+        StatType statType)
+    {
+        float totalModifier = 0f;
+
+        for (int slotId = 1; slotId <= 8; slotId++)
+        {
+            totalModifier += GetEquipmentModifier(
+                playerId,
+                slotId,
+                statType
+            );
+        }
+
+        return totalModifier;
     }
 
     private float GetEquipmentModifier(
@@ -137,7 +165,9 @@ public class PlayerCharacterLevelStatsService
         foreach (ItemStatModifier modifier in modifiers)
         {
             if (modifier.StatType == statType)
+            {
                 totalModifier += modifier.ModifierValue;
+            }
         }
 
         return totalModifier;

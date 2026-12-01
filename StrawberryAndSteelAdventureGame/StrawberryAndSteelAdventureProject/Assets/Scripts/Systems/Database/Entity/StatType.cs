@@ -1,3 +1,4 @@
+
 public enum StatType
 {
     Attack = 0,
@@ -9,5 +10,6 @@ public enum StatType
     CriticalChance = 6,
     CriticalDamage = 7,
     RangedAttack = 8,
-    MagicAttack = 9
+    MagicAttack = 9,
+    HealingPower = 10
 }
