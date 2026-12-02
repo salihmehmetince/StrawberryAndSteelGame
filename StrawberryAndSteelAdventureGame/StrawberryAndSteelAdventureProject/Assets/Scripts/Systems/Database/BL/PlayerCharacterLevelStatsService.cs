@@ -69,11 +69,17 @@ public class PlayerCharacterLevelStatsService
 
             MaxHealth =
                 definition.BaseMaxHealth +
-                definition.HealthIncrease,
+                definition.HealthIncrease +
+                Mathf.RoundToInt(
+                    GetTotalEquipmentModifier(playerId, StatType.MaxHealth)
+                ),
 
             MaxMana =
                 definition.BaseMaxMana +
-                definition.ManaIncrease,
+                definition.ManaIncrease +
+                Mathf.RoundToInt(
+                    GetTotalEquipmentModifier(playerId, StatType.MaxMana)
+                ),
 
             Attack =
                 definition.BaseAttack +

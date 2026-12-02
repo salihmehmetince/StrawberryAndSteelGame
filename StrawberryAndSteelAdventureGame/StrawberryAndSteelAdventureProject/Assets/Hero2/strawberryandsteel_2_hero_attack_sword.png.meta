@@ -1,0 +1,2006 @@
+fileFormatVersion: 2
+guid: b844915f8a239b84188a31ea6c217399
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3731646858946856011
+    second: strawberryandsteel_2_hero_attack_sword_0
+  - first:
+      213: 2607713965374031909
+    second: strawberryandsteel_2_hero_attack_sword_1
+  - first:
+      213: 7578490227453962435
+    second: strawberryandsteel_2_hero_attack_sword_2
+  - first:
+      213: -7223630241984270827
+    second: strawberryandsteel_2_hero_attack_sword_3
+  - first:
+      213: 8739434326832928080
+    second: strawberryandsteel_2_hero_attack_sword_4
+  - first:
+      213: 970182429282790481
+    second: strawberryandsteel_2_hero_attack_sword_5
+  - first:
+      213: -6698163526908509499
+    second: strawberryandsteel_2_hero_attack_sword_6
+  - first:
+      213: 657046436350186503
+    second: strawberryandsteel_2_hero_attack_sword_7
+  - first:
+      213: 6812417130000231738
+    second: strawberryandsteel_2_hero_attack_sword_8
+  - first:
+      213: -7473427832746000952
+    second: strawberryandsteel_2_hero_attack_sword_9
+  - first:
+      213: 2002507288698633096
+    second: strawberryandsteel_2_hero_attack_sword_10
+  - first:
+      213: -2418869394062868747
+    second: strawberryandsteel_2_hero_attack_sword_11
+  - first:
+      213: 6887206897654653553
+    second: strawberryandsteel_2_hero_attack_sword_12
+  - first:
+      213: -1984502432577930088
+    second: strawberryandsteel_2_hero_attack_sword_13
+  - first:
+      213: -2514523880227601670
+    second: strawberryandsteel_2_hero_attack_sword_14
+  - first:
+      213: -7938657629638866413
+    second: strawberryandsteel_2_hero_attack_sword_15
+  - first:
+      213: 4718830506323333784
+    second: strawberryandsteel_2_hero_attack_sword_16
+  - first:
+      213: 1877728190741408253
+    second: strawberryandsteel_2_hero_attack_sword_17
+  - first:
+      213: 9087188696549115142
+    second: strawberryandsteel_2_hero_attack_sword_18
+  - first:
+      213: 1328500588390290929
+    second: strawberryandsteel_2_hero_attack_sword_19
+  - first:
+      213: -2248891182849122221
+    second: strawberryandsteel_2_hero_attack_sword_20
+  - first:
+      213: -6254203446305731922
+    second: strawberryandsteel_2_hero_attack_sword_21
+  - first:
+      213: -5241452946660002708
+    second: strawberryandsteel_2_hero_attack_sword_22
+  - first:
+      213: 6433680969359615613
+    second: strawberryandsteel_2_hero_attack_sword_23
+  - first:
+      213: -1287237800110939182
+    second: strawberryandsteel_2_hero_attack_sword_24
+  - first:
+      213: 2532474042340770558
+    second: strawberryandsteel_2_hero_attack_sword_25
+  - first:
+      213: 5904074901344064204
+    second: strawberryandsteel_2_hero_attack_sword_26
+  - first:
+      213: -2868175293427969433
+    second: strawberryandsteel_2_hero_attack_sword_27
+  - first:
+      213: 1291854058369433562
+    second: strawberryandsteel_2_hero_attack_sword_28
+  - first:
+      213: -1807991952128995332
+    second: strawberryandsteel_2_hero_attack_sword_29
+  - first:
+      213: -6073378311272922668
+    second: strawberryandsteel_2_hero_attack_sword_30
+  - first:
+      213: -3440471519307552681
+    second: strawberryandsteel_2_hero_attack_sword_31
+  - first:
+      213: 7427896360618298838
+    second: strawberryandsteel_2_hero_attack_sword_32
+  - first:
+      213: 3326577905792047232
+    second: strawberryandsteel_2_hero_attack_sword_33
+  - first:
+      213: -6998062725698471156
+    second: strawberryandsteel_2_hero_attack_sword_34
+  - first:
+      213: 462574697406534954
+    second: strawberryandsteel_2_hero_attack_sword_35
+  - first:
+      213: -4900613282975527125
+    second: strawberryandsteel_2_hero_attack_sword_36
+  - first:
+      213: 4206462381965858332
+    second: strawberryandsteel_2_hero_attack_sword_37
+  - first:
+      213: 6649758678613296785
+    second: strawberryandsteel_2_hero_attack_sword_38
+  - first:
+      213: -3493032516755177242
+    second: strawberryandsteel_2_hero_attack_sword_39
+  - first:
+      213: 1656835001978852019
+    second: strawberryandsteel_2_hero_attack_sword_40
+  - first:
+      213: 2896092730755504132
+    second: strawberryandsteel_2_hero_attack_sword_41
+  - first:
+      213: 9211645033108058705
+    second: strawberryandsteel_2_hero_attack_sword_42
+  - first:
+      213: 4104414988205236525
+    second: strawberryandsteel_2_hero_attack_sword_43
+  - first:
+      213: -2078548020218303726
+    second: strawberryandsteel_2_hero_attack_sword_44
+  - first:
+      213: -837733611575334348
+    second: strawberryandsteel_2_hero_attack_sword_45
+  - first:
+      213: 832867260906076004
+    second: strawberryandsteel_2_hero_attack_sword_46
+  - first:
+      213: 5242581472116969298
+    second: strawberryandsteel_2_hero_attack_sword_47
+  - first:
+      213: -507968887407944219
+    second: strawberryandsteel_2_hero_attack_sword_48
+  - first:
+      213: 6011121044847139391
+    second: strawberryandsteel_2_hero_attack_sword_49
+  - first:
+      213: 2701009205765280150
+    second: strawberryandsteel_2_hero_attack_sword_50
+  - first:
+      213: -1521603906442328181
+    second: strawberryandsteel_2_hero_attack_sword_51
+  - first:
+      213: 7041198237160746463
+    second: strawberryandsteel_2_hero_attack_sword_52
+  - first:
+      213: -1964485026022916282
+    second: strawberryandsteel_2_hero_attack_sword_53
+  - first:
+      213: -7226835300145966518
+    second: strawberryandsteel_2_hero_attack_sword_54
+  - first:
+      213: 3009110073589984989
+    second: strawberryandsteel_2_hero_attack_sword_55
+  - first:
+      213: 7001763688988518809
+    second: strawberryandsteel_2_hero_attack_sword_56
+  - first:
+      213: -7507919084476853234
+    second: strawberryandsteel_2_hero_attack_sword_57
+  - first:
+      213: 5092766070864144554
+    second: strawberryandsteel_2_hero_attack_sword_58
+  - first:
+      213: -7038402137935337978
+    second: strawberryandsteel_2_hero_attack_sword_59
+  - first:
+      213: 4486373389439656903
+    second: strawberryandsteel_2_hero_attack_sword_60
+  - first:
+      213: 2034402872400130271
+    second: strawberryandsteel_2_hero_attack_sword_61
+  - first:
+      213: 459173675130438503
+    second: strawberryandsteel_2_hero_attack_sword_62
+  - first:
+      213: -3083379816633927060
+    second: strawberryandsteel_2_hero_attack_sword_63
+  - first:
+      213: -25977723744796541
+    second: strawberryandsteel_2_hero_attack_sword_64
+  - first:
+      213: -5920798990150898565
+    second: strawberryandsteel_2_hero_attack_sword_65
+  - first:
+      213: 3085325782724240664
+    second: strawberryandsteel_2_hero_attack_sword_66
+  - first:
+      213: -8407786164205589692
+    second: strawberryandsteel_2_hero_attack_sword_67
+  - first:
+      213: 5982900138627853818
+    second: strawberryandsteel_2_hero_attack_sword_68
+  - first:
+      213: 932813016112665770
+    second: strawberryandsteel_2_hero_attack_sword_69
+  - first:
+      213: 7192422198230443319
+    second: strawberryandsteel_2_hero_attack_sword_70
+  - first:
+      213: -7996693906399070922
+    second: strawberryandsteel_2_hero_attack_sword_71
+  - first:
+      213: 6618456027312171063
+    second: strawberryandsteel_2_hero_attack_sword_72
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_attack_sword_0
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 1037
+        width: 131
+        height: 133
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b44cabe0c0979c330800000000000000
+      internalID: 3731646858946856011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_attack_sword_1
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 1037
+        width: 131
+        height: 133
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 528c1f50906703420800000000000000
+      internalID: 2607713965374031909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_attack_sword_2
+      rect:
+        serializedVersion: 2
+        x: 556
+        y: 1037
+        width: 131
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c8a92595b43c2960800000000000000
+      internalID: 7578490227453962435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_attack_sword_3
+      rect:
+        serializedVersion: 2
+        x: 817
+        y: 1037
+        width: 130
+        height: 135
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51e22cd319280cb90800000000000000
+      internalID: -7223630241984270827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_attack_sword_4
+      rect:
+        serializedVersion: 2
+        x: 1077
+        y: 1037
+        width: 130
+        height: 137
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0555bbc7735b84970800000000000000
+      internalID: 8739434326832928080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_attack_sword_5
+      rect:
+        serializedVersion: 2
+        x: 1338
+        y: 1037
+        width: 130
+        height: 139
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15ce9b877c7c67d00800000000000000
+      internalID: 970182429282790481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_attack_sword_6
+      rect:
+        serializedVersion: 2
+        x: 1599
+        y: 1037
+        width: 129
+        height: 140
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c2042bb2c75b03a0800000000000000
+      internalID: -6698163526908509499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_attack_sword_7
+      rect:
+        serializedVersion: 2
+        x: 1860
+        y: 1037
+        width: 128
+        height: 140
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 704d69fa04c4e1900800000000000000
+      internalID: 657046436350186503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_attack_sword_8
+      rect:
+        serializedVersion: 2
+        x: 2120
+        y: 1037
+        width: 127
+        height: 140
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3d237739419a8e50800000000000000
+      internalID: 6812417130000231738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_attack_sword_9
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 889
+        width: 115
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cd38a66bfc094890800000000000000
+      internalID: -7473427832746000952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_attack_sword_10
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 889
+        width: 115
+        height: 129
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88b3303f4c55acb10800000000000000
+      internalID: 2002507288698633096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_attack_sword_11
+      rect:
+        serializedVersion: 2
+        x: 571
+        y: 889
+        width: 115
+        height: 121
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fe71d01a137e6ed0800000000000000
+      internalID: -2418869394062868747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_attack_sword_12
+      rect:
+        serializedVersion: 2
+        x: 812
+        y: 889
+        width: 134
+        height: 121
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1726355fe26449f50800000000000000
+      internalID: 6887206897654653553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_attack_sword_13
+      rect:
+        serializedVersion: 2
+        x: 1051
+        y: 889
+        width: 155
+        height: 121
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89c3b4a4d81a574e0800000000000000
+      internalID: -1984502432577930088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_attack_sword_14
+      rect:
+        serializedVersion: 2
+        x: 1306
+        y: 889
+        width: 160
+        height: 121
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af20ccb7add9a1dd0800000000000000
+      internalID: -2514523880227601670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_attack_sword_15
+      rect:
+        serializedVersion: 2
+        x: 1562
+        y: 889
+        width: 164
+        height: 121
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31a4ee752f834d190800000000000000
+      internalID: -7938657629638866413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_attack_sword_16
+      rect:
+        serializedVersion: 2
+        x: 1821
+        y: 889
+        width: 165
+        height: 121
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 892dda41857ac7140800000000000000
+      internalID: 4718830506323333784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_attack_sword_17
+      rect:
+        serializedVersion: 2
+        x: 2081
+        y: 889
+        width: 165
+        height: 121
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df9e0e147d70f0a10800000000000000
+      internalID: 1877728190741408253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_attack_sword_18
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 741
+        width: 165
+        height: 121
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60541c839fd2c1e70800000000000000
+      internalID: 9087188696549115142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_attack_sword_19
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 741
+        width: 165
+        height: 118
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f596e61f38cf6210800000000000000
+      internalID: 1328500588390290929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_attack_sword_20
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 741
+        width: 195
+        height: 115
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35025c362655ac0e0800000000000000
+      internalID: -2248891182849122221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_attack_sword_22
+      rect:
+        serializedVersion: 2
+        x: 781
+        y: 741
+        width: 254
+        height: 112
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c64f76fb05e9247b0800000000000000
+      internalID: -5241452946660002708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_attack_sword_23
+      rect:
+        serializedVersion: 2
+        x: 1041
+        y: 741
+        width: 255
+        height: 113
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d76eed821c6094950800000000000000
+      internalID: 6433680969359615613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_attack_sword_24
+      rect:
+        serializedVersion: 2
+        x: 1302
+        y: 741
+        width: 255
+        height: 112
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d3aee67a00d22ee0800000000000000
+      internalID: -1287237800110939182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_attack_sword_25
+      rect:
+        serializedVersion: 2
+        x: 1572
+        y: 741
+        width: 246
+        height: 112
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef28e9059b7252320800000000000000
+      internalID: 2532474042340770558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_attack_sword_26
+      rect:
+        serializedVersion: 2
+        x: 1879
+        y: 741
+        width: 199
+        height: 112
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc299e577dc7fe150800000000000000
+      internalID: 5904074901344064204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_attack_sword_27
+      rect:
+        serializedVersion: 2
+        x: 2136
+        y: 741
+        width: 203
+        height: 112
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7629ca154c13238d0800000000000000
+      internalID: -2868175293427969433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_attack_sword_28
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 593
+        width: 204
+        height: 112
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adfb1caeb669de110800000000000000
+      internalID: 1291854058369433562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_attack_sword_29
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 593
+        width: 204
+        height: 112
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cff069016e8b8e6e0800000000000000
+      internalID: -1807991952128995332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_attack_sword_30
+      rect:
+        serializedVersion: 2
+        x: 574
+        y: 593
+        width: 205
+        height: 112
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d10402aa9607bba0800000000000000
+      internalID: -6073378311272922668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_attack_sword_31
+      rect:
+        serializedVersion: 2
+        x: 834
+        y: 593
+        width: 205
+        height: 112
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75823dfa16df040d0800000000000000
+      internalID: -3440471519307552681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_attack_sword_32
+      rect:
+        serializedVersion: 2
+        x: 1094
+        y: 593
+        width: 204
+        height: 112
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dd0213a260351760800000000000000
+      internalID: 7427896360618298838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_attack_sword_33
+      rect:
+        serializedVersion: 2
+        x: 1355
+        y: 593
+        width: 203
+        height: 112
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 088d568faf06a2e20800000000000000
+      internalID: 3326577905792047232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_attack_sword_34
+      rect:
+        serializedVersion: 2
+        x: 1615
+        y: 593
+        width: 203
+        height: 112
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0b37de3703e1ee90800000000000000
+      internalID: -6998062725698471156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_attack_sword_35
+      rect:
+        serializedVersion: 2
+        x: 1875
+        y: 593
+        width: 203
+        height: 112
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2510098c356b6600800000000000000
+      internalID: 462574697406534954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_attack_sword_36
+      rect:
+        serializedVersion: 2
+        x: 2136
+        y: 593
+        width: 202
+        height: 112
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2fcea60f268dfbb0800000000000000
+      internalID: -4900613282975527125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_attack_sword_37
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 445
+        width: 202
+        height: 112
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c165e16ef3b506a30800000000000000
+      internalID: 4206462381965858332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_attack_sword_38
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 445
+        width: 201
+        height: 112
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19601d84940b84c50800000000000000
+      internalID: 6649758678613296785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_attack_sword_39
+      rect:
+        serializedVersion: 2
+        x: 578
+        y: 445
+        width: 200
+        height: 112
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e04be1de61468fc0800000000000000
+      internalID: -3493032516755177242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_attack_sword_40
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 445
+        width: 199
+        height: 112
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b21260f7a24ef610800000000000000
+      internalID: 1656835001978852019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_attack_sword_41
+      rect:
+        serializedVersion: 2
+        x: 1099
+        y: 445
+        width: 199
+        height: 113
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 408d5459efcf03820800000000000000
+      internalID: 2896092730755504132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_attack_sword_42
+      rect:
+        serializedVersion: 2
+        x: 1360
+        y: 445
+        width: 197
+        height: 113
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 152b56b2a5656df70800000000000000
+      internalID: 9211645033108058705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_attack_sword_43
+      rect:
+        serializedVersion: 2
+        x: 1621
+        y: 445
+        width: 195
+        height: 113
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2123c68fafc5f830800000000000000
+      internalID: 4104414988205236525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_attack_sword_44
+      rect:
+        serializedVersion: 2
+        x: 1881
+        y: 445
+        width: 193
+        height: 114
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21beb4696938723e0800000000000000
+      internalID: -2078548020218303726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_attack_sword_45
+      rect:
+        serializedVersion: 2
+        x: 2141
+        y: 445
+        width: 192
+        height: 114
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43aa5a108b5cf54f0800000000000000
+      internalID: -837733611575334348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_attack_sword_46
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 297
+        width: 190
+        height: 115
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 467fb5f6c50fe8b00800000000000000
+      internalID: 832867260906076004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_attack_sword_47
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 297
+        width: 188
+        height: 116
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25f839f821461c840800000000000000
+      internalID: 5242581472116969298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_attack_sword_48
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 297
+        width: 186
+        height: 116
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ed591dfcf453f8f0800000000000000
+      internalID: -507968887407944219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_attack_sword_49
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 297
+        width: 182
+        height: 117
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3a1df3fdbacb6350800000000000000
+      internalID: 6011121044847139391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_attack_sword_50
+      rect:
+        serializedVersion: 2
+        x: 1099
+        y: 297
+        width: 178
+        height: 118
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69113b4ef89eb7520800000000000000
+      internalID: 2701009205765280150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_attack_sword_51
+      rect:
+        serializedVersion: 2
+        x: 1359
+        y: 297
+        width: 174
+        height: 119
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8788a31f4d22eae0800000000000000
+      internalID: -1521603906442328181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_attack_sword_52
+      rect:
+        serializedVersion: 2
+        x: 1620
+        y: 297
+        width: 169
+        height: 120
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdda217ad7c57b160800000000000000
+      internalID: 7041198237160746463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_attack_sword_53
+      rect:
+        serializedVersion: 2
+        x: 1881
+        y: 297
+        width: 163
+        height: 121
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64f7451f64fbcb4e0800000000000000
+      internalID: -1964485026022916282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_attack_sword_54
+      rect:
+        serializedVersion: 2
+        x: 2142
+        y: 297
+        width: 157
+        height: 122
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a42db8c759f15bb90800000000000000
+      internalID: -7226835300145966518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_attack_sword_55
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 149
+        width: 152
+        height: 122
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dde61624ba182c920800000000000000
+      internalID: 3009110073589984989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_attack_sword_56
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 149
+        width: 147
+        height: 123
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 999a36b6af24b2160800000000000000
+      internalID: 7001763688988518809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_attack_sword_57
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 149
+        width: 143
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e04916f0f538ec790800000000000000
+      internalID: -7507919084476853234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_attack_sword_58
+      rect:
+        serializedVersion: 2
+        x: 849
+        y: 149
+        width: 142
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa8e40242c32da640800000000000000
+      internalID: 5092766070864144554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_attack_sword_59
+      rect:
+        serializedVersion: 2
+        x: 1109
+        y: 149
+        width: 141
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 606a30eeb82925e90800000000000000
+      internalID: -7038402137935337978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_attack_sword_60
+      rect:
+        serializedVersion: 2
+        x: 1370
+        y: 149
+        width: 140
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c3e05fe3dcc24e30800000000000000
+      internalID: 4486373389439656903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_attack_sword_61
+      rect:
+        serializedVersion: 2
+        x: 1630
+        y: 149
+        width: 139
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd0b17b32a6ab3c10800000000000000
+      internalID: 2034402872400130271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_attack_sword_62
+      rect:
+        serializedVersion: 2
+        x: 1893
+        y: 149
+        width: 134
+        height: 126
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7634c5456005f5600800000000000000
+      internalID: 459173675130438503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_attack_sword_63
+      rect:
+        serializedVersion: 2
+        x: 2153
+        y: 149
+        width: 134
+        height: 126
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6afce9a462a535d0800000000000000
+      internalID: -3083379816633927060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_attack_sword_64
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 1
+        width: 135
+        height: 126
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3804e1cd565b3aff0800000000000000
+      internalID: -25977723744796541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_attack_sword_65
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 1
+        width: 133
+        height: 127
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7c609d20b815dda0800000000000000
+      internalID: -5920798990150898565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_attack_sword_66
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 1
+        width: 132
+        height: 127
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 815e1afd37741da20800000000000000
+      internalID: 3085325782724240664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_attack_sword_67
+      rect:
+        serializedVersion: 2
+        x: 852
+        y: 1
+        width: 132
+        height: 127
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44be41fa70b815b80800000000000000
+      internalID: -8407786164205589692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_attack_sword_68
+      rect:
+        serializedVersion: 2
+        x: 1112
+        y: 1
+        width: 132
+        height: 127
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afd6c813af7870350800000000000000
+      internalID: 5982900138627853818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_attack_sword_69
+      rect:
+        serializedVersion: 2
+        x: 1372
+        y: 1
+        width: 131
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa49143fe7402fc00800000000000000
+      internalID: 932813016112665770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_attack_sword_70
+      rect:
+        serializedVersion: 2
+        x: 1632
+        y: 1
+        width: 131
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 735e828d1ed90d360800000000000000
+      internalID: 7192422198230443319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_attack_sword_71
+      rect:
+        serializedVersion: 2
+        x: 1891
+        y: 1
+        width: 132
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6357d8ba249060190800000000000000
+      internalID: -7996693906399070922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_attack_sword_72
+      rect:
+        serializedVersion: 2
+        x: 2151
+        y: 1
+        width: 132
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7382c75d0ba79db50800000000000000
+      internalID: 6618456027312171063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: d310d8e128c030c43a418c52e756e01a
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      strawberryandsteel_2_hero_attack_sword_0: 3731646858946856011
+      strawberryandsteel_2_hero_attack_sword_1: 2607713965374031909
+      strawberryandsteel_2_hero_attack_sword_10: 2002507288698633096
+      strawberryandsteel_2_hero_attack_sword_11: -2418869394062868747
+      strawberryandsteel_2_hero_attack_sword_12: 6887206897654653553
+      strawberryandsteel_2_hero_attack_sword_13: -1984502432577930088
+      strawberryandsteel_2_hero_attack_sword_14: -2514523880227601670
+      strawberryandsteel_2_hero_attack_sword_15: -7938657629638866413
+      strawberryandsteel_2_hero_attack_sword_16: 4718830506323333784
+      strawberryandsteel_2_hero_attack_sword_17: 1877728190741408253
+      strawberryandsteel_2_hero_attack_sword_18: 9087188696549115142
+      strawberryandsteel_2_hero_attack_sword_19: 1328500588390290929
+      strawberryandsteel_2_hero_attack_sword_2: 7578490227453962435
+      strawberryandsteel_2_hero_attack_sword_20: -2248891182849122221
+      strawberryandsteel_2_hero_attack_sword_21: -6254203446305731922
+      strawberryandsteel_2_hero_attack_sword_22: -5241452946660002708
+      strawberryandsteel_2_hero_attack_sword_23: 6433680969359615613
+      strawberryandsteel_2_hero_attack_sword_24: -1287237800110939182
+      strawberryandsteel_2_hero_attack_sword_25: 2532474042340770558
+      strawberryandsteel_2_hero_attack_sword_26: 5904074901344064204
+      strawberryandsteel_2_hero_attack_sword_27: -2868175293427969433
+      strawberryandsteel_2_hero_attack_sword_28: 1291854058369433562
+      strawberryandsteel_2_hero_attack_sword_29: -1807991952128995332
+      strawberryandsteel_2_hero_attack_sword_3: -7223630241984270827
+      strawberryandsteel_2_hero_attack_sword_30: -6073378311272922668
+      strawberryandsteel_2_hero_attack_sword_31: -3440471519307552681
+      strawberryandsteel_2_hero_attack_sword_32: 7427896360618298838
+      strawberryandsteel_2_hero_attack_sword_33: 3326577905792047232
+      strawberryandsteel_2_hero_attack_sword_34: -6998062725698471156
+      strawberryandsteel_2_hero_attack_sword_35: 462574697406534954
+      strawberryandsteel_2_hero_attack_sword_36: -4900613282975527125
+      strawberryandsteel_2_hero_attack_sword_37: 4206462381965858332
+      strawberryandsteel_2_hero_attack_sword_38: 6649758678613296785
+      strawberryandsteel_2_hero_attack_sword_39: -3493032516755177242
+      strawberryandsteel_2_hero_attack_sword_4: 8739434326832928080
+      strawberryandsteel_2_hero_attack_sword_40: 1656835001978852019
+      strawberryandsteel_2_hero_attack_sword_41: 2896092730755504132
+      strawberryandsteel_2_hero_attack_sword_42: 9211645033108058705
+      strawberryandsteel_2_hero_attack_sword_43: 4104414988205236525
+      strawberryandsteel_2_hero_attack_sword_44: -2078548020218303726
+      strawberryandsteel_2_hero_attack_sword_45: -837733611575334348
+      strawberryandsteel_2_hero_attack_sword_46: 832867260906076004
+      strawberryandsteel_2_hero_attack_sword_47: 5242581472116969298
+      strawberryandsteel_2_hero_attack_sword_48: -507968887407944219
+      strawberryandsteel_2_hero_attack_sword_49: 6011121044847139391
+      strawberryandsteel_2_hero_attack_sword_5: 970182429282790481
+      strawberryandsteel_2_hero_attack_sword_50: 2701009205765280150
+      strawberryandsteel_2_hero_attack_sword_51: -1521603906442328181
+      strawberryandsteel_2_hero_attack_sword_52: 7041198237160746463
+      strawberryandsteel_2_hero_attack_sword_53: -1964485026022916282
+      strawberryandsteel_2_hero_attack_sword_54: -7226835300145966518
+      strawberryandsteel_2_hero_attack_sword_55: 3009110073589984989
+      strawberryandsteel_2_hero_attack_sword_56: 7001763688988518809
+      strawberryandsteel_2_hero_attack_sword_57: -7507919084476853234
+      strawberryandsteel_2_hero_attack_sword_58: 5092766070864144554
+      strawberryandsteel_2_hero_attack_sword_59: -7038402137935337978
+      strawberryandsteel_2_hero_attack_sword_6: -6698163526908509499
+      strawberryandsteel_2_hero_attack_sword_60: 4486373389439656903
+      strawberryandsteel_2_hero_attack_sword_61: 2034402872400130271
+      strawberryandsteel_2_hero_attack_sword_62: 459173675130438503
+      strawberryandsteel_2_hero_attack_sword_63: -3083379816633927060
+      strawberryandsteel_2_hero_attack_sword_64: -25977723744796541
+      strawberryandsteel_2_hero_attack_sword_65: -5920798990150898565
+      strawberryandsteel_2_hero_attack_sword_66: 3085325782724240664
+      strawberryandsteel_2_hero_attack_sword_67: -8407786164205589692
+      strawberryandsteel_2_hero_attack_sword_68: 5982900138627853818
+      strawberryandsteel_2_hero_attack_sword_69: 932813016112665770
+      strawberryandsteel_2_hero_attack_sword_7: 657046436350186503
+      strawberryandsteel_2_hero_attack_sword_70: 7192422198230443319
+      strawberryandsteel_2_hero_attack_sword_71: -7996693906399070922
+      strawberryandsteel_2_hero_attack_sword_72: 6618456027312171063
+      strawberryandsteel_2_hero_attack_sword_8: 6812417130000231738
+      strawberryandsteel_2_hero_attack_sword_9: -7473427832746000952
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

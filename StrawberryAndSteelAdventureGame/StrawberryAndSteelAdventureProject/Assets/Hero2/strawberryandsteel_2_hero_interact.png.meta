@@ -1,0 +1,2002 @@
+fileFormatVersion: 2
+guid: f9820e9591a6a2d4cbe60facfaf82ffc
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3881876207837041302
+    second: strawberryandsteel_2_hero_interact_0
+  - first:
+      213: 7739525040158066333
+    second: strawberryandsteel_2_hero_interact_1
+  - first:
+      213: 6619816052873129262
+    second: strawberryandsteel_2_hero_interact_2
+  - first:
+      213: 3819978708349227496
+    second: strawberryandsteel_2_hero_interact_3
+  - first:
+      213: -3141395184836589784
+    second: strawberryandsteel_2_hero_interact_4
+  - first:
+      213: -2825790670680176060
+    second: strawberryandsteel_2_hero_interact_5
+  - first:
+      213: 5913851249611372651
+    second: strawberryandsteel_2_hero_interact_6
+  - first:
+      213: 2082770576278867642
+    second: strawberryandsteel_2_hero_interact_7
+  - first:
+      213: 531314022228015389
+    second: strawberryandsteel_2_hero_interact_8
+  - first:
+      213: 178748471998096583
+    second: strawberryandsteel_2_hero_interact_9
+  - first:
+      213: -4401420083823895625
+    second: strawberryandsteel_2_hero_interact_10
+  - first:
+      213: -2812044139365796856
+    second: strawberryandsteel_2_hero_interact_11
+  - first:
+      213: -2257189397400770997
+    second: strawberryandsteel_2_hero_interact_12
+  - first:
+      213: 7950335125069969170
+    second: strawberryandsteel_2_hero_interact_13
+  - first:
+      213: 604100776012196107
+    second: strawberryandsteel_2_hero_interact_14
+  - first:
+      213: 7263792676523358642
+    second: strawberryandsteel_2_hero_interact_15
+  - first:
+      213: -7719807734537097866
+    second: strawberryandsteel_2_hero_interact_16
+  - first:
+      213: 4064455011189528761
+    second: strawberryandsteel_2_hero_interact_17
+  - first:
+      213: 5883240248659267522
+    second: strawberryandsteel_2_hero_interact_18
+  - first:
+      213: 3441480924455304362
+    second: strawberryandsteel_2_hero_interact_19
+  - first:
+      213: -6319744892623029541
+    second: strawberryandsteel_2_hero_interact_20
+  - first:
+      213: -8764137302351405873
+    second: strawberryandsteel_2_hero_interact_21
+  - first:
+      213: 4116971593323473771
+    second: strawberryandsteel_2_hero_interact_22
+  - first:
+      213: 609075995714585594
+    second: strawberryandsteel_2_hero_interact_23
+  - first:
+      213: 8946926510767728313
+    second: strawberryandsteel_2_hero_interact_24
+  - first:
+      213: -8240777656476905071
+    second: strawberryandsteel_2_hero_interact_25
+  - first:
+      213: 3394685302583867552
+    second: strawberryandsteel_2_hero_interact_26
+  - first:
+      213: 9085252438418648315
+    second: strawberryandsteel_2_hero_interact_27
+  - first:
+      213: 6240359384506443118
+    second: strawberryandsteel_2_hero_interact_28
+  - first:
+      213: 149544148788520740
+    second: strawberryandsteel_2_hero_interact_29
+  - first:
+      213: -1569843255467971129
+    second: strawberryandsteel_2_hero_interact_30
+  - first:
+      213: -89151427598097433
+    second: strawberryandsteel_2_hero_interact_31
+  - first:
+      213: -8247903342561063153
+    second: strawberryandsteel_2_hero_interact_32
+  - first:
+      213: -2806002199193140462
+    second: strawberryandsteel_2_hero_interact_33
+  - first:
+      213: 298504991761455812
+    second: strawberryandsteel_2_hero_interact_34
+  - first:
+      213: 7245862255328979580
+    second: strawberryandsteel_2_hero_interact_35
+  - first:
+      213: 6441891614871213420
+    second: strawberryandsteel_2_hero_interact_36
+  - first:
+      213: -6564204636613488180
+    second: strawberryandsteel_2_hero_interact_37
+  - first:
+      213: 6478009162714678416
+    second: strawberryandsteel_2_hero_interact_38
+  - first:
+      213: -4219605987400302357
+    second: strawberryandsteel_2_hero_interact_39
+  - first:
+      213: -1235198094072802788
+    second: strawberryandsteel_2_hero_interact_40
+  - first:
+      213: 1974727608096248916
+    second: strawberryandsteel_2_hero_interact_41
+  - first:
+      213: 8818923539730463517
+    second: strawberryandsteel_2_hero_interact_42
+  - first:
+      213: 2222390823465342103
+    second: strawberryandsteel_2_hero_interact_43
+  - first:
+      213: 1549390827082732137
+    second: strawberryandsteel_2_hero_interact_44
+  - first:
+      213: -7108764597531741175
+    second: strawberryandsteel_2_hero_interact_45
+  - first:
+      213: 7456067743753821066
+    second: strawberryandsteel_2_hero_interact_46
+  - first:
+      213: 258657863642914864
+    second: strawberryandsteel_2_hero_interact_47
+  - first:
+      213: 3246312247375233383
+    second: strawberryandsteel_2_hero_interact_48
+  - first:
+      213: 2389268143090686879
+    second: strawberryandsteel_2_hero_interact_49
+  - first:
+      213: -5933886095658882266
+    second: strawberryandsteel_2_hero_interact_50
+  - first:
+      213: -6348856569054867893
+    second: strawberryandsteel_2_hero_interact_51
+  - first:
+      213: -7045720230073154848
+    second: strawberryandsteel_2_hero_interact_52
+  - first:
+      213: -2069890732006697708
+    second: strawberryandsteel_2_hero_interact_53
+  - first:
+      213: -1494896053933123982
+    second: strawberryandsteel_2_hero_interact_54
+  - first:
+      213: 7537883886096669481
+    second: strawberryandsteel_2_hero_interact_55
+  - first:
+      213: 5180227667721579893
+    second: strawberryandsteel_2_hero_interact_56
+  - first:
+      213: 8360598097534076151
+    second: strawberryandsteel_2_hero_interact_57
+  - first:
+      213: -1956222078404946781
+    second: strawberryandsteel_2_hero_interact_58
+  - first:
+      213: 7262239626115726774
+    second: strawberryandsteel_2_hero_interact_59
+  - first:
+      213: -7655605606325441566
+    second: strawberryandsteel_2_hero_interact_60
+  - first:
+      213: 2718753492300088089
+    second: strawberryandsteel_2_hero_interact_61
+  - first:
+      213: 2281179860136205152
+    second: strawberryandsteel_2_hero_interact_62
+  - first:
+      213: -1299962218636919418
+    second: strawberryandsteel_2_hero_interact_63
+  - first:
+      213: 5222023250876936216
+    second: strawberryandsteel_2_hero_interact_64
+  - first:
+      213: 66608131011749388
+    second: strawberryandsteel_2_hero_interact_65
+  - first:
+      213: 1694621809553244377
+    second: strawberryandsteel_2_hero_interact_66
+  - first:
+      213: -7852560580010782898
+    second: strawberryandsteel_2_hero_interact_67
+  - first:
+      213: 6757077667240871436
+    second: strawberryandsteel_2_hero_interact_68
+  - first:
+      213: -3377836730736488811
+    second: strawberryandsteel_2_hero_interact_69
+  - first:
+      213: -2071181490190077804
+    second: strawberryandsteel_2_hero_interact_70
+  - first:
+      213: -3631371101121638594
+    second: strawberryandsteel_2_hero_interact_71
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_interact_0
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 1744
+        width: 186
+        height: 242
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 692da2e08d13fd530800000000000000
+      internalID: 3881876207837041302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_interact_1
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 1744
+        width: 186
+        height: 242
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d96ccdca401586b60800000000000000
+      internalID: 7739525040158066333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_interact_2
+      rect:
+        serializedVersion: 2
+        x: 525
+        y: 1744
+        width: 186
+        height: 242
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2d6ee570af4edb50800000000000000
+      internalID: 6619816052873129262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_interact_3
+      rect:
+        serializedVersion: 2
+        x: 785
+        y: 1744
+        width: 187
+        height: 242
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e116b8656a430530800000000000000
+      internalID: 3819978708349227496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_interact_4
+      rect:
+        serializedVersion: 2
+        x: 1045
+        y: 1744
+        width: 189
+        height: 242
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82741b429b58764d0800000000000000
+      internalID: -3141395184836589784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_interact_5
+      rect:
+        serializedVersion: 2
+        x: 1305
+        y: 1744
+        width: 192
+        height: 242
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44ace705b56c8c8d0800000000000000
+      internalID: -2825790670680176060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_interact_6
+      rect:
+        serializedVersion: 2
+        x: 1565
+        y: 1744
+        width: 194
+        height: 242
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b68f59be068321250800000000000000
+      internalID: 5913851249611372651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_interact_7
+      rect:
+        serializedVersion: 2
+        x: 1825
+        y: 1744
+        width: 197
+        height: 241
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abeccbbddcc77ec10800000000000000
+      internalID: 2082770576278867642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_interact_8
+      rect:
+        serializedVersion: 2
+        x: 2084
+        y: 1744
+        width: 200
+        height: 241
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d19b517c94b9f5700800000000000000
+      internalID: 531314022228015389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_interact_9
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 1495
+        width: 203
+        height: 241
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c42799c9ca0b7200800000000000000
+      internalID: 178748471998096583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_interact_10
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 1495
+        width: 205
+        height: 240
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bb1864e0c30be2c0800000000000000
+      internalID: -4401420083823895625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_interact_11
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 1495
+        width: 209
+        height: 240
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 804f16c01cc99f8d0800000000000000
+      internalID: -2812044139365796856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_interact_12
+      rect:
+        serializedVersion: 2
+        x: 783
+        y: 1495
+        width: 209
+        height: 240
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b462621c33adca0e0800000000000000
+      internalID: -2257189397400770997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_interact_13
+      rect:
+        serializedVersion: 2
+        x: 1043
+        y: 1495
+        width: 211
+        height: 240
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2173b1f6ca3455e60800000000000000
+      internalID: 7950335125069969170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_interact_14
+      rect:
+        serializedVersion: 2
+        x: 1303
+        y: 1495
+        width: 214
+        height: 240
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b09aeb28472326800800000000000000
+      internalID: 604100776012196107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_interact_15
+      rect:
+        serializedVersion: 2
+        x: 1563
+        y: 1495
+        width: 216
+        height: 240
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b9324e34fc2ec460800000000000000
+      internalID: 7263792676523358642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_interact_16
+      rect:
+        serializedVersion: 2
+        x: 1823
+        y: 1495
+        width: 221
+        height: 239
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67d6a9844cbbdd490800000000000000
+      internalID: -7719807734537097866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_interact_17
+      rect:
+        serializedVersion: 2
+        x: 2083
+        y: 1495
+        width: 225
+        height: 239
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b8128b5c48d76830800000000000000
+      internalID: 4064455011189528761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_interact_18
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 1246
+        width: 229
+        height: 239
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cfcd9dd5d775a150800000000000000
+      internalID: 5883240248659267522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_interact_19
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 1246
+        width: 232
+        height: 239
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aacf073caa892cf20800000000000000
+      internalID: 3441480924455304362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_interact_20
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 1246
+        width: 236
+        height: 239
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bda7d1ce081cb48a0800000000000000
+      internalID: -6319744892623029541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_interact_21
+      rect:
+        serializedVersion: 2
+        x: 783
+        y: 1246
+        width: 240
+        height: 239
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcc1892de878f5680800000000000000
+      internalID: -8764137302351405873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_interact_22
+      rect:
+        serializedVersion: 2
+        x: 1043
+        y: 1246
+        width: 242
+        height: 239
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6b6b6af9db622930800000000000000
+      internalID: 4116971593323473771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_interact_23
+      rect:
+        serializedVersion: 2
+        x: 1302
+        y: 1246
+        width: 245
+        height: 239
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af309cd146fd37800800000000000000
+      internalID: 609075995714585594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_interact_24
+      rect:
+        serializedVersion: 2
+        x: 1561
+        y: 1246
+        width: 248
+        height: 238
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b6e5d9324ed92c70800000000000000
+      internalID: 8946926510767728313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_interact_25
+      rect:
+        serializedVersion: 2
+        x: 1821
+        y: 1246
+        width: 249
+        height: 238
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 191d7b80260e2ad80800000000000000
+      internalID: -8240777656476905071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_interact_26
+      rect:
+        serializedVersion: 2
+        x: 2081
+        y: 1246
+        width: 250
+        height: 238
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a830c00c485c1f20800000000000000
+      internalID: 3394685302583867552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_interact_27
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 997
+        width: 251
+        height: 238
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfce1bef4fc451e70800000000000000
+      internalID: 9085252438418648315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_interact_28
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 997
+        width: 253
+        height: 238
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6528402cc53a9650800000000000000
+      internalID: 6240359384506443118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_interact_29
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 997
+        width: 255
+        height: 238
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42727ca6c99431200800000000000000
+      internalID: 149544148788520740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_interact_30
+      rect:
+        serializedVersion: 2
+        x: 782
+        y: 997
+        width: 255
+        height: 238
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cde9c460ebc63ae0800000000000000
+      internalID: -1569843255467971129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_interact_31
+      rect:
+        serializedVersion: 2
+        x: 1042
+        y: 997
+        width: 257
+        height: 238
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e3ebcabf3543cef0800000000000000
+      internalID: -89151427598097433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_interact_32
+      rect:
+        serializedVersion: 2
+        x: 1303
+        y: 997
+        width: 256
+        height: 238
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0f04e4fb9f898d80800000000000000
+      internalID: -8247903342561063153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_interact_33
+      rect:
+        serializedVersion: 2
+        x: 1563
+        y: 997
+        width: 256
+        height: 238
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 213c02eddd31f09d0800000000000000
+      internalID: -2806002199193140462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_interact_34
+      rect:
+        serializedVersion: 2
+        x: 1824
+        y: 997
+        width: 254
+        height: 238
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ca5f9d55b0842400800000000000000
+      internalID: 298504991761455812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_interact_35
+      rect:
+        serializedVersion: 2
+        x: 2085
+        y: 997
+        width: 253
+        height: 238
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7a6b4cb4597e8460800000000000000
+      internalID: 7245862255328979580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_interact_36
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 748
+        width: 252
+        height: 238
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6557f90b42366950800000000000000
+      internalID: 6441891614871213420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_interact_37
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 748
+        width: 252
+        height: 238
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc15ea169a247e4a0800000000000000
+      internalID: -6564204636613488180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_interact_38
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 748
+        width: 251
+        height: 238
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0948553f20386e950800000000000000
+      internalID: 6478009162714678416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_interact_39
+      rect:
+        serializedVersion: 2
+        x: 788
+        y: 748
+        width: 250
+        height: 238
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be0c4ecf5b2f075c0800000000000000
+      internalID: -4219605987400302357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_interact_40
+      rect:
+        serializedVersion: 2
+        x: 1049
+        y: 748
+        width: 249
+        height: 238
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c121d87b0e1bbdee0800000000000000
+      internalID: -1235198094072802788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_interact_41
+      rect:
+        serializedVersion: 2
+        x: 1309
+        y: 748
+        width: 249
+        height: 238
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 454dbb80c44a76b10800000000000000
+      internalID: 1974727608096248916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_interact_42
+      rect:
+        serializedVersion: 2
+        x: 1569
+        y: 748
+        width: 249
+        height: 238
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1bf6f61c3c136a70800000000000000
+      internalID: 8818923539730463517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_interact_43
+      rect:
+        serializedVersion: 2
+        x: 1829
+        y: 748
+        width: 249
+        height: 238
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7945db0eda487de10800000000000000
+      internalID: 2222390823465342103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_interact_44
+      rect:
+        serializedVersion: 2
+        x: 2089
+        y: 748
+        width: 249
+        height: 238
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 962d38a8fba808510800000000000000
+      internalID: 1549390827082732137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_interact_45
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 499
+        width: 248
+        height: 238
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9047f3c2348985d90800000000000000
+      internalID: -7108764597531741175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_interact_46
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 499
+        width: 247
+        height: 238
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8bd1b7eb16497760800000000000000
+      internalID: 7456067743753821066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_interact_47
+      rect:
+        serializedVersion: 2
+        x: 529
+        y: 499
+        width: 246
+        height: 239
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0302cc0e4ffe69300800000000000000
+      internalID: 258657863642914864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_interact_48
+      rect:
+        serializedVersion: 2
+        x: 789
+        y: 499
+        width: 244
+        height: 238
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7610dce0ac73d0d20800000000000000
+      internalID: 3246312247375233383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_interact_49
+      rect:
+        serializedVersion: 2
+        x: 1049
+        y: 499
+        width: 243
+        height: 239
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9bd31e97b2682120800000000000000
+      internalID: 2389268143090686879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_interact_50
+      rect:
+        serializedVersion: 2
+        x: 1309
+        y: 499
+        width: 243
+        height: 239
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62b6f9af80a96ada0800000000000000
+      internalID: -5933886095658882266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_interact_51
+      rect:
+        serializedVersion: 2
+        x: 1569
+        y: 499
+        width: 242
+        height: 239
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4e449f869454e7a0800000000000000
+      internalID: -6348856569054867893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_interact_52
+      rect:
+        serializedVersion: 2
+        x: 1829
+        y: 499
+        width: 239
+        height: 239
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e2c4b3d7c2983e90800000000000000
+      internalID: -7045720230073154848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_interact_53
+      rect:
+        serializedVersion: 2
+        x: 2089
+        y: 499
+        width: 237
+        height: 239
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4151ed298554643e0800000000000000
+      internalID: -2069890732006697708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_interact_54
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 250
+        width: 235
+        height: 239
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 276de2195ff014be0800000000000000
+      internalID: -1494896053933123982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_interact_55
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 250
+        width: 234
+        height: 240
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92bdeecf471fb9860800000000000000
+      internalID: 7537883886096669481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_interact_56
+      rect:
+        serializedVersion: 2
+        x: 529
+        y: 250
+        width: 231
+        height: 240
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57de1362e9dd3e740800000000000000
+      internalID: 5180227667721579893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_interact_57
+      rect:
+        serializedVersion: 2
+        x: 789
+        y: 250
+        width: 229
+        height: 241
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f443516cafc60470800000000000000
+      internalID: 8360598097534076151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_interact_58
+      rect:
+        serializedVersion: 2
+        x: 1049
+        y: 250
+        width: 227
+        height: 241
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a495ea526a1ad4e0800000000000000
+      internalID: -1956222078404946781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_interact_59
+      rect:
+        serializedVersion: 2
+        x: 1309
+        y: 250
+        width: 224
+        height: 241
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bdb4648678a8c460800000000000000
+      internalID: 7262239626115726774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_interact_60
+      rect:
+        serializedVersion: 2
+        x: 1569
+        y: 250
+        width: 221
+        height: 241
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ebab7e1343d1c590800000000000000
+      internalID: -7655605606325441566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_interact_61
+      rect:
+        serializedVersion: 2
+        x: 1829
+        y: 250
+        width: 218
+        height: 242
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 913466c85e3fab520800000000000000
+      internalID: 2718753492300088089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_interact_62
+      rect:
+        serializedVersion: 2
+        x: 2089
+        y: 250
+        width: 215
+        height: 243
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06b91302ff068af10800000000000000
+      internalID: 2281179860136205152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_interact_63
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 1
+        width: 211
+        height: 243
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68db7b8ef3b95fde0800000000000000
+      internalID: -1299962218636919418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_interact_64
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 1
+        width: 208
+        height: 243
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 810b95daa7a587840800000000000000
+      internalID: 5222023250876936216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_interact_65
+      rect:
+        serializedVersion: 2
+        x: 529
+        y: 1
+        width: 205
+        height: 244
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c06ab140eb3ace000800000000000000
+      internalID: 66608131011749388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_interact_66
+      rect:
+        serializedVersion: 2
+        x: 789
+        y: 1
+        width: 201
+        height: 244
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d00d0bae81848710800000000000000
+      internalID: 1694621809553244377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_interact_67
+      rect:
+        serializedVersion: 2
+        x: 1049
+        y: 1
+        width: 197
+        height: 245
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4fc833d1c9160390800000000000000
+      internalID: -7852560580010782898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_interact_68
+      rect:
+        serializedVersion: 2
+        x: 1309
+        y: 1
+        width: 194
+        height: 245
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c060e9b7656f5cd50800000000000000
+      internalID: 6757077667240871436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_interact_69
+      rect:
+        serializedVersion: 2
+        x: 1569
+        y: 1
+        width: 193
+        height: 246
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59e4f23d3638f11d0800000000000000
+      internalID: -3377836730736488811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_interact_70
+      rect:
+        serializedVersion: 2
+        x: 1829
+        y: 1
+        width: 189
+        height: 246
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4903bd3886fa143e0800000000000000
+      internalID: -2071181490190077804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberryandsteel_2_hero_interact_71
+      rect:
+        serializedVersion: 2
+        x: 2089
+        y: 1
+        width: 186
+        height: 247
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3f860e2937ca9dc0800000000000000
+      internalID: -3631371101121638594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      strawberryandsteel_2_hero_interact_0: 3881876207837041302
+      strawberryandsteel_2_hero_interact_1: 7739525040158066333
+      strawberryandsteel_2_hero_interact_10: -4401420083823895625
+      strawberryandsteel_2_hero_interact_11: -2812044139365796856
+      strawberryandsteel_2_hero_interact_12: -2257189397400770997
+      strawberryandsteel_2_hero_interact_13: 7950335125069969170
+      strawberryandsteel_2_hero_interact_14: 604100776012196107
+      strawberryandsteel_2_hero_interact_15: 7263792676523358642
+      strawberryandsteel_2_hero_interact_16: -7719807734537097866
+      strawberryandsteel_2_hero_interact_17: 4064455011189528761
+      strawberryandsteel_2_hero_interact_18: 5883240248659267522
+      strawberryandsteel_2_hero_interact_19: 3441480924455304362
+      strawberryandsteel_2_hero_interact_2: 6619816052873129262
+      strawberryandsteel_2_hero_interact_20: -6319744892623029541
+      strawberryandsteel_2_hero_interact_21: -8764137302351405873
+      strawberryandsteel_2_hero_interact_22: 4116971593323473771
+      strawberryandsteel_2_hero_interact_23: 609075995714585594
+      strawberryandsteel_2_hero_interact_24: 8946926510767728313
+      strawberryandsteel_2_hero_interact_25: -8240777656476905071
+      strawberryandsteel_2_hero_interact_26: 3394685302583867552
+      strawberryandsteel_2_hero_interact_27: 9085252438418648315
+      strawberryandsteel_2_hero_interact_28: 6240359384506443118
+      strawberryandsteel_2_hero_interact_29: 149544148788520740
+      strawberryandsteel_2_hero_interact_3: 3819978708349227496
+      strawberryandsteel_2_hero_interact_30: -1569843255467971129
+      strawberryandsteel_2_hero_interact_31: -89151427598097433
+      strawberryandsteel_2_hero_interact_32: -8247903342561063153
+      strawberryandsteel_2_hero_interact_33: -2806002199193140462
+      strawberryandsteel_2_hero_interact_34: 298504991761455812
+      strawberryandsteel_2_hero_interact_35: 7245862255328979580
+      strawberryandsteel_2_hero_interact_36: 6441891614871213420
+      strawberryandsteel_2_hero_interact_37: -6564204636613488180
+      strawberryandsteel_2_hero_interact_38: 6478009162714678416
+      strawberryandsteel_2_hero_interact_39: -4219605987400302357
+      strawberryandsteel_2_hero_interact_4: -3141395184836589784
+      strawberryandsteel_2_hero_interact_40: -1235198094072802788
+      strawberryandsteel_2_hero_interact_41: 1974727608096248916
+      strawberryandsteel_2_hero_interact_42: 8818923539730463517
+      strawberryandsteel_2_hero_interact_43: 2222390823465342103
+      strawberryandsteel_2_hero_interact_44: 1549390827082732137
+      strawberryandsteel_2_hero_interact_45: -7108764597531741175
+      strawberryandsteel_2_hero_interact_46: 7456067743753821066
+      strawberryandsteel_2_hero_interact_47: 258657863642914864
+      strawberryandsteel_2_hero_interact_48: 3246312247375233383
+      strawberryandsteel_2_hero_interact_49: 2389268143090686879
+      strawberryandsteel_2_hero_interact_5: -2825790670680176060
+      strawberryandsteel_2_hero_interact_50: -5933886095658882266
+      strawberryandsteel_2_hero_interact_51: -6348856569054867893
+      strawberryandsteel_2_hero_interact_52: -7045720230073154848
+      strawberryandsteel_2_hero_interact_53: -2069890732006697708
+      strawberryandsteel_2_hero_interact_54: -1494896053933123982
+      strawberryandsteel_2_hero_interact_55: 7537883886096669481
+      strawberryandsteel_2_hero_interact_56: 5180227667721579893
+      strawberryandsteel_2_hero_interact_57: 8360598097534076151
+      strawberryandsteel_2_hero_interact_58: -1956222078404946781
+      strawberryandsteel_2_hero_interact_59: 7262239626115726774
+      strawberryandsteel_2_hero_interact_6: 5913851249611372651
+      strawberryandsteel_2_hero_interact_60: -7655605606325441566
+      strawberryandsteel_2_hero_interact_61: 2718753492300088089
+      strawberryandsteel_2_hero_interact_62: 2281179860136205152
+      strawberryandsteel_2_hero_interact_63: -1299962218636919418
+      strawberryandsteel_2_hero_interact_64: 5222023250876936216
+      strawberryandsteel_2_hero_interact_65: 66608131011749388
+      strawberryandsteel_2_hero_interact_66: 1694621809553244377
+      strawberryandsteel_2_hero_interact_67: -7852560580010782898
+      strawberryandsteel_2_hero_interact_68: 6757077667240871436
+      strawberryandsteel_2_hero_interact_69: -3377836730736488811
+      strawberryandsteel_2_hero_interact_7: 2082770576278867642
+      strawberryandsteel_2_hero_interact_70: -2071181490190077804
+      strawberryandsteel_2_hero_interact_71: -3631371101121638594
+      strawberryandsteel_2_hero_interact_8: 531314022228015389
+      strawberryandsteel_2_hero_interact_9: 178748471998096583
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
