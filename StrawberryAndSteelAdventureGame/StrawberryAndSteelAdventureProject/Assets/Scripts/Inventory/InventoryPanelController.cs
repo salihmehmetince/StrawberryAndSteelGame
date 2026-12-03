@@ -1,4 +1,3 @@
-
 using System;
 using System.Collections.Generic;
 using System.Text;
@@ -52,6 +51,7 @@ public class InventoryPanelController : MonoBehaviour
     [SerializeField] private TMP_Text ManaText;
     [SerializeField] private TMP_Text MovementSpeedText;
     [SerializeField] private TMP_Text AttackSpeedText;
+    [SerializeField] private TMP_Text CriticalChanceText;
     [SerializeField] private TMP_Text CriticalDamageText;
     [SerializeField] private TMP_Text RangedAttackText;
     [SerializeField] private TMP_Text SpellAttackText;
@@ -879,6 +879,9 @@ public class InventoryPanelController : MonoBehaviour
         if (AttackSpeedText != null)
             AttackSpeedText.text = stats.AttackSpeed.ToString("0.##");
 
+        if (CriticalChanceText != null)
+            CriticalChanceText.text = stats.CriticalChance.ToString("0.##");
+
         if (CriticalDamageText != null)
             CriticalDamageText.text = stats.CriticalDamage.ToString("0.##");
 
@@ -911,6 +914,9 @@ public class InventoryPanelController : MonoBehaviour
 
         if (AttackSpeedText != null)
             AttackSpeedText.text = "0";
+
+        if (CriticalChanceText != null)
+            CriticalChanceText.text = "0";
 
         if (CriticalDamageText != null)
             CriticalDamageText.text = "0";

@@ -63,58 +63,69 @@ public class PlayerCharacterLevelStatsService
             return null;
         }
 
+        int levelIncreaseCount = definition.Level - 1;
+
         return new PlayerCharacterLevelStats
         {
             Level = definition.Level,
 
             MaxHealth =
                 definition.BaseMaxHealth +
-                definition.HealthIncrease +
+                levelIncreaseCount * definition.HealthIncrease +
                 Mathf.RoundToInt(
                     GetTotalEquipmentModifier(playerId, StatType.MaxHealth)
                 ),
 
             MaxMana =
                 definition.BaseMaxMana +
-                definition.ManaIncrease +
+                levelIncreaseCount * definition.ManaIncrease +
                 Mathf.RoundToInt(
                     GetTotalEquipmentModifier(playerId, StatType.MaxMana)
                 ),
 
             Attack =
                 definition.BaseAttack +
+                levelIncreaseCount * definition.AttackIncrease +
                 GetTotalEquipmentModifier(playerId, StatType.Attack),
 
             Defense =
                 definition.BaseDefense +
+                levelIncreaseCount * definition.DefenseIncrease +
                 GetTotalEquipmentModifier(playerId, StatType.Defense),
 
             MovementSpeed =
                 definition.BaseMovementSpeed +
-                definition.MovementSpeedIncrease,
+                levelIncreaseCount * definition.MovementSpeedIncrease +
+                GetTotalEquipmentModifier(playerId, StatType.MovementSpeed),
 
             AttackSpeed =
                 definition.BaseAttackSpeed +
+                levelIncreaseCount * definition.AttackSpeedIncrease +
                 GetTotalEquipmentModifier(playerId, StatType.AttackSpeed),
 
             CriticalChance =
                 definition.BaseCriticalChance +
+                levelIncreaseCount * definition.CriticalChanceIncrease +
                 GetTotalEquipmentModifier(playerId, StatType.CriticalChance),
 
             CriticalDamage =
                 definition.BaseCriticalDamage +
+                levelIncreaseCount * definition.CriticalDamageIncrease +
                 GetTotalEquipmentModifier(playerId, StatType.CriticalDamage),
 
             RangedAttack =
                 definition.BaseRangedAttack +
+                levelIncreaseCount * definition.RangedAttackIncrease +
                 GetTotalEquipmentModifier(playerId, StatType.RangedAttack),
 
             SpellAttack =
                 definition.BaseSpellAttack +
+                levelIncreaseCount * definition.SpellAttackIncrease +
                 GetTotalEquipmentModifier(playerId, StatType.MagicAttack),
 
             HealingPower =
                 definition.BaseHealingPower +
+                levelIncreaseCount * definition.HealingPowerIncrease +
                 GetTotalEquipmentModifier(playerId, StatType.HealingPower)
         };
     }

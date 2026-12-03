@@ -1,4 +1,3 @@
-
 using System;
 
 public class GameSettingsService
@@ -25,7 +24,8 @@ public class GameSettingsService
             GameSettingsId = 1,
             AudioLevel = 1f,
             MusicLevel = 1f,
-            Sensitivity = 1f
+            Sensitivity = 1f,
+            ShowStats = false
         };
 
         return gameSettingsRepository.Add(settings) > 0;
@@ -34,7 +34,8 @@ public class GameSettingsService
     public bool UpdateSettings(
         float audioLevel,
         float musicLevel,
-        float sensitivity)
+        float sensitivity,
+        bool showStats)
     {
         if (!IsValidLevel(audioLevel) ||
             !IsValidLevel(musicLevel) ||
@@ -51,6 +52,7 @@ public class GameSettingsService
         settings.AudioLevel = audioLevel;
         settings.MusicLevel = musicLevel;
         settings.Sensitivity = sensitivity;
+        settings.ShowStats = showStats;
 
         return gameSettingsRepository.Update(settings);
     }

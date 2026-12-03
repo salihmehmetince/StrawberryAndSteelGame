@@ -3,7 +3,7 @@ using SQLite;
 
 public static class DatabaseInitializer
 {
-    private const int CurrentSchemaVersion = 12;
+    private const int CurrentSchemaVersion = 15;
 
     private const int RangedWeaponItemTypeId = 5;
 
@@ -193,7 +193,9 @@ public static class DatabaseInitializer
                 MusicLevel REAL NOT NULL
                     CHECK (MusicLevel BETWEEN 0 AND 1),
                 Sensitivity REAL NOT NULL
-                    CHECK (Sensitivity BETWEEN 0 AND 1)
+                    CHECK (Sensitivity BETWEEN 0 AND 1),
+                ShowStats INTEGER NOT NULL DEFAULT 0
+                    CHECK (ShowStats IN (0, 1))
             );
         ");
 
@@ -269,31 +271,45 @@ public static class DatabaseInitializer
         ");
 
         database.Execute(@"
-            CREATE TABLE IF NOT EXISTS CharacterLevelDefinition
-            (
-                CharacterLevelDefinitionId INTEGER PRIMARY KEY AUTOINCREMENT,
-                Level INTEGER NOT NULL UNIQUE,
-                RequiredTotalXP INTEGER NOT NULL UNIQUE,
+    CREATE TABLE IF NOT EXISTS CharacterLevelDefinition
+    (
+        CharacterLevelDefinitionId INTEGER PRIMARY KEY AUTOINCREMENT,
+        Level INTEGER NOT NULL UNIQUE,
+        RequiredTotalXP INTEGER NOT NULL UNIQUE,
 
-                BaseMaxHealth INTEGER NOT NULL,
-                BaseMaxMana INTEGER NOT NULL,
-                HealthIncrease INTEGER NOT NULL,
-                ManaIncrease INTEGER NOT NULL,
+        BaseMaxHealth INTEGER NOT NULL,
+        BaseMaxMana INTEGER NOT NULL,
+        HealthIncrease INTEGER NOT NULL,
+        ManaIncrease INTEGER NOT NULL,
 
-                BaseAttack REAL NOT NULL,
-                BaseDefense REAL NOT NULL,
-                BaseAttackSpeed REAL NOT NULL,
-                BaseCriticalChance REAL NOT NULL,
-                BaseCriticalDamage REAL NOT NULL,
-                BaseRangedAttack REAL NOT NULL,
-                BaseSpellAttack REAL NOT NULL,
-                BaseHealingPower REAL NOT NULL,
+        BaseAttack REAL NOT NULL,
+        AttackIncrease INTEGER NOT NULL,
 
-                BaseMovementSpeed REAL NOT NULL,
-                MovementSpeedIncrease REAL NOT NULL
-            );
-        ");
+        BaseDefense REAL NOT NULL,
+        DefenseIncrease INTEGER NOT NULL,
 
+        BaseAttackSpeed REAL NOT NULL,
+        AttackSpeedIncrease REAL NOT NULL,
+
+        BaseCriticalChance REAL NOT NULL,
+        CriticalChanceIncrease REAL NOT NULL,
+
+        BaseCriticalDamage REAL NOT NULL,
+        CriticalDamageIncrease REAL NOT NULL,
+
+        BaseRangedAttack REAL NOT NULL,
+        RangedAttackIncrease INTEGER NOT NULL,
+
+        BaseSpellAttack REAL NOT NULL,
+        SpellAttackIncrease INTEGER NOT NULL,
+
+        BaseHealingPower REAL NOT NULL,
+        HealingPowerIncrease INTEGER NOT NULL,
+
+        BaseMovementSpeed REAL NOT NULL,
+        MovementSpeedIncrease REAL NOT NULL
+    );
+");
         database.Execute(@"
             CREATE TABLE IF NOT EXISTS Item
             (
@@ -554,7 +570,8 @@ public static class DatabaseInitializer
             GameSettingsId = 1,
             AudioLevel = 1f,
             MusicLevel = 1f,
-            Sensitivity = 1f
+            Sensitivity = 1f,
+            ShowStats=false
         });
     }
 
@@ -630,11 +647,11 @@ public static class DatabaseInitializer
     {
         int[] requiredXP =
         {
-            0, 100, 300, 600, 1000,
-            1500, 2100, 2800, 3600, 4500,
-            5500, 6600, 7800, 9100, 10500,
-            12000, 13600, 15300, 17100, 19000
-        };
+        0, 100, 300, 600, 1000,
+        1500, 2100, 2800, 3600, 4500,
+        5500, 6600, 7800, 9100, 10500,
+        12000, 13600, 15300, 17100, 19000
+    };
 
         for (int level = 1; level <= 20; level++)
         {
@@ -644,26 +661,51 @@ public static class DatabaseInitializer
                 Level = level,
                 RequiredTotalXP = requiredXP[level - 1],
 
+                // Health ve Mana
                 BaseMaxHealth = 100,
+                HealthIncrease = 10,
+
                 BaseMaxMana = 100,
-                HealthIncrease = (level - 1) * 10,
-                ManaIncrease = (level - 1) * 5,
+                ManaIncrease = 5,
 
+                // Attack
                 BaseAttack = 50,
-                BaseDefense = 0,
-                BaseAttackSpeed = 1f,
-                BaseCriticalChance = 5f,
-                BaseCriticalDamage = 1.5f,
-                BaseRangedAttack = 50,
-                BaseSpellAttack = 0,
-                BaseHealingPower = 0,
+                AttackIncrease = 5,
 
+                // Defense
+                BaseDefense = 0,
+                DefenseIncrease = 2,
+
+                // Attack Speed
+                BaseAttackSpeed = 1f,
+                AttackSpeedIncrease = 0.05f,
+
+                // Critical Chance
+                BaseCriticalChance = 5f,
+                CriticalChanceIncrease = 0.5f,
+
+                // Critical Damage
+                BaseCriticalDamage = 1.5f,
+                CriticalDamageIncrease = 0.05f,
+
+                // Ranged Attack
+                BaseRangedAttack = 50,
+                RangedAttackIncrease = 5,
+
+                // Spell Attack
+                BaseSpellAttack = 0,
+                SpellAttackIncrease = 5,
+
+                // Healing Power
+                BaseHealingPower = 0,
+                HealingPowerIncrease = 2,
+
+                // Movement Speed
                 BaseMovementSpeed = 30f,
-                MovementSpeedIncrease = (level - 1) * 1f
+                MovementSpeedIncrease = 1f
             });
         }
     }
-
     // ==================================================
     // SPELLS
     // ==================================================

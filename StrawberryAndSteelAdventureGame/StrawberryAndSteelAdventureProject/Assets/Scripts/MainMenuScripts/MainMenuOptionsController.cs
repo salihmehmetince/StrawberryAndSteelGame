@@ -1,4 +1,3 @@
-
 using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
@@ -26,6 +25,9 @@ public class MainMenuOptionsController : MonoBehaviour
     [Header("Sensitivity Settings")]
     [SerializeField] private Slider SensitivitySlider;
     [SerializeField] private TMP_Text SensitivityValueText;
+
+    [Header("Show Stats")]
+    [SerializeField] private Toggle ShowStatsToggle;
 
     private void Awake()
     {
@@ -105,6 +107,7 @@ public class MainMenuOptionsController : MonoBehaviour
         AudioSlider.value = settings.AudioLevel;
         MusicSlider.value = settings.MusicLevel;
         SensitivitySlider.value = settings.Sensitivity;
+        ShowStatsToggle.isOn = settings.ShowStats;
     }
 
     private void SaveSettings()
@@ -112,7 +115,8 @@ public class MainMenuOptionsController : MonoBehaviour
         bool result = gameSettingsService.UpdateSettings(
             AudioSlider.value,
             MusicSlider.value,
-            SensitivitySlider.value
+            SensitivitySlider.value,
+            ShowStatsToggle.isOn
         );
 
         if (!result)

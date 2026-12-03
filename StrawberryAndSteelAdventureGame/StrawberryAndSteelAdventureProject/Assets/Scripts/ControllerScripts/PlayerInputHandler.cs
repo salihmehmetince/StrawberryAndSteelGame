@@ -10,8 +10,11 @@ public class PlayerInputHandler : MonoBehaviour
 
     private bool jumpPressed;
     private bool attackPressed;
+    private bool rangedAttackPressed;
     private bool dashPressed;
     private bool interactPressed;
+    private bool castSpellPressed;
+    private bool pausePressed;
 
     private bool wasUpPressed;
 
@@ -27,14 +30,27 @@ public class PlayerInputHandler : MonoBehaviour
             jumpPressed = true;
 
         wasUpPressed = isUpPressed;
-
     }
 
-    // Sol fare tuþu / Gamepad West.
+    // Yakýn dövüþ saldýrýsý: Sol fare tuþu / Gamepad West.
+    public void OnAttackWithSword(InputValue value)
+    {
+        if (value.isPressed)
+            attackPressed = true;
+    }
+
+    // Eski Attack aksiyonuyla uyumluluk.
     public void OnAttack(InputValue value)
     {
         if (value.isPressed)
             attackPressed = true;
+    }
+
+    // Uzak saldýrý: R / Gamepad Right Shoulder.
+    public void OnAttackWithRangedWeapon(InputValue value)
+    {
+        if (value.isPressed)
+            rangedAttackPressed = true;
     }
 
     // F / Gamepad East.
@@ -57,6 +73,20 @@ public class PlayerInputHandler : MonoBehaviour
             interactPressed = true;
     }
 
+    // Tek aktif büyü: T / Gamepad Left Shoulder.
+    public void OnCastSpell(InputValue value)
+    {
+        if (value.isPressed)
+            castSpellPressed = true;
+    }
+
+    // Escape / Gamepad Start.
+    public void OnPause(InputValue value)
+    {
+        if (value.isPressed)
+            pausePressed = true;
+    }
+
     public bool ConsumeJump()
     {
         bool pressed = jumpPressed;
@@ -71,6 +101,13 @@ public class PlayerInputHandler : MonoBehaviour
         return pressed;
     }
 
+    public bool ConsumeRangedAttack()
+    {
+        bool pressed = rangedAttackPressed;
+        rangedAttackPressed = false;
+        return pressed;
+    }
+
     public bool ConsumeDash()
     {
         bool pressed = dashPressed;
@@ -82,6 +119,20 @@ public class PlayerInputHandler : MonoBehaviour
     {
         bool pressed = interactPressed;
         interactPressed = false;
+        return pressed;
+    }
+
+    public bool ConsumeCastSpell()
+    {
+        bool pressed = castSpellPressed;
+        castSpellPressed = false;
+        return pressed;
+    }
+
+    public bool ConsumePause()
+    {
+        bool pressed = pausePressed;
+        pausePressed = false;
         return pressed;
     }
 
@@ -103,8 +154,11 @@ public class PlayerInputHandler : MonoBehaviour
 
         jumpPressed = false;
         attackPressed = false;
+        rangedAttackPressed = false;
         dashPressed = false;
         interactPressed = false;
+        castSpellPressed = false;
+        pausePressed = false;
 
         wasUpPressed = false;
     }

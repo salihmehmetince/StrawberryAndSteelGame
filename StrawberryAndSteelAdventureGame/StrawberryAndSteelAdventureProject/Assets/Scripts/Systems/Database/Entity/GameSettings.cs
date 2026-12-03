@@ -1,4 +1,3 @@
-
 using SQLite;
 
 [Table("GameSettings")]
@@ -15,4 +14,7 @@ public class GameSettings
 
     [NotNull]
     public float Sensitivity { get; set; }
+
+    [NotNull]
+    public bool ShowStats { get; set; }
 }
