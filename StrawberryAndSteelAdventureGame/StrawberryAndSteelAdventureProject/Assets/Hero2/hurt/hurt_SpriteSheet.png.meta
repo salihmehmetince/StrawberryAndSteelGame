@@ -1,0 +1,5252 @@
+fileFormatVersion: 2
+guid: 1d5e93f70f8612440940b4d4778f5956
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -253816527709333405
+    second: hurt_SpriteSheet_0
+  - first:
+      213: 3543452113147374210
+    second: hurt_SpriteSheet_1
+  - first:
+      213: -6402400706807185412
+    second: hurt_SpriteSheet_2
+  - first:
+      213: -3753381873854523801
+    second: hurt_SpriteSheet_3
+  - first:
+      213: -4111845455931729770
+    second: hurt_SpriteSheet_4
+  - first:
+      213: 8167703898502032635
+    second: hurt_SpriteSheet_5
+  - first:
+      213: -329291202869362316
+    second: hurt_SpriteSheet_6
+  - first:
+      213: 7580977712848932462
+    second: hurt_SpriteSheet_7
+  - first:
+      213: 8380686441779983225
+    second: hurt_SpriteSheet_8
+  - first:
+      213: -7123180925712582295
+    second: hurt_SpriteSheet_9
+  - first:
+      213: -4651599447714578439
+    second: hurt_SpriteSheet_10
+  - first:
+      213: 3537201970930319176
+    second: hurt_SpriteSheet_11
+  - first:
+      213: 2366726378875565514
+    second: hurt_SpriteSheet_12
+  - first:
+      213: -3727877548491412256
+    second: hurt_SpriteSheet_13
+  - first:
+      213: 8607582239647335849
+    second: hurt_SpriteSheet_14
+  - first:
+      213: 3094626047839827470
+    second: hurt_SpriteSheet_15
+  - first:
+      213: 2254456763438020365
+    second: hurt_SpriteSheet_16
+  - first:
+      213: -6276580793092816940
+    second: hurt_SpriteSheet_17
+  - first:
+      213: -6734078053519918442
+    second: hurt_SpriteSheet_18
+  - first:
+      213: -6548428677977290130
+    second: hurt_SpriteSheet_19
+  - first:
+      213: -5219773352245423588
+    second: hurt_SpriteSheet_20
+  - first:
+      213: -3191711262877179702
+    second: hurt_SpriteSheet_21
+  - first:
+      213: 6477560831897306797
+    second: hurt_SpriteSheet_22
+  - first:
+      213: -8486729787842831422
+    second: hurt_SpriteSheet_23
+  - first:
+      213: -5830049042162387568
+    second: hurt_SpriteSheet_24
+  - first:
+      213: 6420062476148971539
+    second: hurt_SpriteSheet_25
+  - first:
+      213: -5011338466995074418
+    second: hurt_SpriteSheet_26
+  - first:
+      213: 8052887824611734236
+    second: hurt_SpriteSheet_27
+  - first:
+      213: 4518712850906978629
+    second: hurt_SpriteSheet_28
+  - first:
+      213: -8249239701966044176
+    second: hurt_SpriteSheet_29
+  - first:
+      213: -1634886841629841878
+    second: hurt_SpriteSheet_30
+  - first:
+      213: -2746064679308610277
+    second: hurt_SpriteSheet_31
+  - first:
+      213: -1909206851724687915
+    second: hurt_SpriteSheet_32
+  - first:
+      213: -6661355480903989297
+    second: hurt_SpriteSheet_33
+  - first:
+      213: 5770228556181139027
+    second: hurt_SpriteSheet_34
+  - first:
+      213: -2355348487350351919
+    second: hurt_SpriteSheet_35
+  - first:
+      213: -110851872351621632
+    second: hurt_SpriteSheet_36
+  - first:
+      213: -7694793962722140209
+    second: hurt_SpriteSheet_37
+  - first:
+      213: 2796310713082529407
+    second: hurt_SpriteSheet_38
+  - first:
+      213: 3604971129890403165
+    second: hurt_SpriteSheet_39
+  - first:
+      213: -4410657114120809122
+    second: hurt_SpriteSheet_40
+  - first:
+      213: 5429564087013968478
+    second: hurt_SpriteSheet_41
+  - first:
+      213: 8223810043786112341
+    second: hurt_SpriteSheet_42
+  - first:
+      213: 8979396679073162230
+    second: hurt_SpriteSheet_43
+  - first:
+      213: -843056245636692436
+    second: hurt_SpriteSheet_44
+  - first:
+      213: -9039343570709442969
+    second: hurt_SpriteSheet_45
+  - first:
+      213: -6387447106471344219
+    second: hurt_SpriteSheet_46
+  - first:
+      213: -2909076303606316328
+    second: hurt_SpriteSheet_47
+  - first:
+      213: -4637046273803098496
+    second: hurt_SpriteSheet_48
+  - first:
+      213: 9067385684586632480
+    second: hurt_SpriteSheet_49
+  - first:
+      213: 1610849602521346782
+    second: hurt_SpriteSheet_50
+  - first:
+      213: -4386365863323552353
+    second: hurt_SpriteSheet_51
+  - first:
+      213: 5225855880832207207
+    second: hurt_SpriteSheet_52
+  - first:
+      213: 7529001325089705419
+    second: hurt_SpriteSheet_53
+  - first:
+      213: -6582536066228407394
+    second: hurt_SpriteSheet_54
+  - first:
+      213: 6409725547113326433
+    second: hurt_SpriteSheet_55
+  - first:
+      213: -6380718503048938257
+    second: hurt_SpriteSheet_56
+  - first:
+      213: -3882077253437635630
+    second: hurt_SpriteSheet_57
+  - first:
+      213: 6388401189894198525
+    second: hurt_SpriteSheet_58
+  - first:
+      213: -2415751625088734109
+    second: hurt_SpriteSheet_59
+  - first:
+      213: -3550531310286451165
+    second: hurt_SpriteSheet_60
+  - first:
+      213: -2276111381500386092
+    second: hurt_SpriteSheet_61
+  - first:
+      213: -3589816140302093573
+    second: hurt_SpriteSheet_62
+  - first:
+      213: -281874918022863932
+    second: hurt_SpriteSheet_63
+  - first:
+      213: -3637063133875177237
+    second: hurt_SpriteSheet_64
+  - first:
+      213: 2180209444806249101
+    second: hurt_SpriteSheet_65
+  - first:
+      213: 992747563795826191
+    second: hurt_SpriteSheet_66
+  - first:
+      213: 7884364455890931069
+    second: hurt_SpriteSheet_67
+  - first:
+      213: -6036391917616343467
+    second: hurt_SpriteSheet_68
+  - first:
+      213: 3241463165692364078
+    second: hurt_SpriteSheet_69
+  - first:
+      213: -4599101617568077412
+    second: hurt_SpriteSheet_70
+  - first:
+      213: 1663723795012153800
+    second: hurt_SpriteSheet_71
+  - first:
+      213: 2619499194453853574
+    second: hurt_SpriteSheet_72
+  - first:
+      213: -1110714872894287802
+    second: hurt_SpriteSheet_73
+  - first:
+      213: -4555499393249708808
+    second: hurt_SpriteSheet_74
+  - first:
+      213: -3101442338618153815
+    second: hurt_SpriteSheet_75
+  - first:
+      213: -9054409599566463985
+    second: hurt_SpriteSheet_76
+  - first:
+      213: -2368704511902392199
+    second: hurt_SpriteSheet_77
+  - first:
+      213: 637266566926915574
+    second: hurt_SpriteSheet_78
+  - first:
+      213: 8686036035620703560
+    second: hurt_SpriteSheet_79
+  - first:
+      213: -2057952196866790030
+    second: hurt_SpriteSheet_80
+  - first:
+      213: 2538928537367381326
+    second: hurt_SpriteSheet_81
+  - first:
+      213: 5717595466701980697
+    second: hurt_SpriteSheet_82
+  - first:
+      213: -4868944089563774807
+    second: hurt_SpriteSheet_83
+  - first:
+      213: 2835529855149548296
+    second: hurt_SpriteSheet_84
+  - first:
+      213: 8182022579357351946
+    second: hurt_SpriteSheet_85
+  - first:
+      213: -6049618977200373781
+    second: hurt_SpriteSheet_86
+  - first:
+      213: -4943117632494698482
+    second: hurt_SpriteSheet_87
+  - first:
+      213: -2631071083900709656
+    second: hurt_SpriteSheet_88
+  - first:
+      213: -4171515439448320407
+    second: hurt_SpriteSheet_89
+  - first:
+      213: 2932076191343813590
+    second: hurt_SpriteSheet_90
+  - first:
+      213: 3390183594388311291
+    second: hurt_SpriteSheet_91
+  - first:
+      213: 6361451430732648902
+    second: hurt_SpriteSheet_92
+  - first:
+      213: 2424163827615339718
+    second: hurt_SpriteSheet_93
+  - first:
+      213: 3958382826976668836
+    second: hurt_SpriteSheet_94
+  - first:
+      213: -8636541483473477076
+    second: hurt_SpriteSheet_95
+  - first:
+      213: -6790965319407706932
+    second: hurt_SpriteSheet_96
+  - first:
+      213: 188506488494699234
+    second: hurt_SpriteSheet_97
+  - first:
+      213: 711032901011325429
+    second: hurt_SpriteSheet_98
+  - first:
+      213: 9221494964639709554
+    second: hurt_SpriteSheet_99
+  - first:
+      213: -1526178799111317526
+    second: hurt_SpriteSheet_100
+  - first:
+      213: 1589360509521732354
+    second: hurt_SpriteSheet_101
+  - first:
+      213: -7994020081356968027
+    second: hurt_SpriteSheet_102
+  - first:
+      213: 414103642574413973
+    second: hurt_SpriteSheet_103
+  - first:
+      213: 6833819237761875168
+    second: hurt_SpriteSheet_104
+  - first:
+      213: -7063658949401012002
+    second: hurt_SpriteSheet_105
+  - first:
+      213: 2675525379849438543
+    second: hurt_SpriteSheet_106
+  - first:
+      213: 774137554642991095
+    second: hurt_SpriteSheet_107
+  - first:
+      213: -4813650502145086823
+    second: hurt_SpriteSheet_108
+  - first:
+      213: 5930210838504015634
+    second: hurt_SpriteSheet_109
+  - first:
+      213: -5702058107278793988
+    second: hurt_SpriteSheet_110
+  - first:
+      213: -5207835909902542195
+    second: hurt_SpriteSheet_111
+  - first:
+      213: -8832273714535774166
+    second: hurt_SpriteSheet_112
+  - first:
+      213: -261505836704927886
+    second: hurt_SpriteSheet_113
+  - first:
+      213: -8945520472797531932
+    second: hurt_SpriteSheet_114
+  - first:
+      213: 7096337329873262899
+    second: hurt_SpriteSheet_115
+  - first:
+      213: 657624694206226845
+    second: hurt_SpriteSheet_116
+  - first:
+      213: -2926192481618829812
+    second: hurt_SpriteSheet_117
+  - first:
+      213: 9182463590212021995
+    second: hurt_SpriteSheet_118
+  - first:
+      213: 7689836695351169623
+    second: hurt_SpriteSheet_119
+  - first:
+      213: -1158126915887090866
+    second: hurt_SpriteSheet_120
+  - first:
+      213: -7152716751564277413
+    second: hurt_SpriteSheet_121
+  - first:
+      213: 2665808684277841745
+    second: hurt_SpriteSheet_122
+  - first:
+      213: 3806882445274635590
+    second: hurt_SpriteSheet_123
+  - first:
+      213: -8774362796427774149
+    second: hurt_SpriteSheet_124
+  - first:
+      213: -6264334409639135830
+    second: hurt_SpriteSheet_125
+  - first:
+      213: 8427453072465669567
+    second: hurt_SpriteSheet_126
+  - first:
+      213: -5129150113453444001
+    second: hurt_SpriteSheet_127
+  - first:
+      213: -2736126262907386583
+    second: hurt_SpriteSheet_128
+  - first:
+      213: 9218774960555432960
+    second: hurt_SpriteSheet_129
+  - first:
+      213: -2150889254446111798
+    second: hurt_SpriteSheet_130
+  - first:
+      213: 2128409949738207690
+    second: hurt_SpriteSheet_131
+  - first:
+      213: 3287582839483898741
+    second: hurt_SpriteSheet_132
+  - first:
+      213: 1251244621624352183
+    second: hurt_SpriteSheet_133
+  - first:
+      213: -2938391415931715012
+    second: hurt_SpriteSheet_134
+  - first:
+      213: -5889923091030368067
+    second: hurt_SpriteSheet_135
+  - first:
+      213: -4688327820084996155
+    second: hurt_SpriteSheet_136
+  - first:
+      213: -3910945916329171261
+    second: hurt_SpriteSheet_137
+  - first:
+      213: -1228579149543950640
+    second: hurt_SpriteSheet_138
+  - first:
+      213: 6569783379385886596
+    second: hurt_SpriteSheet_139
+  - first:
+      213: -4816894299997393353
+    second: hurt_SpriteSheet_140
+  - first:
+      213: -3023516671428326381
+    second: hurt_SpriteSheet_141
+  - first:
+      213: -7784211294850511311
+    second: hurt_SpriteSheet_142
+  - first:
+      213: -2759516927443579027
+    second: hurt_SpriteSheet_143
+  - first:
+      213: 4649074345324895127
+    second: hurt_SpriteSheet_144
+  - first:
+      213: 2805799712304920018
+    second: hurt_SpriteSheet_145
+  - first:
+      213: 4152551149377121247
+    second: hurt_SpriteSheet_146
+  - first:
+      213: -6555286775126687205
+    second: hurt_SpriteSheet_147
+  - first:
+      213: 4463233989053136860
+    second: hurt_SpriteSheet_148
+  - first:
+      213: -5783096887235876560
+    second: hurt_SpriteSheet_149
+  - first:
+      213: -2854121074683020870
+    second: hurt_SpriteSheet_150
+  - first:
+      213: 3808926081180261188
+    second: hurt_SpriteSheet_151
+  - first:
+      213: 4115267209716056983
+    second: hurt_SpriteSheet_152
+  - first:
+      213: 3655828475605055668
+    second: hurt_SpriteSheet_153
+  - first:
+      213: -687555157100632074
+    second: hurt_SpriteSheet_154
+  - first:
+      213: 4439774675556276488
+    second: hurt_SpriteSheet_155
+  - first:
+      213: -5549369229652591680
+    second: hurt_SpriteSheet_156
+  - first:
+      213: -7421458435842212616
+    second: hurt_SpriteSheet_157
+  - first:
+      213: 7540139963737534898
+    second: hurt_SpriteSheet_158
+  - first:
+      213: -4396503224148376581
+    second: hurt_SpriteSheet_159
+  - first:
+      213: 5171710055630081776
+    second: hurt_SpriteSheet_160
+  - first:
+      213: -6196169270945709278
+    second: hurt_SpriteSheet_161
+  - first:
+      213: -4566514888103202320
+    second: hurt_SpriteSheet_162
+  - first:
+      213: -468069042502691242
+    second: hurt_SpriteSheet_163
+  - first:
+      213: -6181998590869541159
+    second: hurt_SpriteSheet_164
+  - first:
+      213: 164301817913004823
+    second: hurt_SpriteSheet_165
+  - first:
+      213: -3869820982179101657
+    second: hurt_SpriteSheet_166
+  - first:
+      213: -1998896324796414731
+    second: hurt_SpriteSheet_167
+  - first:
+      213: 61877794020040653
+    second: hurt_SpriteSheet_168
+  - first:
+      213: 5138037981614645414
+    second: hurt_SpriteSheet_169
+  - first:
+      213: -2040801439934870095
+    second: hurt_SpriteSheet_170
+  - first:
+      213: 2546385168335012789
+    second: hurt_SpriteSheet_171
+  - first:
+      213: -527285364784689194
+    second: hurt_SpriteSheet_172
+  - first:
+      213: 7119608581262921006
+    second: hurt_SpriteSheet_173
+  - first:
+      213: -1037249245935933984
+    second: hurt_SpriteSheet_174
+  - first:
+      213: 2065239881954485252
+    second: hurt_SpriteSheet_175
+  - first:
+      213: 4408963932495570122
+    second: hurt_SpriteSheet_176
+  - first:
+      213: -8099761807510761684
+    second: hurt_SpriteSheet_177
+  - first:
+      213: 7604270642735782700
+    second: hurt_SpriteSheet_178
+  - first:
+      213: -7782639511428078809
+    second: hurt_SpriteSheet_179
+  - first:
+      213: -3230644095749367392
+    second: hurt_SpriteSheet_180
+  - first:
+      213: 8457339496925611028
+    second: hurt_SpriteSheet_181
+  - first:
+      213: 5621314189744031962
+    second: hurt_SpriteSheet_182
+  - first:
+      213: 1535310856956085078
+    second: hurt_SpriteSheet_183
+  - first:
+      213: -2431493817039640474
+    second: hurt_SpriteSheet_184
+  - first:
+      213: -2009603146765255970
+    second: hurt_SpriteSheet_185
+  - first:
+      213: -4760574135139125774
+    second: hurt_SpriteSheet_186
+  - first:
+      213: -8927672045402797131
+    second: hurt_SpriteSheet_187
+  - first:
+      213: -4909382899587242402
+    second: hurt_SpriteSheet_188
+  - first:
+      213: 4380737296001312937
+    second: hurt_SpriteSheet_189
+  - first:
+      213: -4525115846769850787
+    second: hurt_SpriteSheet_190
+  - first:
+      213: 2701005999468999274
+    second: hurt_SpriteSheet_191
+  - first:
+      213: 453635526635950385
+    second: hurt_SpriteSheet_192
+  - first:
+      213: 7416978043495481236
+    second: hurt_SpriteSheet_193
+  - first:
+      213: 663039672290981605
+    second: hurt_SpriteSheet_194
+  - first:
+      213: -5825325429235041538
+    second: hurt_SpriteSheet_195
+  - first:
+      213: -570844369559711910
+    second: hurt_SpriteSheet_196
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_0
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 2936
+        width: 43
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36813cb76334a7cf0800000000000000
+      internalID: -253816527709333405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_1
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 2719
+        width: 257
+        height: 300
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28aa1c24ceedc2130800000000000000
+      internalID: 3543452113147374210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_2
+      rect:
+        serializedVersion: 2
+        x: 822
+        y: 2935
+        width: 40
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cff3c018a7a1627a0800000000000000
+      internalID: -6402400706807185412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_3
+      rect:
+        serializedVersion: 2
+        x: 845
+        y: 2719
+        width: 253
+        height: 300
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 766d28e621f49ebc0800000000000000
+      internalID: -3753381873854523801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_4
+      rect:
+        serializedVersion: 2
+        x: 1461
+        y: 2935
+        width: 40
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69892e3e75acfe6c0800000000000000
+      internalID: -4111845455931729770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_5
+      rect:
+        serializedVersion: 2
+        x: 1484
+        y: 2719
+        width: 255
+        height: 300
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfc69ccdb63895170800000000000000
+      internalID: 8167703898502032635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_6
+      rect:
+        serializedVersion: 2
+        x: 2101
+        y: 2937
+        width: 40
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4718f49456f1e6bf0800000000000000
+      internalID: -329291202869362316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_7
+      rect:
+        serializedVersion: 2
+        x: 2123
+        y: 2719
+        width: 256
+        height: 300
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6e8388601b053960800000000000000
+      internalID: 7580977712848932462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_8
+      rect:
+        serializedVersion: 2
+        x: 2741
+        y: 2937
+        width: 43
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9737a308aed2e4470800000000000000
+      internalID: 8380686441779983225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_9
+      rect:
+        serializedVersion: 2
+        x: 2762
+        y: 2719
+        width: 257
+        height: 300
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 969301430b0652d90800000000000000
+      internalID: -7123180925712582295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_10
+      rect:
+        serializedVersion: 2
+        x: 3381
+        y: 2937
+        width: 43
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ffb19192f2327fb0800000000000000
+      internalID: -4651599447714578439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_11
+      rect:
+        serializedVersion: 2
+        x: 3402
+        y: 2719
+        width: 257
+        height: 300
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84ffc10a37aa61130800000000000000
+      internalID: 3537201970930319176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_12
+      rect:
+        serializedVersion: 2
+        x: 4021
+        y: 2937
+        width: 43
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac5bc652a1d48d020800000000000000
+      internalID: 2366726378875565514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_13
+      rect:
+        serializedVersion: 2
+        x: 4044
+        y: 2719
+        width: 255
+        height: 300
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ece30cee1be34cc0800000000000000
+      internalID: -3727877548491412256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_14
+      rect:
+        serializedVersion: 2
+        x: 4661
+        y: 2937
+        width: 43
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a504292176447770800000000000000
+      internalID: 8607582239647335849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_15
+      rect:
+        serializedVersion: 2
+        x: 4682
+        y: 2719
+        width: 257
+        height: 300
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e06f9269ef152fa20800000000000000
+      internalID: 3094626047839827470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_16
+      rect:
+        serializedVersion: 2
+        x: 5301
+        y: 2937
+        width: 43
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0733325b70794f10800000000000000
+      internalID: 2254456763438020365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_17
+      rect:
+        serializedVersion: 2
+        x: 5322
+        y: 2719
+        width: 257
+        height: 300
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dfb9aff50b15e8a0800000000000000
+      internalID: -6276580793092816940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_18
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 2889
+        width: 19
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69af03260bfbb82a0800000000000000
+      internalID: -6734078053519918442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_19
+      rect:
+        serializedVersion: 2
+        x: 822
+        y: 2894
+        width: 19
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6ace2cffce4f15a0800000000000000
+      internalID: -6548428677977290130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_20
+      rect:
+        serializedVersion: 2
+        x: 1461
+        y: 2893
+        width: 19
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c129c5baac3af87b0800000000000000
+      internalID: -5219773352245423588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_21
+      rect:
+        serializedVersion: 2
+        x: 2101
+        y: 2894
+        width: 19
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac0a79e4483c4b3d0800000000000000
+      internalID: -3191711262877179702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_22
+      rect:
+        serializedVersion: 2
+        x: 2741
+        y: 2895
+        width: 19
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da6093cc14be4e950800000000000000
+      internalID: 6477560831897306797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_23
+      rect:
+        serializedVersion: 2
+        x: 3381
+        y: 2896
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cbd6eaf834193a80800000000000000
+      internalID: -8486729787842831422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_24
+      rect:
+        serializedVersion: 2
+        x: 4021
+        y: 2896
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 095fdcaf841871fa0800000000000000
+      internalID: -5830049042162387568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_25
+      rect:
+        serializedVersion: 2
+        x: 4661
+        y: 2896
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3189cae9ec4a81950800000000000000
+      internalID: 6420062476148971539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_26
+      rect:
+        serializedVersion: 2
+        x: 5301
+        y: 2896
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8a02892736247ab0800000000000000
+      internalID: -5011338466995074418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_27
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 2335
+        width: 257
+        height: 300
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd2fc0a7fca91cf60800000000000000
+      internalID: 8052887824611734236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_28
+      rect:
+        serializedVersion: 2
+        x: 844
+        y: 2335
+        width: 255
+        height: 300
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5499d409561b5be30800000000000000
+      internalID: 4518712850906978629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_29
+      rect:
+        serializedVersion: 2
+        x: 1458
+        y: 2335
+        width: 283
+        height: 297
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f3c3498230d48d80800000000000000
+      internalID: -8249239701966044176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_30
+      rect:
+        serializedVersion: 2
+        x: 2097
+        y: 2335
+        width: 285
+        height: 302
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2661bc5417bf49e0800000000000000
+      internalID: -1634886841629841878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_31
+      rect:
+        serializedVersion: 2
+        x: 2738
+        y: 2335
+        width: 283
+        height: 307
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b15309339b404e9d0800000000000000
+      internalID: -2746064679308610277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_32
+      rect:
+        serializedVersion: 2
+        x: 3378
+        y: 2555
+        width: 26
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d54538db722185e0800000000000000
+      internalID: -1909206851724687915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_33
+      rect:
+        serializedVersion: 2
+        x: 3404
+        y: 2335
+        width: 257
+        height: 313
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc7cd16cb7c1e83a0800000000000000
+      internalID: -6661355480903989297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_34
+      rect:
+        serializedVersion: 2
+        x: 4021
+        y: 2566
+        width: 21
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35eedf3cc48f31050800000000000000
+      internalID: 5770228556181139027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_35
+      rect:
+        serializedVersion: 2
+        x: 4044
+        y: 2335
+        width: 255
+        height: 318
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d78a39a70f105fd0800000000000000
+      internalID: -2355348487350351919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_36
+      rect:
+        serializedVersion: 2
+        x: 4661
+        y: 2575
+        width: 24
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00e6bc53fcc267ef0800000000000000
+      internalID: -110851872351621632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_37
+      rect:
+        serializedVersion: 2
+        x: 4684
+        y: 2335
+        width: 255
+        height: 323
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcf5020e8a9963590800000000000000
+      internalID: -7694793962722140209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_38
+      rect:
+        serializedVersion: 2
+        x: 5301
+        y: 2584
+        width: 24
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7647ee27cd7ec620800000000000000
+      internalID: 2796310713082529407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_39
+      rect:
+        serializedVersion: 2
+        x: 5322
+        y: 2335
+        width: 257
+        height: 325
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d53f7a6842e670230800000000000000
+      internalID: 3604971129890403165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_40
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 2553
+        width: 43
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5597ce29b23ac2c0800000000000000
+      internalID: -4410657114120809122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_41
+      rect:
+        serializedVersion: 2
+        x: 821
+        y: 2553
+        width: 43
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5a8fa325cfa95b40800000000000000
+      internalID: 5429564087013968478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_42
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 2512
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55d2928c9a7d02270800000000000000
+      internalID: 8223810043786112341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_43
+      rect:
+        serializedVersion: 2
+        x: 821
+        y: 2512
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f36a7964b93d9c70800000000000000
+      internalID: 8979396679073162230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_44
+      rect:
+        serializedVersion: 2
+        x: 1479
+        y: 1951
+        width: 257
+        height: 342
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c268621bfccdc44f0800000000000000
+      internalID: -843056245636692436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_45
+      rect:
+        serializedVersion: 2
+        x: 2113
+        y: 1951
+        width: 261
+        height: 342
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76e07293aeccd8280800000000000000
+      internalID: -9039343570709442969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_46
+      rect:
+        serializedVersion: 2
+        x: 2145
+        y: 2278
+        width: 36
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a7cd25e2ba3b57a0800000000000000
+      internalID: -6387447106471344219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_47
+      rect:
+        serializedVersion: 2
+        x: 2758
+        y: 1951
+        width: 255
+        height: 344
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d20a0bc382e0a7d0800000000000000
+      internalID: -2909076303606316328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_48
+      rect:
+        serializedVersion: 2
+        x: 2789
+        y: 2283
+        width: 38
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 086eaea6bf6e5afb0800000000000000
+      internalID: -4637046273803098496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_49
+      rect:
+        serializedVersion: 2
+        x: 3399
+        y: 1951
+        width: 253
+        height: 353
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0259f333d33d5dd70800000000000000
+      internalID: 9067385684586632480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_50
+      rect:
+        serializedVersion: 2
+        x: 4038
+        y: 1951
+        width: 251
+        height: 344
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed23dd8cd23ea5610800000000000000
+      internalID: 1610849602521346782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_51
+      rect:
+        serializedVersion: 2
+        x: 4075
+        y: 2287
+        width: 41
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9533bdbc7f7023c0800000000000000
+      internalID: -4386365863323552353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_52
+      rect:
+        serializedVersion: 2
+        x: 4678
+        y: 1951
+        width: 250
+        height: 339
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 769c3606c38f58840800000000000000
+      internalID: 5225855880832207207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_53
+      rect:
+        serializedVersion: 2
+        x: 4715
+        y: 2286
+        width: 43
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcdca6790d26c7860800000000000000
+      internalID: 7529001325089705419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_54
+      rect:
+        serializedVersion: 2
+        x: 4785
+        y: 2251
+        width: 30
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e933243d25226a4a0800000000000000
+      internalID: -6582536066228407394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_55
+      rect:
+        serializedVersion: 2
+        x: 5314
+        y: 2263
+        width: 28
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 167af67cc6be3f850800000000000000
+      internalID: 6409725547113326433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_56
+      rect:
+        serializedVersion: 2
+        x: 5316
+        y: 1951
+        width: 250
+        height: 354
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fec7106f3522377a0800000000000000
+      internalID: -6380718503048938257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_57
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 1951
+        width: 258
+        height: 329
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d3c93e5e47102ac0800000000000000
+      internalID: -3882077253437635630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_58
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 1951
+        width: 257
+        height: 335
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df49356f80928a850800000000000000
+      internalID: 6388401189894198525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_59
+      rect:
+        serializedVersion: 2
+        x: 1463
+        y: 2229
+        width: 24
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36c630932b6897ed0800000000000000
+      internalID: -2415751625088734109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_60
+      rect:
+        serializedVersion: 2
+        x: 2105
+        y: 2238
+        width: 24
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32e4976b59af9bec0800000000000000
+      internalID: -3550531310286451165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_61
+      rect:
+        serializedVersion: 2
+        x: 2747
+        y: 2245
+        width: 26
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d4227402c0a960e0800000000000000
+      internalID: -2276111381500386092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_62
+      rect:
+        serializedVersion: 2
+        x: 3388
+        y: 2252
+        width: 26
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf274547d396e2ec0800000000000000
+      internalID: -3589816140302093573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_63
+      rect:
+        serializedVersion: 2
+        x: 4031
+        y: 2258
+        width: 26
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c3a7286144961cf0800000000000000
+      internalID: -281874918022863932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_64
+      rect:
+        serializedVersion: 2
+        x: 4672
+        y: 2260
+        width: 28
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be873b7895e868dc0800000000000000
+      internalID: -3637063133875177237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_65
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 2211
+        width: 21
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8ac0a550f8a14e10800000000000000
+      internalID: 2180209444806249101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_66
+      rect:
+        serializedVersion: 2
+        x: 823
+        y: 2222
+        width: 24
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f064fa346a2f6cd00800000000000000
+      internalID: 992747563795826191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_67
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 1881
+        width: 33
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7d481113b3ea6d60800000000000000
+      internalID: 7884364455890931069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_68
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 1567
+        width: 245
+        height: 337
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5565079788d6a3ca0800000000000000
+      internalID: -6036391917616343467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_69
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 1902
+        width: 38
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e254b9f339dfbfc20800000000000000
+      internalID: 3241463165692364078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_70
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 1886
+        width: 29
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c992ee62275bc20c0800000000000000
+      internalID: -4599101617568077412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_71
+      rect:
+        serializedVersion: 2
+        x: 835
+        y: 1886
+        width: 35
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c1701e0afbb61710800000000000000
+      internalID: 1663723795012153800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_72
+      rect:
+        serializedVersion: 2
+        x: 885
+        y: 1901
+        width: 38
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68508de73a45a5420800000000000000
+      internalID: 2619499194453853574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_73
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 1886
+        width: 31
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 640946a35b2f590f0800000000000000
+      internalID: -1110714872894287802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_74
+      rect:
+        serializedVersion: 2
+        x: 1477
+        y: 1567
+        width: 245
+        height: 354
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f4f7da107d97c0c0800000000000000
+      internalID: -4555499393249708808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_75
+      rect:
+        serializedVersion: 2
+        x: 2117
+        y: 1888
+        width: 35
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a4ee4b00a675f4d0800000000000000
+      internalID: -3101442338618153815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_76
+      rect:
+        serializedVersion: 2
+        x: 2171
+        y: 1894
+        width: 35
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0c34f60176485280800000000000000
+      internalID: -9054409599566463985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_77
+      rect:
+        serializedVersion: 2
+        x: 2239
+        y: 1882
+        width: 26
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 970613edbcba02fd0800000000000000
+      internalID: -2368704511902392199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_78
+      rect:
+        serializedVersion: 2
+        x: 2759
+        y: 1888
+        width: 38
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f759e4f09608d800800000000000000
+      internalID: 637266566926915574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_79
+      rect:
+        serializedVersion: 2
+        x: 2816
+        y: 1894
+        width: 31
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84d0a69f0cffa8870800000000000000
+      internalID: 8686036035620703560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_80
+      rect:
+        serializedVersion: 2
+        x: 2883
+        y: 1880
+        width: 24
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27d2505616fa073e0800000000000000
+      internalID: -2057952196866790030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_81
+      rect:
+        serializedVersion: 2
+        x: 3399
+        y: 1890
+        width: 35
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4582eb8d061c3320800000000000000
+      internalID: 2538928537367381326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_82
+      rect:
+        serializedVersion: 2
+        x: 3457
+        y: 1894
+        width: 28
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 914c72aa8caf85f40800000000000000
+      internalID: 5717595466701980697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_83
+      rect:
+        serializedVersion: 2
+        x: 3524
+        y: 1882
+        width: 25
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a04056b5290e6cb0800000000000000
+      internalID: -4868944089563774807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_84
+      rect:
+        serializedVersion: 2
+        x: 4039
+        y: 1567
+        width: 242
+        height: 354
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80324364163d95720800000000000000
+      internalID: 2835529855149548296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_85
+      rect:
+        serializedVersion: 2
+        x: 4679
+        y: 1890
+        width: 38
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0002da8f226c8170800000000000000
+      internalID: 8182022579357351946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_86
+      rect:
+        serializedVersion: 2
+        x: 4679
+        y: 1567
+        width: 242
+        height: 344
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bef728da79f6b0ca0800000000000000
+      internalID: -6049618977200373781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_87
+      rect:
+        serializedVersion: 2
+        x: 4739
+        y: 1887
+        width: 27
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e000f28f3b4866bb0800000000000000
+      internalID: -4943117632494698482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_88
+      rect:
+        serializedVersion: 2
+        x: 4810
+        y: 1880
+        width: 18
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e4db490ace8c7bd0800000000000000
+      internalID: -2631071083900709656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_89
+      rect:
+        serializedVersion: 2
+        x: 5324
+        y: 1889
+        width: 38
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96610a83fcccb16c0800000000000000
+      internalID: -4171515439448320407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_90
+      rect:
+        serializedVersion: 2
+        x: 5385
+        y: 1886
+        width: 25
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d3ad6fd2c3d0b820800000000000000
+      internalID: 2932076191343813590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_91
+      rect:
+        serializedVersion: 2
+        x: 5452
+        y: 1879
+        width: 19
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfc4fd2640a5c0f20800000000000000
+      internalID: 3390183594388311291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_92
+      rect:
+        serializedVersion: 2
+        x: 837
+        y: 1567
+        width: 247
+        height: 328
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c158b03f5a684850800000000000000
+      internalID: 6361451430732648902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_93
+      rect:
+        serializedVersion: 2
+        x: 2117
+        y: 1567
+        width: 245
+        height: 329
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c41d5e482c54a120800000000000000
+      internalID: 2424163827615339718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_94
+      rect:
+        serializedVersion: 2
+        x: 2759
+        y: 1567
+        width: 242
+        height: 330
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ac63fe65300fe630800000000000000
+      internalID: 3958382826976668836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_95
+      rect:
+        serializedVersion: 2
+        x: 3399
+        y: 1567
+        width: 242
+        height: 323
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2263a57747d42880800000000000000
+      internalID: -8636541483473477076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_96
+      rect:
+        serializedVersion: 2
+        x: 3508
+        y: 1861
+        width: 20
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cccd4b6a505a1c1a0800000000000000
+      internalID: -6790965319407706932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_97
+      rect:
+        serializedVersion: 2
+        x: 5315
+        y: 1567
+        width: 250
+        height: 331
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e2359c07a5bd9200800000000000000
+      internalID: 188506488494699234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_98
+      rect:
+        serializedVersion: 2
+        x: 5433
+        y: 1862
+        width: 17
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f1456008a81ed900800000000000000
+      internalID: 711032901011325429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_99
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 1503
+        width: 38
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 279376110d459ff70800000000000000
+      internalID: 9221494964639709554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_100
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 1497
+        width: 22
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae7dc3fd77ce1dae0800000000000000
+      internalID: -1526178799111317526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_101
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 1477
+        width: 19
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 203a31e66fa8e0610800000000000000
+      internalID: 1589360509521732354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_102
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 1493
+        width: 22
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5afe06317198f0190800000000000000
+      internalID: -7994020081356968027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_103
+      rect:
+        serializedVersion: 2
+        x: 844
+        y: 1499
+        width: 36
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 590e7d3a1113fb500800000000000000
+      internalID: 414103642574413973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_104
+      rect:
+        serializedVersion: 2
+        x: 906
+        y: 1495
+        width: 21
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ecf60eb36a96de50800000000000000
+      internalID: 6833819237761875168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_105
+      rect:
+        serializedVersion: 2
+        x: 967
+        y: 1491
+        width: 22
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed891724c97d8fd90800000000000000
+      internalID: -7063658949401012002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_106
+      rect:
+        serializedVersion: 2
+        x: 1483
+        y: 1496
+        width: 34
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f45c77d4820612520800000000000000
+      internalID: 2675525379849438543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_107
+      rect:
+        serializedVersion: 2
+        x: 1542
+        y: 1495
+        width: 24
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f7f8cf110a4eba00800000000000000
+      internalID: 774137554642991095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_108
+      rect:
+        serializedVersion: 2
+        x: 1603
+        y: 1485
+        width: 24
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99ae2c24f5a723db0800000000000000
+      internalID: -4813650502145086823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_109
+      rect:
+        serializedVersion: 2
+        x: 2125
+        y: 1491
+        width: 33
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 217043886575c4250800000000000000
+      internalID: 5930210838504015634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_110
+      rect:
+        serializedVersion: 2
+        x: 2181
+        y: 1485
+        width: 25
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf2e20bbc583ed0b0800000000000000
+      internalID: -5702058107278793988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_111
+      rect:
+        serializedVersion: 2
+        x: 2245
+        y: 1483
+        width: 22
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8a5cbd05dc0ab7b0800000000000000
+      internalID: -5207835909902542195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_112
+      rect:
+        serializedVersion: 2
+        x: 2762
+        y: 1487
+        width: 29
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a28431e1ad57d6580800000000000000
+      internalID: -8832273714535774166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_113
+      rect:
+        serializedVersion: 2
+        x: 2817
+        y: 1484
+        width: 24
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27fe288b3d1fe5cf0800000000000000
+      internalID: -261505836704927886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_114
+      rect:
+        serializedVersion: 2
+        x: 2880
+        y: 1483
+        width: 22
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e03bef76802bd380800000000000000
+      internalID: -8945520472797531932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_115
+      rect:
+        serializedVersion: 2
+        x: 3405
+        y: 1481
+        width: 27
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 339907914314b7260800000000000000
+      internalID: 7096337329873262899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_116
+      rect:
+        serializedVersion: 2
+        x: 3457
+        y: 1480
+        width: 24
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d91efa5dc2a502900800000000000000
+      internalID: 657624694206226845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_117
+      rect:
+        serializedVersion: 2
+        x: 3520
+        y: 1478
+        width: 20
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0ed0bc01731467d0800000000000000
+      internalID: -2926192481618829812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_118
+      rect:
+        serializedVersion: 2
+        x: 4096
+        y: 1476
+        width: 22
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: beeab890cf9ae6f70800000000000000
+      internalID: 9182463590212021995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_119
+      rect:
+        serializedVersion: 2
+        x: 4155
+        y: 1476
+        width: 22
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7529b2f5bb9c7ba60800000000000000
+      internalID: 7689836695351169623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_120
+      rect:
+        serializedVersion: 2
+        x: 4734
+        y: 1469
+        width: 21
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e433bbdb4b18defe0800000000000000
+      internalID: -1158126915887090866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_121
+      rect:
+        serializedVersion: 2
+        x: 4790
+        y: 1472
+        width: 24
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b59760cd2027cbc90800000000000000
+      internalID: -7152716751564277413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_122
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 1183
+        width: 250
+        height: 309
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15f3881dfdadef420800000000000000
+      internalID: 2665808684277841745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_123
+      rect:
+        serializedVersion: 2
+        x: 833
+        y: 1183
+        width: 254
+        height: 317
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64dd34c0a63c4d430800000000000000
+      internalID: 3806882445274635590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_124
+      rect:
+        serializedVersion: 2
+        x: 950
+        y: 1472
+        width: 15
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b37f48476833b3680800000000000000
+      internalID: -8774362796427774149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_125
+      rect:
+        serializedVersion: 2
+        x: 1474
+        y: 1183
+        width: 252
+        height: 315
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa5f3375b0d9019a0800000000000000
+      internalID: -6264334409639135830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_126
+      rect:
+        serializedVersion: 2
+        x: 2111
+        y: 1183
+        width: 257
+        height: 317
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbd27993be354f470800000000000000
+      internalID: 8427453072465669567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_127
+      rect:
+        serializedVersion: 2
+        x: 2751
+        y: 1183
+        width: 257
+        height: 317
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f54f3ffa52991d8b0800000000000000
+      internalID: -5129150113453444001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_128
+      rect:
+        serializedVersion: 2
+        x: 3389
+        y: 1183
+        width: 261
+        height: 315
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 925c9c619a3570ad0800000000000000
+      internalID: -2736126262907386583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_129
+      rect:
+        serializedVersion: 2
+        x: 4028
+        y: 1183
+        width: 264
+        height: 312
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00c1c24cbfaafef70800000000000000
+      internalID: 9218774960555432960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_130
+      rect:
+        serializedVersion: 2
+        x: 4044
+        y: 1475
+        width: 24
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac3e8857e918622e0800000000000000
+      internalID: -2150889254446111798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_131
+      rect:
+        serializedVersion: 2
+        x: 4668
+        y: 1183
+        width: 264
+        height: 308
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac98d8e8291a98d10800000000000000
+      internalID: 2128409949738207690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_132
+      rect:
+        serializedVersion: 2
+        x: 4682
+        y: 1468
+        width: 24
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57b9b159c27df9d20800000000000000
+      internalID: 3287582839483898741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_133
+      rect:
+        serializedVersion: 2
+        x: 5305
+        y: 1183
+        width: 269
+        height: 315
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bd990f9a505d5110800000000000000
+      internalID: 1251244621624352183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_134
+      rect:
+        serializedVersion: 2
+        x: 5319
+        y: 1461
+        width: 26
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c324552539cb837d0800000000000000
+      internalID: -2938391415931715012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_135
+      rect:
+        serializedVersion: 2
+        x: 5368
+        y: 1465
+        width: 20
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db0a3c4a72ac24ea0800000000000000
+      internalID: -5889923091030368067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_136
+      rect:
+        serializedVersion: 2
+        x: 5427
+        y: 1468
+        width: 20
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c7904dffa6bfeeb0800000000000000
+      internalID: -4688327820084996155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_137
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 799
+        width: 269
+        height: 308
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c66f61096789b9c0800000000000000
+      internalID: -3910945916329171261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_138
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 1076
+        width: 20
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d63bf4d5c533fee0800000000000000
+      internalID: -1228579149543950640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_139
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 1079
+        width: 24
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 487af83ec2f8c2b50800000000000000
+      internalID: 6569783379385886596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_140
+      rect:
+        serializedVersion: 2
+        x: 825
+        y: 799
+        width: 269
+        height: 309
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73e2d08b724f62db0800000000000000
+      internalID: -4816894299997393353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_141
+      rect:
+        serializedVersion: 2
+        x: 883
+        y: 1071
+        width: 20
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31c0b0b4b9f4a06d0800000000000000
+      internalID: -3023516671428326381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_142
+      rect:
+        serializedVersion: 2
+        x: 1464
+        y: 799
+        width: 271
+        height: 303
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13e0ad1e11de8f390800000000000000
+      internalID: -7784211294850511311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_143
+      rect:
+        serializedVersion: 2
+        x: 2104
+        y: 799
+        width: 271
+        height: 305
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6f4c0c99f934b9d0800000000000000
+      internalID: -2759516927443579027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_144
+      rect:
+        serializedVersion: 2
+        x: 2742
+        y: 799
+        width: 276
+        height: 309
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79bd8773c74d48040800000000000000
+      internalID: 4649074345324895127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_145
+      rect:
+        serializedVersion: 2
+        x: 3382
+        y: 799
+        width: 276
+        height: 312
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d5f3daf8f330f620800000000000000
+      internalID: 2805799712304920018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_146
+      rect:
+        serializedVersion: 2
+        x: 4022
+        y: 799
+        width: 276
+        height: 317
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdb634ae443d0a930800000000000000
+      internalID: 4152551149377121247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_147
+      rect:
+        serializedVersion: 2
+        x: 4661
+        y: 799
+        width: 278
+        height: 319
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1202cfc861f605a0800000000000000
+      internalID: -6555286775126687205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_148
+      rect:
+        serializedVersion: 2
+        x: 5302
+        y: 799
+        width: 276
+        height: 322
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdf36f27aa790fd30800000000000000
+      internalID: 4463233989053136860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_149
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 602
+        width: 21
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03963ae65005ebfa0800000000000000
+      internalID: -5783096887235876560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_150
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 415
+        width: 276
+        height: 324
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab9ff8d11002468d0800000000000000
+      internalID: -2854121074683020870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_151
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 593
+        width: 29
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44b587c17160cd430800000000000000
+      internalID: 3808926081180261188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_152
+      rect:
+        serializedVersion: 2
+        x: 829
+        y: 415
+        width: 271
+        height: 326
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79340fe39bd5c1930800000000000000
+      internalID: 4115267209716056983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_153
+      rect:
+        serializedVersion: 2
+        x: 1461
+        y: 579
+        width: 29
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b8723011ac1cb230800000000000000
+      internalID: 3655828475605055668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_154
+      rect:
+        serializedVersion: 2
+        x: 1472
+        y: 415
+        width: 267
+        height: 329
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f767893a305576f0800000000000000
+      internalID: -687555157100632074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_155
+      rect:
+        serializedVersion: 2
+        x: 2122
+        y: 415
+        width: 257
+        height: 331
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8099e436b8f3d9d30800000000000000
+      internalID: 4439774675556276488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_156
+      rect:
+        serializedVersion: 2
+        x: 2761
+        y: 415
+        width: 255
+        height: 336
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cbf213661eacf2b0800000000000000
+      internalID: -5549369229652591680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_157
+      rect:
+        serializedVersion: 2
+        x: 3395
+        y: 415
+        width: 260
+        height: 336
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fc7c488fdea10990800000000000000
+      internalID: -7421458435842212616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_158
+      rect:
+        serializedVersion: 2
+        x: 4032
+        y: 577
+        width: 36
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b17d4ff855f3a860800000000000000
+      internalID: 7540139963737534898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_159
+      rect:
+        serializedVersion: 2
+        x: 4058
+        y: 415
+        width: 236
+        height: 338
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf3c6ce7c9b7cf2c0800000000000000
+      internalID: -4396503224148376581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_160
+      rect:
+        serializedVersion: 2
+        x: 4702
+        y: 415
+        width: 231
+        height: 340
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fe852b05ea95c740800000000000000
+      internalID: 5171710055630081776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_161
+      rect:
+        serializedVersion: 2
+        x: 5350
+        y: 415
+        width: 219
+        height: 340
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 223071570e8c20aa0800000000000000
+      internalID: -6196169270945709278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_162
+      rect:
+        serializedVersion: 2
+        x: 2101
+        y: 568
+        width: 31
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f1731957ea70a0c0800000000000000
+      internalID: -4566514888103202320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_163
+      rect:
+        serializedVersion: 2
+        x: 2743
+        y: 556
+        width: 29
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 656154f8fa51189f0800000000000000
+      internalID: -468069042502691242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_164
+      rect:
+        serializedVersion: 2
+        x: 4671
+        y: 570
+        width: 41
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9de61450901253aa0800000000000000
+      internalID: -6181998590869541159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_165
+      rect:
+        serializedVersion: 2
+        x: 5310
+        y: 563
+        width: 40
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 713d7a402a7b74200800000000000000
+      internalID: 164301817913004823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_166
+      rect:
+        serializedVersion: 2
+        x: 3384
+        y: 547
+        width: 31
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7248cd4e152ab4ac0800000000000000
+      internalID: -3869820982179101657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_167
+      rect:
+        serializedVersion: 2
+        x: 4025
+        y: 537
+        width: 33
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f40da9126e7244e0800000000000000
+      internalID: -1998896324796414731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_168
+      rect:
+        serializedVersion: 2
+        x: 4667
+        y: 528
+        width: 35
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcf9c0c9685dbd000800000000000000
+      internalID: 61877794020040653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_169
+      rect:
+        serializedVersion: 2
+        x: 5310
+        y: 521
+        width: 33
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a02b90625afd4740800000000000000
+      internalID: 5138037981614645414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_170
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 172
+        width: 40
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bd839b27ed9da3e0800000000000000
+      internalID: -2040801439934870095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_171
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 31
+        width: 219
+        height: 343
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b38eebb1d3965320800000000000000
+      internalID: 2546385168335012789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_172
+      rect:
+        serializedVersion: 2
+        x: 831
+        y: 165
+        width: 40
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6df0fb021c4bea8f0800000000000000
+      internalID: -527285364784689194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_173
+      rect:
+        serializedVersion: 2
+        x: 871
+        y: 31
+        width: 217
+        height: 345
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2dcff9884eedc260800000000000000
+      internalID: 7119608581262921006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_174
+      rect:
+        serializedVersion: 2
+        x: 1474
+        y: 160
+        width: 38
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e562707e43fa91f0800000000000000
+      internalID: -1037249245935933984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_175
+      rect:
+        serializedVersion: 2
+        x: 1511
+        y: 31
+        width: 215
+        height: 343
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 404edd30bb439ac10800000000000000
+      internalID: 2065239881954485252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_176
+      rect:
+        serializedVersion: 2
+        x: 2116
+        y: 156
+        width: 35
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac468ef3659cf2d30800000000000000
+      internalID: 4408963932495570122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_177
+      rect:
+        serializedVersion: 2
+        x: 2151
+        y: 31
+        width: 212
+        height: 343
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2f8b0aec8dd79f80800000000000000
+      internalID: -8099761807510761684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_178
+      rect:
+        serializedVersion: 2
+        x: 2757
+        y: 151
+        width: 33
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2b92344cdbc78960800000000000000
+      internalID: 7604270642735782700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_179
+      rect:
+        serializedVersion: 2
+        x: 2790
+        y: 31
+        width: 212
+        height: 343
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 723e86a39928ef390800000000000000
+      internalID: -7782639511428078809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_180
+      rect:
+        serializedVersion: 2
+        x: 3400
+        y: 146
+        width: 31
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a95525cf427a23d0800000000000000
+      internalID: -3230644095749367392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_181
+      rect:
+        serializedVersion: 2
+        x: 3428
+        y: 31
+        width: 212
+        height: 343
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 414c12ba6718e5570800000000000000
+      internalID: 8457339496925611028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_182
+      rect:
+        serializedVersion: 2
+        x: 4042
+        y: 144
+        width: 29
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad84e8af87be20e40800000000000000
+      internalID: 5621314189744031962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_183
+      rect:
+        serializedVersion: 2
+        x: 4068
+        y: 31
+        width: 210
+        height: 343
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6530ba807158e4510800000000000000
+      internalID: 1535310856956085078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_184
+      rect:
+        serializedVersion: 2
+        x: 4682
+        y: 143
+        width: 26
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6682bc98149914ed0800000000000000
+      internalID: -2431493817039640474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_185
+      rect:
+        serializedVersion: 2
+        x: 4707
+        y: 31
+        width: 211
+        height: 343
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edabc89d5947c14e0800000000000000
+      internalID: -2009603146765255970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_186
+      rect:
+        serializedVersion: 2
+        x: 5322
+        y: 143
+        width: 26
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f5be14fb0b0fedb0800000000000000
+      internalID: -4760574135139125774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_187
+      rect:
+        serializedVersion: 2
+        x: 5345
+        y: 31
+        width: 213
+        height: 343
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bbc49653998a1480800000000000000
+      internalID: -8927672045402797131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_188
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 130
+        width: 33
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e56a9bb834e5edbb0800000000000000
+      internalID: -4909382899587242402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_189
+      rect:
+        serializedVersion: 2
+        x: 835
+        y: 123
+        width: 34
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a8a67e4c518bcc30800000000000000
+      internalID: 4380737296001312937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_190
+      rect:
+        serializedVersion: 2
+        x: 1478
+        y: 116
+        width: 31
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d56cac9cc1f8331c0800000000000000
+      internalID: -4525115846769850787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_191
+      rect:
+        serializedVersion: 2
+        x: 2120
+        y: 111
+        width: 29
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a627c8e55a6eb7520800000000000000
+      internalID: 2701005999468999274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_192
+      rect:
+        serializedVersion: 2
+        x: 2766
+        y: 106
+        width: 24
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13112a6ab13ab4600800000000000000
+      internalID: 453635526635950385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_193
+      rect:
+        serializedVersion: 2
+        x: 3409
+        y: 104
+        width: 20
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49f7b65db366ee660800000000000000
+      internalID: 7416978043495481236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_194
+      rect:
+        serializedVersion: 2
+        x: 4049
+        y: 103
+        width: 19
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e635eaa117933900800000000000000
+      internalID: 663039672290981605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_195
+      rect:
+        serializedVersion: 2
+        x: 4689
+        y: 103
+        width: 19
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efa3561d269482fa0800000000000000
+      internalID: -5825325429235041538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_SpriteSheet_196
+      rect:
+        serializedVersion: 2
+        x: 5329
+        y: 103
+        width: 19
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5f8c520214f318f0800000000000000
+      internalID: -570844369559711910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      hurt_SpriteSheet_0: -253816527709333405
+      hurt_SpriteSheet_1: 3543452113147374210
+      hurt_SpriteSheet_10: -4651599447714578439
+      hurt_SpriteSheet_100: -1526178799111317526
+      hurt_SpriteSheet_101: 1589360509521732354
+      hurt_SpriteSheet_102: -7994020081356968027
+      hurt_SpriteSheet_103: 414103642574413973
+      hurt_SpriteSheet_104: 6833819237761875168
+      hurt_SpriteSheet_105: -7063658949401012002
+      hurt_SpriteSheet_106: 2675525379849438543
+      hurt_SpriteSheet_107: 774137554642991095
+      hurt_SpriteSheet_108: -4813650502145086823
+      hurt_SpriteSheet_109: 5930210838504015634
+      hurt_SpriteSheet_11: 3537201970930319176
+      hurt_SpriteSheet_110: -5702058107278793988
+      hurt_SpriteSheet_111: -5207835909902542195
+      hurt_SpriteSheet_112: -8832273714535774166
+      hurt_SpriteSheet_113: -261505836704927886
+      hurt_SpriteSheet_114: -8945520472797531932
+      hurt_SpriteSheet_115: 7096337329873262899
+      hurt_SpriteSheet_116: 657624694206226845
+      hurt_SpriteSheet_117: -2926192481618829812
+      hurt_SpriteSheet_118: 9182463590212021995
+      hurt_SpriteSheet_119: 7689836695351169623
+      hurt_SpriteSheet_12: 2366726378875565514
+      hurt_SpriteSheet_120: -1158126915887090866
+      hurt_SpriteSheet_121: -7152716751564277413
+      hurt_SpriteSheet_122: 2665808684277841745
+      hurt_SpriteSheet_123: 3806882445274635590
+      hurt_SpriteSheet_124: -8774362796427774149
+      hurt_SpriteSheet_125: -6264334409639135830
+      hurt_SpriteSheet_126: 8427453072465669567
+      hurt_SpriteSheet_127: -5129150113453444001
+      hurt_SpriteSheet_128: -2736126262907386583
+      hurt_SpriteSheet_129: 9218774960555432960
+      hurt_SpriteSheet_13: -3727877548491412256
+      hurt_SpriteSheet_130: -2150889254446111798
+      hurt_SpriteSheet_131: 2128409949738207690
+      hurt_SpriteSheet_132: 3287582839483898741
+      hurt_SpriteSheet_133: 1251244621624352183
+      hurt_SpriteSheet_134: -2938391415931715012
+      hurt_SpriteSheet_135: -5889923091030368067
+      hurt_SpriteSheet_136: -4688327820084996155
+      hurt_SpriteSheet_137: -3910945916329171261
+      hurt_SpriteSheet_138: -1228579149543950640
+      hurt_SpriteSheet_139: 6569783379385886596
+      hurt_SpriteSheet_14: 8607582239647335849
+      hurt_SpriteSheet_140: -4816894299997393353
+      hurt_SpriteSheet_141: -3023516671428326381
+      hurt_SpriteSheet_142: -7784211294850511311
+      hurt_SpriteSheet_143: -2759516927443579027
+      hurt_SpriteSheet_144: 4649074345324895127
+      hurt_SpriteSheet_145: 2805799712304920018
+      hurt_SpriteSheet_146: 4152551149377121247
+      hurt_SpriteSheet_147: -6555286775126687205
+      hurt_SpriteSheet_148: 4463233989053136860
+      hurt_SpriteSheet_149: -5783096887235876560
+      hurt_SpriteSheet_15: 3094626047839827470
+      hurt_SpriteSheet_150: -2854121074683020870
+      hurt_SpriteSheet_151: 3808926081180261188
+      hurt_SpriteSheet_152: 4115267209716056983
+      hurt_SpriteSheet_153: 3655828475605055668
+      hurt_SpriteSheet_154: -687555157100632074
+      hurt_SpriteSheet_155: 4439774675556276488
+      hurt_SpriteSheet_156: -5549369229652591680
+      hurt_SpriteSheet_157: -7421458435842212616
+      hurt_SpriteSheet_158: 7540139963737534898
+      hurt_SpriteSheet_159: -4396503224148376581
+      hurt_SpriteSheet_16: 2254456763438020365
+      hurt_SpriteSheet_160: 5171710055630081776
+      hurt_SpriteSheet_161: -6196169270945709278
+      hurt_SpriteSheet_162: -4566514888103202320
+      hurt_SpriteSheet_163: -468069042502691242
+      hurt_SpriteSheet_164: -6181998590869541159
+      hurt_SpriteSheet_165: 164301817913004823
+      hurt_SpriteSheet_166: -3869820982179101657
+      hurt_SpriteSheet_167: -1998896324796414731
+      hurt_SpriteSheet_168: 61877794020040653
+      hurt_SpriteSheet_169: 5138037981614645414
+      hurt_SpriteSheet_17: -6276580793092816940
+      hurt_SpriteSheet_170: -2040801439934870095
+      hurt_SpriteSheet_171: 2546385168335012789
+      hurt_SpriteSheet_172: -527285364784689194
+      hurt_SpriteSheet_173: 7119608581262921006
+      hurt_SpriteSheet_174: -1037249245935933984
+      hurt_SpriteSheet_175: 2065239881954485252
+      hurt_SpriteSheet_176: 4408963932495570122
+      hurt_SpriteSheet_177: -8099761807510761684
+      hurt_SpriteSheet_178: 7604270642735782700
+      hurt_SpriteSheet_179: -7782639511428078809
+      hurt_SpriteSheet_18: -6734078053519918442
+      hurt_SpriteSheet_180: -3230644095749367392
+      hurt_SpriteSheet_181: 8457339496925611028
+      hurt_SpriteSheet_182: 5621314189744031962
+      hurt_SpriteSheet_183: 1535310856956085078
+      hurt_SpriteSheet_184: -2431493817039640474
+      hurt_SpriteSheet_185: -2009603146765255970
+      hurt_SpriteSheet_186: -4760574135139125774
+      hurt_SpriteSheet_187: -8927672045402797131
+      hurt_SpriteSheet_188: -4909382899587242402
+      hurt_SpriteSheet_189: 4380737296001312937
+      hurt_SpriteSheet_19: -6548428677977290130
+      hurt_SpriteSheet_190: -4525115846769850787
+      hurt_SpriteSheet_191: 2701005999468999274
+      hurt_SpriteSheet_192: 453635526635950385
+      hurt_SpriteSheet_193: 7416978043495481236
+      hurt_SpriteSheet_194: 663039672290981605
+      hurt_SpriteSheet_195: -5825325429235041538
+      hurt_SpriteSheet_196: -570844369559711910
+      hurt_SpriteSheet_2: -6402400706807185412
+      hurt_SpriteSheet_20: -5219773352245423588
+      hurt_SpriteSheet_21: -3191711262877179702
+      hurt_SpriteSheet_22: 6477560831897306797
+      hurt_SpriteSheet_23: -8486729787842831422
+      hurt_SpriteSheet_24: -5830049042162387568
+      hurt_SpriteSheet_25: 6420062476148971539
+      hurt_SpriteSheet_26: -5011338466995074418
+      hurt_SpriteSheet_27: 8052887824611734236
+      hurt_SpriteSheet_28: 4518712850906978629
+      hurt_SpriteSheet_29: -8249239701966044176
+      hurt_SpriteSheet_3: -3753381873854523801
+      hurt_SpriteSheet_30: -1634886841629841878
+      hurt_SpriteSheet_31: -2746064679308610277
+      hurt_SpriteSheet_32: -1909206851724687915
+      hurt_SpriteSheet_33: -6661355480903989297
+      hurt_SpriteSheet_34: 5770228556181139027
+      hurt_SpriteSheet_35: -2355348487350351919
+      hurt_SpriteSheet_36: -110851872351621632
+      hurt_SpriteSheet_37: -7694793962722140209
+      hurt_SpriteSheet_38: 2796310713082529407
+      hurt_SpriteSheet_39: 3604971129890403165
+      hurt_SpriteSheet_4: -4111845455931729770
+      hurt_SpriteSheet_40: -4410657114120809122
+      hurt_SpriteSheet_41: 5429564087013968478
+      hurt_SpriteSheet_42: 8223810043786112341
+      hurt_SpriteSheet_43: 8979396679073162230
+      hurt_SpriteSheet_44: -843056245636692436
+      hurt_SpriteSheet_45: -9039343570709442969
+      hurt_SpriteSheet_46: -6387447106471344219
+      hurt_SpriteSheet_47: -2909076303606316328
+      hurt_SpriteSheet_48: -4637046273803098496
+      hurt_SpriteSheet_49: 9067385684586632480
+      hurt_SpriteSheet_5: 8167703898502032635
+      hurt_SpriteSheet_50: 1610849602521346782
+      hurt_SpriteSheet_51: -4386365863323552353
+      hurt_SpriteSheet_52: 5225855880832207207
+      hurt_SpriteSheet_53: 7529001325089705419
+      hurt_SpriteSheet_54: -6582536066228407394
+      hurt_SpriteSheet_55: 6409725547113326433
+      hurt_SpriteSheet_56: -6380718503048938257
+      hurt_SpriteSheet_57: -3882077253437635630
+      hurt_SpriteSheet_58: 6388401189894198525
+      hurt_SpriteSheet_59: -2415751625088734109
+      hurt_SpriteSheet_6: -329291202869362316
+      hurt_SpriteSheet_60: -3550531310286451165
+      hurt_SpriteSheet_61: -2276111381500386092
+      hurt_SpriteSheet_62: -3589816140302093573
+      hurt_SpriteSheet_63: -281874918022863932
+      hurt_SpriteSheet_64: -3637063133875177237
+      hurt_SpriteSheet_65: 2180209444806249101
+      hurt_SpriteSheet_66: 992747563795826191
+      hurt_SpriteSheet_67: 7884364455890931069
+      hurt_SpriteSheet_68: -6036391917616343467
+      hurt_SpriteSheet_69: 3241463165692364078
+      hurt_SpriteSheet_7: 7580977712848932462
+      hurt_SpriteSheet_70: -4599101617568077412
+      hurt_SpriteSheet_71: 1663723795012153800
+      hurt_SpriteSheet_72: 2619499194453853574
+      hurt_SpriteSheet_73: -1110714872894287802
+      hurt_SpriteSheet_74: -4555499393249708808
+      hurt_SpriteSheet_75: -3101442338618153815
+      hurt_SpriteSheet_76: -9054409599566463985
+      hurt_SpriteSheet_77: -2368704511902392199
+      hurt_SpriteSheet_78: 637266566926915574
+      hurt_SpriteSheet_79: 8686036035620703560
+      hurt_SpriteSheet_8: 8380686441779983225
+      hurt_SpriteSheet_80: -2057952196866790030
+      hurt_SpriteSheet_81: 2538928537367381326
+      hurt_SpriteSheet_82: 5717595466701980697
+      hurt_SpriteSheet_83: -4868944089563774807
+      hurt_SpriteSheet_84: 2835529855149548296
+      hurt_SpriteSheet_85: 8182022579357351946
+      hurt_SpriteSheet_86: -6049618977200373781
+      hurt_SpriteSheet_87: -4943117632494698482
+      hurt_SpriteSheet_88: -2631071083900709656
+      hurt_SpriteSheet_89: -4171515439448320407
+      hurt_SpriteSheet_9: -7123180925712582295
+      hurt_SpriteSheet_90: 2932076191343813590
+      hurt_SpriteSheet_91: 3390183594388311291
+      hurt_SpriteSheet_92: 6361451430732648902
+      hurt_SpriteSheet_93: 2424163827615339718
+      hurt_SpriteSheet_94: 3958382826976668836
+      hurt_SpriteSheet_95: -8636541483473477076
+      hurt_SpriteSheet_96: -6790965319407706932
+      hurt_SpriteSheet_97: 188506488494699234
+      hurt_SpriteSheet_98: 711032901011325429
+      hurt_SpriteSheet_99: 9221494964639709554
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

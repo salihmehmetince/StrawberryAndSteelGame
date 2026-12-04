@@ -3,7 +3,7 @@ using SQLite;
 
 public static class DatabaseInitializer
 {
-    private const int CurrentSchemaVersion = 15;
+    private const int CurrentSchemaVersion = 16;
 
     private const int RangedWeaponItemTypeId = 5;
 
@@ -677,8 +677,8 @@ public static class DatabaseInitializer
                 DefenseIncrease = 2,
 
                 // Attack Speed
-                BaseAttackSpeed = 1f,
-                AttackSpeedIncrease = 0.05f,
+                BaseAttackSpeed = 5f,
+                AttackSpeedIncrease = 0.1f,
 
                 // Critical Chance
                 BaseCriticalChance = 5f,

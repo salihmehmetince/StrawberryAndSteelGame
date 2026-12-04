@@ -13,9 +13,9 @@ TagManager:
   - UI
   - Player
   - Platform
-  - 
-  - 
-  - 
+  - Enemy
+  - Destructable
+  - Obstacle
   - 
   - 
   - 

@@ -14,6 +14,7 @@ public class PlayerMovement : MonoBehaviour
     [Header("References")]
     [SerializeField] private PlayerInputHandler inputHandler;
     [SerializeField] private Animator animator;
+    [SerializeField] private PlayerSwordAttack swordAttack;
 
     private const float MovementSpeedConversion = 5f / 30f;
     private const float DashSpeedMultiplier = 3f;
@@ -22,6 +23,8 @@ public class PlayerMovement : MonoBehaviour
     private float dashSpeed = 15f;
 
     private Rigidbody2D rb;
+    private PlayerDashAfterimage dashAfterimage;
+
     private bool isGrounded;
     private bool wasFacingRight = true;
 
@@ -29,6 +32,9 @@ public class PlayerMovement : MonoBehaviour
     private float dashTimer;
     private float dashCooldownTimer;
     private float dashDirection;
+
+    public bool IsDashing => isDashing;
+    public bool IsFacingRight => wasFacingRight;
 
     private void Awake()
     {
@@ -39,6 +45,11 @@ public class PlayerMovement : MonoBehaviour
 
         if (animator == null)
             animator = GetComponentInChildren<Animator>();
+
+        if (swordAttack == null)
+            swordAttack = GetComponentInChildren<PlayerSwordAttack>();
+
+        dashAfterimage = GetComponent<PlayerDashAfterimage>();
     }
 
     private void Start()
@@ -86,6 +97,16 @@ public class PlayerMovement : MonoBehaviour
         if (rb == null || inputHandler == null)
             return;
 
+        if (swordAttack != null && swordAttack.IsAttacking)
+        {
+            rb.linearVelocity = new Vector2(
+                0f,
+                rb.linearVelocity.y
+            );
+
+            return;
+        }
+
         if (isDashing)
         {
             rb.linearVelocity = new Vector2(
@@ -127,7 +148,16 @@ public class PlayerMovement : MonoBehaviour
 
     private void HandleJump()
     {
-        if (inputHandler == null || rb == null || isDashing)
+        if (inputHandler == null || rb == null)
+            return;
+
+        if (swordAttack != null && swordAttack.IsAttacking)
+        {
+            inputHandler.ConsumeJump();
+            return;
+        }
+
+        if (isDashing)
             return;
 
         if (inputHandler.ConsumeJump() && isGrounded)
@@ -151,6 +181,12 @@ public class PlayerMovement : MonoBehaviour
         if (inputHandler == null || rb == null)
             return;
 
+        if (swordAttack != null && swordAttack.IsAttacking)
+        {
+            inputHandler.ConsumeDash();
+            return;
+        }
+
         if (isDashing)
         {
             dashTimer -= Time.deltaTime;
@@ -160,6 +196,9 @@ public class PlayerMovement : MonoBehaviour
                 isDashing = false;
                 dashCooldownTimer =
                     PlayerActionDuration.DashCooldown;
+
+                if (dashAfterimage != null)
+                    dashAfterimage.StopAfterimages();
             }
 
             return;
@@ -169,7 +208,6 @@ public class PlayerMovement : MonoBehaviour
         {
             dashCooldownTimer -= Time.deltaTime;
 
-            // Cooldown sýrasýnda basýlan dash isteðini tüket ve yok say.
             inputHandler.ConsumeDash();
 
             return;
@@ -194,6 +232,9 @@ public class PlayerMovement : MonoBehaviour
             isDashing = true;
             dashTimer = PlayerActionDuration.DashDuration;
 
+            if (dashAfterimage != null)
+                dashAfterimage.StartAfterimages();
+
             rb.linearVelocity = new Vector2(
                 dashDirection * dashSpeed,
                 rb.linearVelocity.y
@@ -205,6 +246,14 @@ public class PlayerMovement : MonoBehaviour
     {
         if (animator == null || rb == null || inputHandler == null)
             return;
+
+        if (swordAttack != null && swordAttack.IsAttacking)
+        {
+            animator.SetBool("IsDash", false);
+            animator.SetBool("IsIdle", false);
+            animator.SetBool("IsRun", false);
+            return;
+        }
 
         animator.SetBool("IsDash", isDashing);
 
@@ -240,5 +289,11 @@ public class PlayerMovement : MonoBehaviour
             groundCheck.position,
             groundCheckRadius
         );
+    }
+
+    private void OnDisable()
+    {
+        if (dashAfterimage != null)
+            dashAfterimage.StopAfterimages();
     }
 }

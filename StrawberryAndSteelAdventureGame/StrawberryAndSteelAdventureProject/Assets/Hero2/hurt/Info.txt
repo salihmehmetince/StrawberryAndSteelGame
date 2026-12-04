@@ -1,0 +1,9 @@
+Source: StrawberryAndSteel_hurt.mp4
+Frames: 72
+FPS: 24.000
+Median detected height: 281.50px
+Scale: 1.179396
+Frame canvas: 640x384
+Sprite sheet: 9 columns x 8 rows
+Blue removal: aggressive HSV blue/cyan key + border matte expansion.
+Note: some blue character details/effects may also be removed by design.

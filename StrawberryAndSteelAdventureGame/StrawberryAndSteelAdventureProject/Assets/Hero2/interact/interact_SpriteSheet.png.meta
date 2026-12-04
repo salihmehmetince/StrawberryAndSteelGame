@@ -1,0 +1,2730 @@
+fileFormatVersion: 2
+guid: 3c54ce5e6218bba4da666c7008d5f0c9
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3607313304672947596
+    second: interact_SpriteSheet_0
+  - first:
+      213: -4501986646534724070
+    second: interact_SpriteSheet_1
+  - first:
+      213: 6999685708763919760
+    second: interact_SpriteSheet_2
+  - first:
+      213: 2252574225415825414
+    second: interact_SpriteSheet_3
+  - first:
+      213: 5527819058082978802
+    second: interact_SpriteSheet_4
+  - first:
+      213: -1919116005485641876
+    second: interact_SpriteSheet_5
+  - first:
+      213: 686912631611202303
+    second: interact_SpriteSheet_6
+  - first:
+      213: -2829499105782501171
+    second: interact_SpriteSheet_7
+  - first:
+      213: -7240009085470876222
+    second: interact_SpriteSheet_8
+  - first:
+      213: -4947226915088763357
+    second: interact_SpriteSheet_9
+  - first:
+      213: 991663468993208655
+    second: interact_SpriteSheet_10
+  - first:
+      213: 3233690308683722466
+    second: interact_SpriteSheet_11
+  - first:
+      213: 4974459889829101818
+    second: interact_SpriteSheet_12
+  - first:
+      213: -697387573659993470
+    second: interact_SpriteSheet_13
+  - first:
+      213: -6805896185097873683
+    second: interact_SpriteSheet_14
+  - first:
+      213: 1482753417343722861
+    second: interact_SpriteSheet_15
+  - first:
+      213: 6067099873261365475
+    second: interact_SpriteSheet_16
+  - first:
+      213: -3209258993109980527
+    second: interact_SpriteSheet_17
+  - first:
+      213: -5430566692631483757
+    second: interact_SpriteSheet_18
+  - first:
+      213: 289341711651724742
+    second: interact_SpriteSheet_19
+  - first:
+      213: 7682306080637374469
+    second: interact_SpriteSheet_20
+  - first:
+      213: -3114670360750202146
+    second: interact_SpriteSheet_21
+  - first:
+      213: 4497037737323233383
+    second: interact_SpriteSheet_22
+  - first:
+      213: -6835562992497501171
+    second: interact_SpriteSheet_23
+  - first:
+      213: -3506732046279925036
+    second: interact_SpriteSheet_24
+  - first:
+      213: -4041203140820802950
+    second: interact_SpriteSheet_25
+  - first:
+      213: 2652502688672009612
+    second: interact_SpriteSheet_26
+  - first:
+      213: -1789171544828873339
+    second: interact_SpriteSheet_27
+  - first:
+      213: -6634704664158005493
+    second: interact_SpriteSheet_28
+  - first:
+      213: -4674368059377323003
+    second: interact_SpriteSheet_29
+  - first:
+      213: 1046549341747139894
+    second: interact_SpriteSheet_30
+  - first:
+      213: -1891615005143139677
+    second: interact_SpriteSheet_31
+  - first:
+      213: -3325601567211723454
+    second: interact_SpriteSheet_32
+  - first:
+      213: -6691802407661116432
+    second: interact_SpriteSheet_33
+  - first:
+      213: 327932713242665907
+    second: interact_SpriteSheet_34
+  - first:
+      213: 3512776538458865810
+    second: interact_SpriteSheet_35
+  - first:
+      213: 8905443269411812762
+    second: interact_SpriteSheet_36
+  - first:
+      213: -386004717077920609
+    second: interact_SpriteSheet_37
+  - first:
+      213: -4138719423013641232
+    second: interact_SpriteSheet_38
+  - first:
+      213: 1024106292700144466
+    second: interact_SpriteSheet_39
+  - first:
+      213: -6701486172847270719
+    second: interact_SpriteSheet_40
+  - first:
+      213: -8104675891143009452
+    second: interact_SpriteSheet_41
+  - first:
+      213: -6013513854833888538
+    second: interact_SpriteSheet_42
+  - first:
+      213: -1531369334810996492
+    second: interact_SpriteSheet_43
+  - first:
+      213: 5356005155085782478
+    second: interact_SpriteSheet_44
+  - first:
+      213: -795337886521051566
+    second: interact_SpriteSheet_45
+  - first:
+      213: 7432745924462885931
+    second: interact_SpriteSheet_46
+  - first:
+      213: 9058707981299853169
+    second: interact_SpriteSheet_47
+  - first:
+      213: -8051075800810150018
+    second: interact_SpriteSheet_48
+  - first:
+      213: -5179546992847759543
+    second: interact_SpriteSheet_49
+  - first:
+      213: 8552165060276035975
+    second: interact_SpriteSheet_50
+  - first:
+      213: 7355206419975603603
+    second: interact_SpriteSheet_51
+  - first:
+      213: 3330588711398239399
+    second: interact_SpriteSheet_52
+  - first:
+      213: 1893920212569509524
+    second: interact_SpriteSheet_53
+  - first:
+      213: 7900742459122225572
+    second: interact_SpriteSheet_54
+  - first:
+      213: -6951494236411362295
+    second: interact_SpriteSheet_55
+  - first:
+      213: -5981538325819169856
+    second: interact_SpriteSheet_56
+  - first:
+      213: -206597020558573740
+    second: interact_SpriteSheet_57
+  - first:
+      213: 3254706594670769951
+    second: interact_SpriteSheet_58
+  - first:
+      213: 2185708367276856590
+    second: interact_SpriteSheet_59
+  - first:
+      213: -7338704262283464918
+    second: interact_SpriteSheet_60
+  - first:
+      213: -9071617626274119808
+    second: interact_SpriteSheet_61
+  - first:
+      213: 6835031815071075302
+    second: interact_SpriteSheet_62
+  - first:
+      213: 7187455441099619681
+    second: interact_SpriteSheet_63
+  - first:
+      213: 8186711519522092051
+    second: interact_SpriteSheet_64
+  - first:
+      213: 2235554667444844183
+    second: interact_SpriteSheet_65
+  - first:
+      213: -1408719864732723407
+    second: interact_SpriteSheet_66
+  - first:
+      213: -6149184375555292307
+    second: interact_SpriteSheet_67
+  - first:
+      213: -7830602397213043157
+    second: interact_SpriteSheet_68
+  - first:
+      213: -2215071183687367117
+    second: interact_SpriteSheet_69
+  - first:
+      213: 5159128944580361611
+    second: interact_SpriteSheet_70
+  - first:
+      213: -1842319595590338429
+    second: interact_SpriteSheet_71
+  - first:
+      213: 6422614684879450670
+    second: interact_SpriteSheet_72
+  - first:
+      213: -1171985658152213798
+    second: interact_SpriteSheet_73
+  - first:
+      213: 4836495300550907614
+    second: interact_SpriteSheet_74
+  - first:
+      213: -1270208966740559300
+    second: interact_SpriteSheet_75
+  - first:
+      213: 1707380566755180042
+    second: interact_SpriteSheet_76
+  - first:
+      213: 7927817110927626856
+    second: interact_SpriteSheet_77
+  - first:
+      213: 4321899883466158314
+    second: interact_SpriteSheet_78
+  - first:
+      213: 1569480686340551107
+    second: interact_SpriteSheet_79
+  - first:
+      213: -2365127864148309994
+    second: interact_SpriteSheet_80
+  - first:
+      213: 3569453986550119773
+    second: interact_SpriteSheet_81
+  - first:
+      213: 456654179429589400
+    second: interact_SpriteSheet_82
+  - first:
+      213: -7267863550307423339
+    second: interact_SpriteSheet_83
+  - first:
+      213: 3196549893695714486
+    second: interact_SpriteSheet_84
+  - first:
+      213: -4450866132628509189
+    second: interact_SpriteSheet_85
+  - first:
+      213: 4068700623136506443
+    second: interact_SpriteSheet_86
+  - first:
+      213: 1009275371698071622
+    second: interact_SpriteSheet_87
+  - first:
+      213: 2730175905638142545
+    second: interact_SpriteSheet_88
+  - first:
+      213: 2844896280665386436
+    second: interact_SpriteSheet_89
+  - first:
+      213: 6789627676414112707
+    second: interact_SpriteSheet_90
+  - first:
+      213: 5484948043791778677
+    second: interact_SpriteSheet_91
+  - first:
+      213: -6947545763152185044
+    second: interact_SpriteSheet_92
+  - first:
+      213: 731591430900414146
+    second: interact_SpriteSheet_93
+  - first:
+      213: 8708643046360289070
+    second: interact_SpriteSheet_94
+  - first:
+      213: -1295745906099587846
+    second: interact_SpriteSheet_95
+  - first:
+      213: 104873137143272246
+    second: interact_SpriteSheet_96
+  - first:
+      213: 1077365098986091795
+    second: interact_SpriteSheet_97
+  - first:
+      213: -1441815671830269902
+    second: interact_SpriteSheet_98
+  - first:
+      213: 3135631470848704361
+    second: interact_SpriteSheet_99
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: interact_SpriteSheet_0
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 2719
+        width: 259
+        height: 339
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 472bd6969af30fdc0800000000000000
+      internalID: -3607313304672947596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: interact_SpriteSheet_1
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 2847
+        width: 30
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a16eebd5ffab581c0800000000000000
+      internalID: -4501986646534724070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: interact_SpriteSheet_2
+      rect:
+        serializedVersion: 2
+        x: 830
+        y: 2719
+        width: 259
+        height: 339
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0957042f011e32160800000000000000
+      internalID: 6999685708763919760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: interact_SpriteSheet_3
+      rect:
+        serializedVersion: 2
+        x: 830
+        y: 2847
+        width: 30
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6086c18c250c24f10800000000000000
+      internalID: 2252574225415825414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: interact_SpriteSheet_4
+      rect:
+        serializedVersion: 2
+        x: 1470
+        y: 2847
+        width: 30
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fb9bab4522c6bc40800000000000000
+      internalID: 5527819058082978802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: interact_SpriteSheet_5
+      rect:
+        serializedVersion: 2
+        x: 1472
+        y: 2719
+        width: 257
+        height: 339
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6ff242392eed55e0800000000000000
+      internalID: -1919116005485641876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: interact_SpriteSheet_6
+      rect:
+        serializedVersion: 2
+        x: 2110
+        y: 2719
+        width: 259
+        height: 339
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffa1ae62667688900800000000000000
+      internalID: 686912631611202303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: interact_SpriteSheet_7
+      rect:
+        serializedVersion: 2
+        x: 2110
+        y: 2849
+        width: 30
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc07c8bfd899bb8d0800000000000000
+      internalID: -2829499105782501171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: interact_SpriteSheet_8
+      rect:
+        serializedVersion: 2
+        x: 2749
+        y: 2719
+        width: 261
+        height: 336
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cd58e19812568b90800000000000000
+      internalID: -7240009085470876222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: interact_SpriteSheet_9
+      rect:
+        serializedVersion: 2
+        x: 2749
+        y: 2849
+        width: 30
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 326f1ee055be75bb0800000000000000
+      internalID: -4947226915088763357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: interact_SpriteSheet_10
+      rect:
+        serializedVersion: 2
+        x: 3387
+        y: 2719
+        width: 266
+        height: 339
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f416216cba813cd00800000000000000
+      internalID: 991663468993208655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: interact_SpriteSheet_11
+      rect:
+        serializedVersion: 2
+        x: 3387
+        y: 2852
+        width: 30
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ee67b2f33060ec20800000000000000
+      internalID: 3233690308683722466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: interact_SpriteSheet_12
+      rect:
+        serializedVersion: 2
+        x: 4026
+        y: 2852
+        width: 30
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af041baf9e4d80540800000000000000
+      internalID: 4974459889829101818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: interact_SpriteSheet_13
+      rect:
+        serializedVersion: 2
+        x: 4028
+        y: 2719
+        width: 266
+        height: 339
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28a793952b16256f0800000000000000
+      internalID: -697387573659993470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: interact_SpriteSheet_14
+      rect:
+        serializedVersion: 2
+        x: 4663
+        y: 2719
+        width: 273
+        height: 336
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de61e059a799c81a0800000000000000
+      internalID: -6805896185097873683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: interact_SpriteSheet_15
+      rect:
+        serializedVersion: 2
+        x: 5301
+        y: 2719
+        width: 277
+        height: 339
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d65e44a806cc39410800000000000000
+      internalID: 1482753417343722861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: interact_SpriteSheet_16
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 2335
+        width: 280
+        height: 336
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e8af8a903ba23450800000000000000
+      internalID: 6067099873261365475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: interact_SpriteSheet_17
+      rect:
+        serializedVersion: 2
+        x: 818
+        y: 2335
+        width: 284
+        height: 339
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19aa37bf2fb6673d0800000000000000
+      internalID: -3209258993109980527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: interact_SpriteSheet_18
+      rect:
+        serializedVersion: 2
+        x: 1455
+        y: 2335
+        width: 289
+        height: 336
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39ae1ac8d50c2a4b0800000000000000
+      internalID: -5430566692631483757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: interact_SpriteSheet_19
+      rect:
+        serializedVersion: 2
+        x: 2095
+        y: 2335
+        width: 289
+        height: 334
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cd54b5f0c2f30400800000000000000
+      internalID: 289341711651724742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: interact_SpriteSheet_20
+      rect:
+        serializedVersion: 2
+        x: 2733
+        y: 2335
+        width: 294
+        height: 336
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 500d6308da80d9a60800000000000000
+      internalID: 7682306080637374469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: interact_SpriteSheet_21
+      rect:
+        serializedVersion: 2
+        x: 3371
+        y: 2335
+        width: 298
+        height: 334
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed2eb032fc776c4d0800000000000000
+      internalID: -3114670360750202146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: interact_SpriteSheet_22
+      rect:
+        serializedVersion: 2
+        x: 4010
+        y: 2335
+        width: 300
+        height: 334
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7608daaeeffa86e30800000000000000
+      internalID: 4497037737323233383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: interact_SpriteSheet_23
+      rect:
+        serializedVersion: 2
+        x: 4647
+        y: 2335
+        width: 305
+        height: 334
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0c5168bca33321a0800000000000000
+      internalID: -6835562992497501171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: interact_SpriteSheet_24
+      rect:
+        serializedVersion: 2
+        x: 5283
+        y: 2335
+        width: 314
+        height: 333
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d2a10b88c5955fc0800000000000000
+      internalID: -3506732046279925036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: interact_SpriteSheet_25
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1951
+        width: 319
+        height: 334
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a72ee269723cae7c0800000000000000
+      internalID: -4041203140820802950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: interact_SpriteSheet_26
+      rect:
+        serializedVersion: 2
+        x: 798
+        y: 1951
+        width: 324
+        height: 332
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8d401c44259fc420800000000000000
+      internalID: 2652502688672009612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: interact_SpriteSheet_27
+      rect:
+        serializedVersion: 2
+        x: 798
+        y: 2064
+        width: 19
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 585fc3c95f59b27e0800000000000000
+      internalID: -1789171544828873339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: interact_SpriteSheet_28
+      rect:
+        serializedVersion: 2
+        x: 1434
+        y: 1951
+        width: 331
+        height: 334
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b071c37924bcce3a0800000000000000
+      internalID: -6634704664158005493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: interact_SpriteSheet_29
+      rect:
+        serializedVersion: 2
+        x: 1434
+        y: 2065
+        width: 19
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 504f16f040f412fb0800000000000000
+      internalID: -4674368059377323003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: interact_SpriteSheet_30
+      rect:
+        serializedVersion: 2
+        x: 2074
+        y: 1951
+        width: 331
+        height: 334
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 635d1cad417168e00800000000000000
+      internalID: 1046549341747139894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: interact_SpriteSheet_31
+      rect:
+        serializedVersion: 2
+        x: 2074
+        y: 2069
+        width: 19
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3aaf4aecc22afb5e0800000000000000
+      internalID: -1891615005143139677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: interact_SpriteSheet_32
+      rect:
+        serializedVersion: 2
+        x: 2711
+        y: 2069
+        width: 21
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 245ecd19ef619d1d0800000000000000
+      internalID: -3325601567211723454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: interact_SpriteSheet_33
+      rect:
+        serializedVersion: 2
+        x: 2713
+        y: 1951
+        width: 335
+        height: 332
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f361483a21f123a0800000000000000
+      internalID: -6691802407661116432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: interact_SpriteSheet_34
+      rect:
+        serializedVersion: 2
+        x: 3350
+        y: 2069
+        width: 21
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b32f03b01d0d8400800000000000000
+      internalID: 327932713242665907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: interact_SpriteSheet_35
+      rect:
+        serializedVersion: 2
+        x: 3354
+        y: 1951
+        width: 336
+        height: 332
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 290ca2676a3efb030800000000000000
+      internalID: 3512776538458865810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: interact_SpriteSheet_36
+      rect:
+        serializedVersion: 2
+        x: 3986
+        y: 2070
+        width: 21
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a953fa0787d769b70800000000000000
+      internalID: 8905443269411812762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: interact_SpriteSheet_37
+      rect:
+        serializedVersion: 2
+        x: 3990
+        y: 1951
+        width: 343
+        height: 333
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9402f441c2a4aaf0800000000000000
+      internalID: -386004717077920609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: interact_SpriteSheet_38
+      rect:
+        serializedVersion: 2
+        x: 4626
+        y: 2071
+        width: 21
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f32346dc905096c0800000000000000
+      internalID: -4138719423013641232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: interact_SpriteSheet_39
+      rect:
+        serializedVersion: 2
+        x: 4633
+        y: 1951
+        width: 340
+        height: 334
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25362ac4f3b563e00800000000000000
+      internalID: 1024106292700144466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: interact_SpriteSheet_40
+      rect:
+        serializedVersion: 2
+        x: 5265
+        y: 2071
+        width: 21
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c41f30f4d98ff2a0800000000000000
+      internalID: -6701486172847270719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: interact_SpriteSheet_41
+      rect:
+        serializedVersion: 2
+        x: 5272
+        y: 1951
+        width: 342
+        height: 334
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45b9fb8a738668f80800000000000000
+      internalID: -8104675891143009452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: interact_SpriteSheet_42
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 1687
+        width: 21
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e27cbe8205bb8ca0800000000000000
+      internalID: -6013513854833888538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: interact_SpriteSheet_43
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 1567
+        width: 343
+        height: 332
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f01aaa14bb7fbae0800000000000000
+      internalID: -1531369334810996492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: interact_SpriteSheet_44
+      rect:
+        serializedVersion: 2
+        x: 785
+        y: 1687
+        width: 23
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecd8c0caf4a545a40800000000000000
+      internalID: 5356005155085782478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: interact_SpriteSheet_45
+      rect:
+        serializedVersion: 2
+        x: 789
+        y: 1567
+        width: 345
+        height: 332
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 256b085f76466f4f0800000000000000
+      internalID: -795337886521051566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: interact_SpriteSheet_46
+      rect:
+        serializedVersion: 2
+        x: 1424
+        y: 1685
+        width: 26
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2cb755b90b662760800000000000000
+      internalID: 7432745924462885931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: interact_SpriteSheet_47
+      rect:
+        serializedVersion: 2
+        x: 1428
+        y: 1567
+        width: 347
+        height: 332
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 177af55f9eef6bd70800000000000000
+      internalID: 9058707981299853169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: interact_SpriteSheet_48
+      rect:
+        serializedVersion: 2
+        x: 2062
+        y: 1685
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e77a7f03735d44090800000000000000
+      internalID: -8051075800810150018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: interact_SpriteSheet_49
+      rect:
+        serializedVersion: 2
+        x: 2066
+        y: 1567
+        width: 352
+        height: 332
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 947ddd1d37d8e18b0800000000000000
+      internalID: -5179546992847759543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: interact_SpriteSheet_50
+      rect:
+        serializedVersion: 2
+        x: 2701
+        y: 1685
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 781a24e9fc46fa670800000000000000
+      internalID: 8552165060276035975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: interact_SpriteSheet_51
+      rect:
+        serializedVersion: 2
+        x: 2703
+        y: 1567
+        width: 356
+        height: 332
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3958158f441f21660800000000000000
+      internalID: 7355206419975603603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: interact_SpriteSheet_52
+      rect:
+        serializedVersion: 2
+        x: 3341
+        y: 1684
+        width: 26
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ac61db69c0a83e20800000000000000
+      internalID: 3330588711398239399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: interact_SpriteSheet_53
+      rect:
+        serializedVersion: 2
+        x: 3343
+        y: 1567
+        width: 356
+        height: 332
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49e432f166e884a10800000000000000
+      internalID: 1893920212569509524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: interact_SpriteSheet_54
+      rect:
+        serializedVersion: 2
+        x: 3981
+        y: 1567
+        width: 358
+        height: 332
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a193d9186315ad60800000000000000
+      internalID: 7900742459122225572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: interact_SpriteSheet_55
+      rect:
+        serializedVersion: 2
+        x: 3981
+        y: 1684
+        width: 56
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 904868492d4578f90800000000000000
+      internalID: -6951494236411362295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: interact_SpriteSheet_56
+      rect:
+        serializedVersion: 2
+        x: 4622
+        y: 1567
+        width: 356
+        height: 332
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c3e92f859e4dfca0800000000000000
+      internalID: -5981538325819169856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: interact_SpriteSheet_57
+      rect:
+        serializedVersion: 2
+        x: 4622
+        y: 1684
+        width: 53
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45fb3f9ba15022df0800000000000000
+      internalID: -206597020558573740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: interact_SpriteSheet_58
+      rect:
+        serializedVersion: 2
+        x: 5262
+        y: 1567
+        width: 356
+        height: 332
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f17f877576a0b2d20800000000000000
+      internalID: 3254706594670769951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: interact_SpriteSheet_59
+      rect:
+        serializedVersion: 2
+        x: 5262
+        y: 1680
+        width: 53
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e05d22efd22355e10800000000000000
+      internalID: 2185708367276856590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: interact_SpriteSheet_60
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 1183
+        width: 354
+        height: 332
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2fe2f60b5fa72a90800000000000000
+      internalID: -7338704262283464918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: interact_SpriteSheet_61
+      rect:
+        serializedVersion: 2
+        x: 783
+        y: 1183
+        width: 354
+        height: 332
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08f32c715d32b1280800000000000000
+      internalID: -9071617626274119808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: interact_SpriteSheet_62
+      rect:
+        serializedVersion: 2
+        x: 1423
+        y: 1183
+        width: 354
+        height: 332
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6eb0ec5e839eade50800000000000000
+      internalID: 6835031815071075302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: interact_SpriteSheet_63
+      rect:
+        serializedVersion: 2
+        x: 2064
+        y: 1183
+        width: 351
+        height: 332
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16df0b594a8feb360800000000000000
+      internalID: 7187455441099619681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: interact_SpriteSheet_64
+      rect:
+        serializedVersion: 2
+        x: 2705
+        y: 1183
+        width: 349
+        height: 332
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31476bf70ca0d9170800000000000000
+      internalID: 8186711519522092051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: interact_SpriteSheet_65
+      rect:
+        serializedVersion: 2
+        x: 3047
+        y: 1434
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79634052029460f10800000000000000
+      internalID: 2235554667444844183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: interact_SpriteSheet_66
+      rect:
+        serializedVersion: 2
+        x: 3345
+        y: 1183
+        width: 349
+        height: 332
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 137d19a2fb8337ce0800000000000000
+      internalID: -1408719864732723407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: interact_SpriteSheet_67
+      rect:
+        serializedVersion: 2
+        x: 3985
+        y: 1183
+        width: 349
+        height: 332
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6305a4e365b9aaa0800000000000000
+      internalID: -6149184375555292307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: interact_SpriteSheet_68
+      rect:
+        serializedVersion: 2
+        x: 4625
+        y: 1183
+        width: 349
+        height: 332
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b265bc8ab9c145390800000000000000
+      internalID: -7830602397213043157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: interact_SpriteSheet_69
+      rect:
+        serializedVersion: 2
+        x: 5266
+        y: 1183
+        width: 347
+        height: 332
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3364c109e7c7241e0800000000000000
+      internalID: -2215071183687367117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: interact_SpriteSheet_70
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 1294
+        width: 54
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8df52cd078e89740800000000000000
+      internalID: 5159128944580361611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: interact_SpriteSheet_71
+      rect:
+        serializedVersion: 2
+        x: 783
+        y: 1294
+        width: 54
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 388b81eb614ce66e0800000000000000
+      internalID: -1842319595590338429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: interact_SpriteSheet_72
+      rect:
+        serializedVersion: 2
+        x: 1423
+        y: 1293
+        width: 54
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2272750706b12950800000000000000
+      internalID: 6422614684879450670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: interact_SpriteSheet_73
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 799
+        width: 347
+        height: 332
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad22cfbd0454cbfe0800000000000000
+      internalID: -1171985658152213798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: interact_SpriteSheet_74
+      rect:
+        serializedVersion: 2
+        x: 788
+        y: 799
+        width: 344
+        height: 332
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed6de2bd9deae1340800000000000000
+      internalID: 4836495300550907614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: interact_SpriteSheet_75
+      rect:
+        serializedVersion: 2
+        x: 1429
+        y: 799
+        width: 342
+        height: 332
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3ab9e2bcaf4f5ee0800000000000000
+      internalID: -1270208966740559300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: interact_SpriteSheet_76
+      rect:
+        serializedVersion: 2
+        x: 2071
+        y: 799
+        width: 337
+        height: 334
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0ef8d15495d1b710800000000000000
+      internalID: 1707380566755180042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: interact_SpriteSheet_77
+      rect:
+        serializedVersion: 2
+        x: 2710
+        y: 799
+        width: 340
+        height: 333
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 862da15b8a3450e60800000000000000
+      internalID: 7927817110927626856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: interact_SpriteSheet_78
+      rect:
+        serializedVersion: 2
+        x: 3351
+        y: 799
+        width: 337
+        height: 332
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae07dccab097afb30800000000000000
+      internalID: 4321899883466158314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: interact_SpriteSheet_79
+      rect:
+        serializedVersion: 2
+        x: 3992
+        y: 799
+        width: 335
+        height: 334
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c13a276e5ae7c510800000000000000
+      internalID: 1569480686340551107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: interact_SpriteSheet_80
+      rect:
+        serializedVersion: 2
+        x: 4634
+        y: 799
+        width: 331
+        height: 334
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 618cf011db06d2fd0800000000000000
+      internalID: -2365127864148309994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: interact_SpriteSheet_81
+      rect:
+        serializedVersion: 2
+        x: 5276
+        y: 799
+        width: 328
+        height: 332
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5dfb6e2d7f398130800000000000000
+      internalID: 3569453986550119773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: interact_SpriteSheet_82
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 415
+        width: 328
+        height: 334
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89129168e8c565600800000000000000
+      internalID: 456654179429589400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: interact_SpriteSheet_83
+      rect:
+        serializedVersion: 2
+        x: 798
+        y: 415
+        width: 324
+        height: 334
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59baae79b9c532b90800000000000000
+      internalID: -7267863550307423339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: interact_SpriteSheet_84
+      rect:
+        serializedVersion: 2
+        x: 1439
+        y: 415
+        width: 321
+        height: 334
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b4bb88313d6c5c20800000000000000
+      internalID: 3196549893695714486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: interact_SpriteSheet_85
+      rect:
+        serializedVersion: 2
+        x: 2080
+        y: 415
+        width: 319
+        height: 336
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfd6cd585d85b32c0800000000000000
+      internalID: -4450866132628509189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: interact_SpriteSheet_86
+      rect:
+        serializedVersion: 2
+        x: 2723
+        y: 415
+        width: 314
+        height: 334
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b42467be8ade67830800000000000000
+      internalID: 4068700623136506443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: interact_SpriteSheet_87
+      rect:
+        serializedVersion: 2
+        x: 3365
+        y: 415
+        width: 310
+        height: 336
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6482d9a6a9aa10e00800000000000000
+      internalID: 1009275371698071622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: interact_SpriteSheet_88
+      rect:
+        serializedVersion: 2
+        x: 4007
+        y: 415
+        width: 305
+        height: 336
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15254e5658883e520800000000000000
+      internalID: 2730175905638142545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: interact_SpriteSheet_89
+      rect:
+        serializedVersion: 2
+        x: 4648
+        y: 415
+        width: 303
+        height: 336
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cde3e7281a1b7720800000000000000
+      internalID: 2844896280665386436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: interact_SpriteSheet_90
+      rect:
+        serializedVersion: 2
+        x: 5291
+        y: 415
+        width: 298
+        height: 336
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c3f2d1166a993e50800000000000000
+      internalID: 6789627676414112707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: interact_SpriteSheet_91
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 31
+        width: 294
+        height: 339
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 573cea17f237e1c40800000000000000
+      internalID: 5484948043791778677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: interact_SpriteSheet_92
+      rect:
+        serializedVersion: 2
+        x: 815
+        y: 31
+        width: 289
+        height: 341
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c293b8620fb559f90800000000000000
+      internalID: -6947545763152185044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: interact_SpriteSheet_93
+      rect:
+        serializedVersion: 2
+        x: 1458
+        y: 31
+        width: 284
+        height: 341
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c6f98fb782272a00800000000000000
+      internalID: 731591430900414146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: interact_SpriteSheet_94
+      rect:
+        serializedVersion: 2
+        x: 2100
+        y: 31
+        width: 280
+        height: 341
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2f0bf5d5b05bd870800000000000000
+      internalID: 8708643046360289070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: interact_SpriteSheet_95
+      rect:
+        serializedVersion: 2
+        x: 2743
+        y: 31
+        width: 273
+        height: 341
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af474cba6f5940ee0800000000000000
+      internalID: -1295745906099587846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: interact_SpriteSheet_96
+      rect:
+        serializedVersion: 2
+        x: 3386
+        y: 31
+        width: 268
+        height: 341
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 633d7e50095947100800000000000000
+      internalID: 104873137143272246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: interact_SpriteSheet_97
+      rect:
+        serializedVersion: 2
+        x: 4028
+        y: 31
+        width: 263
+        height: 341
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 315387279d193fe00800000000000000
+      internalID: 1077365098986091795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: interact_SpriteSheet_98
+      rect:
+        serializedVersion: 2
+        x: 4670
+        y: 31
+        width: 259
+        height: 343
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23037f81944adfbe0800000000000000
+      internalID: -1441815671830269902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: interact_SpriteSheet_99
+      rect:
+        serializedVersion: 2
+        x: 5312
+        y: 31
+        width: 256
+        height: 343
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96ff87e9530048b20800000000000000
+      internalID: 3135631470848704361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      interact_SpriteSheet_0: -3607313304672947596
+      interact_SpriteSheet_1: -4501986646534724070
+      interact_SpriteSheet_10: 991663468993208655
+      interact_SpriteSheet_11: 3233690308683722466
+      interact_SpriteSheet_12: 4974459889829101818
+      interact_SpriteSheet_13: -697387573659993470
+      interact_SpriteSheet_14: -6805896185097873683
+      interact_SpriteSheet_15: 1482753417343722861
+      interact_SpriteSheet_16: 6067099873261365475
+      interact_SpriteSheet_17: -3209258993109980527
+      interact_SpriteSheet_18: -5430566692631483757
+      interact_SpriteSheet_19: 289341711651724742
+      interact_SpriteSheet_2: 6999685708763919760
+      interact_SpriteSheet_20: 7682306080637374469
+      interact_SpriteSheet_21: -3114670360750202146
+      interact_SpriteSheet_22: 4497037737323233383
+      interact_SpriteSheet_23: -6835562992497501171
+      interact_SpriteSheet_24: -3506732046279925036
+      interact_SpriteSheet_25: -4041203140820802950
+      interact_SpriteSheet_26: 2652502688672009612
+      interact_SpriteSheet_27: -1789171544828873339
+      interact_SpriteSheet_28: -6634704664158005493
+      interact_SpriteSheet_29: -4674368059377323003
+      interact_SpriteSheet_3: 2252574225415825414
+      interact_SpriteSheet_30: 1046549341747139894
+      interact_SpriteSheet_31: -1891615005143139677
+      interact_SpriteSheet_32: -3325601567211723454
+      interact_SpriteSheet_33: -6691802407661116432
+      interact_SpriteSheet_34: 327932713242665907
+      interact_SpriteSheet_35: 3512776538458865810
+      interact_SpriteSheet_36: 8905443269411812762
+      interact_SpriteSheet_37: -386004717077920609
+      interact_SpriteSheet_38: -4138719423013641232
+      interact_SpriteSheet_39: 1024106292700144466
+      interact_SpriteSheet_4: 5527819058082978802
+      interact_SpriteSheet_40: -6701486172847270719
+      interact_SpriteSheet_41: -8104675891143009452
+      interact_SpriteSheet_42: -6013513854833888538
+      interact_SpriteSheet_43: -1531369334810996492
+      interact_SpriteSheet_44: 5356005155085782478
+      interact_SpriteSheet_45: -795337886521051566
+      interact_SpriteSheet_46: 7432745924462885931
+      interact_SpriteSheet_47: 9058707981299853169
+      interact_SpriteSheet_48: -8051075800810150018
+      interact_SpriteSheet_49: -5179546992847759543
+      interact_SpriteSheet_5: -1919116005485641876
+      interact_SpriteSheet_50: 8552165060276035975
+      interact_SpriteSheet_51: 7355206419975603603
+      interact_SpriteSheet_52: 3330588711398239399
+      interact_SpriteSheet_53: 1893920212569509524
+      interact_SpriteSheet_54: 7900742459122225572
+      interact_SpriteSheet_55: -6951494236411362295
+      interact_SpriteSheet_56: -5981538325819169856
+      interact_SpriteSheet_57: -206597020558573740
+      interact_SpriteSheet_58: 3254706594670769951
+      interact_SpriteSheet_59: 2185708367276856590
+      interact_SpriteSheet_6: 686912631611202303
+      interact_SpriteSheet_60: -7338704262283464918
+      interact_SpriteSheet_61: -9071617626274119808
+      interact_SpriteSheet_62: 6835031815071075302
+      interact_SpriteSheet_63: 7187455441099619681
+      interact_SpriteSheet_64: 8186711519522092051
+      interact_SpriteSheet_65: 2235554667444844183
+      interact_SpriteSheet_66: -1408719864732723407
+      interact_SpriteSheet_67: -6149184375555292307
+      interact_SpriteSheet_68: -7830602397213043157
+      interact_SpriteSheet_69: -2215071183687367117
+      interact_SpriteSheet_7: -2829499105782501171
+      interact_SpriteSheet_70: 5159128944580361611
+      interact_SpriteSheet_71: -1842319595590338429
+      interact_SpriteSheet_72: 6422614684879450670
+      interact_SpriteSheet_73: -1171985658152213798
+      interact_SpriteSheet_74: 4836495300550907614
+      interact_SpriteSheet_75: -1270208966740559300
+      interact_SpriteSheet_76: 1707380566755180042
+      interact_SpriteSheet_77: 7927817110927626856
+      interact_SpriteSheet_78: 4321899883466158314
+      interact_SpriteSheet_79: 1569480686340551107
+      interact_SpriteSheet_8: -7240009085470876222
+      interact_SpriteSheet_80: -2365127864148309994
+      interact_SpriteSheet_81: 3569453986550119773
+      interact_SpriteSheet_82: 456654179429589400
+      interact_SpriteSheet_83: -7267863550307423339
+      interact_SpriteSheet_84: 3196549893695714486
+      interact_SpriteSheet_85: -4450866132628509189
+      interact_SpriteSheet_86: 4068700623136506443
+      interact_SpriteSheet_87: 1009275371698071622
+      interact_SpriteSheet_88: 2730175905638142545
+      interact_SpriteSheet_89: 2844896280665386436
+      interact_SpriteSheet_9: -4947226915088763357
+      interact_SpriteSheet_90: 6789627676414112707
+      interact_SpriteSheet_91: 5484948043791778677
+      interact_SpriteSheet_92: -6947545763152185044
+      interact_SpriteSheet_93: 731591430900414146
+      interact_SpriteSheet_94: 8708643046360289070
+      interact_SpriteSheet_95: -1295745906099587846
+      interact_SpriteSheet_96: 104873137143272246
+      interact_SpriteSheet_97: 1077365098986091795
+      interact_SpriteSheet_98: -1441815671830269902
+      interact_SpriteSheet_99: 3135631470848704361
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

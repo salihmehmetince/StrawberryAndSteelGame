@@ -17110,6 +17110,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 3317654126890737403, guid: 00dccfdc61b81ab4ab0b18198691a102, type: 3}
+      propertyPath: inputHandler
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 3317654126890737403, guid: 00dccfdc61b81ab4ab0b18198691a102, type: 3}
+      propertyPath: playerMovement
+      value: 
+      objectReference: {fileID: 0}
     - target: {fileID: 6969405341137567988, guid: 00dccfdc61b81ab4ab0b18198691a102, type: 3}
       propertyPath: m_LocalPosition.x
       value: -6
@@ -17160,6 +17168,8 @@ PrefabInstance:
     - {fileID: 6877844145541654734, guid: 00dccfdc61b81ab4ab0b18198691a102, type: 3}
     - {fileID: 5312671483842135993, guid: 00dccfdc61b81ab4ab0b18198691a102, type: 3}
     - {fileID: 8207408295310564395, guid: 00dccfdc61b81ab4ab0b18198691a102, type: 3}
+    - {fileID: 4954663666696684734, guid: 00dccfdc61b81ab4ab0b18198691a102, type: 3}
+    - {fileID: 3317654126890737403, guid: 00dccfdc61b81ab4ab0b18198691a102, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []

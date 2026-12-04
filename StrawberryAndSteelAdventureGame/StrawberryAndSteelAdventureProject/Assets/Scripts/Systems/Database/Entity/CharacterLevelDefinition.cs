@@ -44,10 +44,10 @@ public class CharacterLevelDefinition
     public int DefenseIncrease { get; set; } = 2;
 
     [NotNull]
-    public float BaseAttackSpeed { get; set; } = 1f;
+    public float BaseAttackSpeed { get; set; } = 5f;
 
     [NotNull]
-    public float AttackSpeedIncrease { get; set; } = 0.05f;
+    public float AttackSpeedIncrease { get; set; } = 0.1f;
 
     [NotNull]
     public float BaseCriticalChance { get; set; } = 5f;

@@ -1,0 +1,2132 @@
+fileFormatVersion: 2
+guid: 55143e2846cc73a4a84ad98abbd8e89e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7003626204519573744
+    second: swordAttack_SpriteSheet_0
+  - first:
+      213: -5821041899571967609
+    second: swordAttack_SpriteSheet_1
+  - first:
+      213: -2642875183609455325
+    second: swordAttack_SpriteSheet_2
+  - first:
+      213: 8044957470794340107
+    second: swordAttack_SpriteSheet_3
+  - first:
+      213: 605124892806063888
+    second: swordAttack_SpriteSheet_4
+  - first:
+      213: -5413962877632479282
+    second: swordAttack_SpriteSheet_5
+  - first:
+      213: -1593979536480336111
+    second: swordAttack_SpriteSheet_6
+  - first:
+      213: -1928838602230519124
+    second: swordAttack_SpriteSheet_7
+  - first:
+      213: -4930831454421017332
+    second: swordAttack_SpriteSheet_8
+  - first:
+      213: 9057251447541663173
+    second: swordAttack_SpriteSheet_9
+  - first:
+      213: -5356996546392950858
+    second: swordAttack_SpriteSheet_10
+  - first:
+      213: -2290856857749843298
+    second: swordAttack_SpriteSheet_11
+  - first:
+      213: -8591702540203602376
+    second: swordAttack_SpriteSheet_12
+  - first:
+      213: 1254198444978309521
+    second: swordAttack_SpriteSheet_13
+  - first:
+      213: 1143239627836024383
+    second: swordAttack_SpriteSheet_14
+  - first:
+      213: 3790364894168744930
+    second: swordAttack_SpriteSheet_15
+  - first:
+      213: 8525574210296955734
+    second: swordAttack_SpriteSheet_16
+  - first:
+      213: -4194281253899065932
+    second: swordAttack_SpriteSheet_17
+  - first:
+      213: 6630055130289997500
+    second: swordAttack_SpriteSheet_18
+  - first:
+      213: 6676442055468554998
+    second: swordAttack_SpriteSheet_19
+  - first:
+      213: 1019948621567068825
+    second: swordAttack_SpriteSheet_20
+  - first:
+      213: -7718837574448569440
+    second: swordAttack_SpriteSheet_21
+  - first:
+      213: 80385720941327584
+    second: swordAttack_SpriteSheet_22
+  - first:
+      213: -2446747570641216948
+    second: swordAttack_SpriteSheet_23
+  - first:
+      213: -2335962441257257334
+    second: swordAttack_SpriteSheet_24
+  - first:
+      213: -7102250637598532367
+    second: swordAttack_SpriteSheet_25
+  - first:
+      213: -8678878737214069273
+    second: swordAttack_SpriteSheet_26
+  - first:
+      213: 1839963027169593206
+    second: swordAttack_SpriteSheet_27
+  - first:
+      213: 1197229452556749425
+    second: swordAttack_SpriteSheet_28
+  - first:
+      213: -2131279744703963911
+    second: swordAttack_SpriteSheet_29
+  - first:
+      213: 400031031734641033
+    second: swordAttack_SpriteSheet_30
+  - first:
+      213: -2994091806661935301
+    second: swordAttack_SpriteSheet_31
+  - first:
+      213: 9167080659351937702
+    second: swordAttack_SpriteSheet_32
+  - first:
+      213: -7956515767681853274
+    second: swordAttack_SpriteSheet_33
+  - first:
+      213: 6352592247552275410
+    second: swordAttack_SpriteSheet_34
+  - first:
+      213: -5349052036989885331
+    second: swordAttack_SpriteSheet_35
+  - first:
+      213: -8297068229939079884
+    second: swordAttack_SpriteSheet_36
+  - first:
+      213: 3670034138429321296
+    second: swordAttack_SpriteSheet_37
+  - first:
+      213: 6780585973397016151
+    second: swordAttack_SpriteSheet_38
+  - first:
+      213: 8679280949987694740
+    second: swordAttack_SpriteSheet_39
+  - first:
+      213: 4815150428118849359
+    second: swordAttack_SpriteSheet_40
+  - first:
+      213: -8747463345445054200
+    second: swordAttack_SpriteSheet_41
+  - first:
+      213: -4347642373629570810
+    second: swordAttack_SpriteSheet_42
+  - first:
+      213: 5222053013096312678
+    second: swordAttack_SpriteSheet_43
+  - first:
+      213: 6041794921668105140
+    second: swordAttack_SpriteSheet_44
+  - first:
+      213: -6792719013644764133
+    second: swordAttack_SpriteSheet_45
+  - first:
+      213: -335931387222073809
+    second: swordAttack_SpriteSheet_46
+  - first:
+      213: -1991772914484411710
+    second: swordAttack_SpriteSheet_47
+  - first:
+      213: -592220233940934104
+    second: swordAttack_SpriteSheet_48
+  - first:
+      213: -5993789661251456078
+    second: swordAttack_SpriteSheet_49
+  - first:
+      213: -4347293541795428446
+    second: swordAttack_SpriteSheet_50
+  - first:
+      213: 8629689274646047646
+    second: swordAttack_SpriteSheet_51
+  - first:
+      213: 3416994384423068055
+    second: swordAttack_SpriteSheet_52
+  - first:
+      213: -7788351952047281434
+    second: swordAttack_SpriteSheet_53
+  - first:
+      213: 742164266853253609
+    second: swordAttack_SpriteSheet_54
+  - first:
+      213: -6549597373054752660
+    second: swordAttack_SpriteSheet_55
+  - first:
+      213: 720280538545599062
+    second: swordAttack_SpriteSheet_56
+  - first:
+      213: 2527185278292714496
+    second: swordAttack_SpriteSheet_57
+  - first:
+      213: -4181583419770611746
+    second: swordAttack_SpriteSheet_58
+  - first:
+      213: -6635496227579864756
+    second: swordAttack_SpriteSheet_59
+  - first:
+      213: 4501970066710689938
+    second: swordAttack_SpriteSheet_60
+  - first:
+      213: 348505709641855679
+    second: swordAttack_SpriteSheet_61
+  - first:
+      213: 8687398055966985793
+    second: swordAttack_SpriteSheet_62
+  - first:
+      213: -8138645700484240095
+    second: swordAttack_SpriteSheet_63
+  - first:
+      213: 9191725334319094414
+    second: swordAttack_SpriteSheet_64
+  - first:
+      213: -3735602717684526850
+    second: swordAttack_SpriteSheet_65
+  - first:
+      213: 5749452401713042874
+    second: swordAttack_SpriteSheet_66
+  - first:
+      213: 3964025853502029468
+    second: swordAttack_SpriteSheet_67
+  - first:
+      213: -4310565476257673356
+    second: swordAttack_SpriteSheet_68
+  - first:
+      213: -4905848094006327453
+    second: swordAttack_SpriteSheet_69
+  - first:
+      213: 1652588155687844139
+    second: swordAttack_SpriteSheet_70
+  - first:
+      213: -6363200548013935186
+    second: swordAttack_SpriteSheet_71
+  - first:
+      213: 3170943076822949358
+    second: swordAttack_SpriteSheet_72
+  - first:
+      213: 8703340786865229581
+    second: swordAttack_SpriteSheet_73
+  - first:
+      213: -5918560692573447941
+    second: swordAttack_SpriteSheet_74
+  - first:
+      213: -6713643172991736917
+    second: swordAttack_SpriteSheet_75
+  - first:
+      213: 2780290515626429078
+    second: swordAttack_SpriteSheet_76
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: swordAttack_SpriteSheet_0
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 2719
+        width: 341
+        height: 353
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0175ef3e21f1ece90800000000000000
+      internalID: -7003626204519573744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordAttack_SpriteSheet_1
+      rect:
+        serializedVersion: 2
+        x: 791
+        y: 2719
+        width: 338
+        height: 353
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7890959cb31873fa0800000000000000
+      internalID: -5821041899571967609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordAttack_SpriteSheet_2
+      rect:
+        serializedVersion: 2
+        x: 1432
+        y: 2719
+        width: 336
+        height: 353
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32d5347e50f925bd0800000000000000
+      internalID: -2642875183609455325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordAttack_SpriteSheet_3
+      rect:
+        serializedVersion: 2
+        x: 2074
+        y: 2719
+        width: 331
+        height: 353
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0752d7123e65af60800000000000000
+      internalID: 8044957470794340107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordAttack_SpriteSheet_4
+      rect:
+        serializedVersion: 2
+        x: 2716
+        y: 2719
+        width: 327
+        height: 353
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 017a37842e5d56800800000000000000
+      internalID: 605124892806063888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordAttack_SpriteSheet_5
+      rect:
+        serializedVersion: 2
+        x: 3360
+        y: 2719
+        width: 320
+        height: 353
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecf709b727dbdd4b0800000000000000
+      internalID: -5413962877632479282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordAttack_SpriteSheet_6
+      rect:
+        serializedVersion: 2
+        x: 4001
+        y: 2719
+        width: 318
+        height: 353
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11709dc8e0c01e9e0800000000000000
+      internalID: -1593979536480336111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordAttack_SpriteSheet_7
+      rect:
+        serializedVersion: 2
+        x: 4642
+        y: 2719
+        width: 315
+        height: 353
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: caa2dfcb2836b35e0800000000000000
+      internalID: -1928838602230519124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordAttack_SpriteSheet_8
+      rect:
+        serializedVersion: 2
+        x: 5285
+        y: 2719
+        width: 310
+        height: 353
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0d99e7baea229bb0800000000000000
+      internalID: -4930831454421017332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordAttack_SpriteSheet_9
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 2335
+        width: 265
+        height: 354
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c50d144432d1bd70800000000000000
+      internalID: 9057251447541663173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordAttack_SpriteSheet_10
+      rect:
+        serializedVersion: 2
+        x: 805
+        y: 2335
+        width: 310
+        height: 354
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b7f04d060028a5b0800000000000000
+      internalID: -5356996546392950858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordAttack_SpriteSheet_11
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 2335
+        width: 320
+        height: 347
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e929d8a43dd3530e0800000000000000
+      internalID: -2290856857749843298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordAttack_SpriteSheet_12
+      rect:
+        serializedVersion: 2
+        x: 2051
+        y: 2335
+        width: 377
+        height: 342
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83ec75b7f0424c880800000000000000
+      internalID: -8591702540203602376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordAttack_SpriteSheet_13
+      rect:
+        serializedVersion: 2
+        x: 2661
+        y: 2335
+        width: 438
+        height: 333
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19987c637dec76110800000000000000
+      internalID: 1254198444978309521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordAttack_SpriteSheet_14
+      rect:
+        serializedVersion: 2
+        x: 3292
+        y: 2335
+        width: 455
+        height: 326
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f36e056626a9ddf00800000000000000
+      internalID: 1143239627836024383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordAttack_SpriteSheet_15
+      rect:
+        serializedVersion: 2
+        x: 3924
+        y: 2335
+        width: 471
+        height: 321
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e30a0ef9c41a9430800000000000000
+      internalID: 3790364894168744930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordAttack_SpriteSheet_16
+      rect:
+        serializedVersion: 2
+        x: 4563
+        y: 2335
+        width: 474
+        height: 321
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6534bf6e29ce05670800000000000000
+      internalID: 8525574210296955734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordAttack_SpriteSheet_17
+      rect:
+        serializedVersion: 2
+        x: 5203
+        y: 2335
+        width: 474
+        height: 321
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b5244dfb6beac5c0800000000000000
+      internalID: -4194281253899065932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordAttack_SpriteSheet_18
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 1951
+        width: 475
+        height: 315
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb601327300b20c50800000000000000
+      internalID: 6630055130289997500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordAttack_SpriteSheet_19
+      rect:
+        serializedVersion: 2
+        x: 722
+        y: 2186
+        width: 11
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fa9ea71dac77ac50800000000000000
+      internalID: 6676442055468554998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordAttack_SpriteSheet_20
+      rect:
+        serializedVersion: 2
+        x: 745
+        y: 1951
+        width: 452
+        height: 315
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99a87ad0ed5972e00800000000000000
+      internalID: 1019948621567068825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordAttack_SpriteSheet_21
+      rect:
+        serializedVersion: 2
+        x: 1406
+        y: 1951
+        width: 457
+        height: 315
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a32e084f1e21e490800000000000000
+      internalID: -7718837574448569440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordAttack_SpriteSheet_22
+      rect:
+        serializedVersion: 2
+        x: 1968
+        y: 1951
+        width: 543
+        height: 318
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e4b8b523669d1100800000000000000
+      internalID: 80385720941327584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordAttack_SpriteSheet_23
+      rect:
+        serializedVersion: 2
+        x: 2607
+        y: 1951
+        width: 546
+        height: 315
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4a51e44c086b0ed0800000000000000
+      internalID: -2446747570641216948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordAttack_SpriteSheet_24
+      rect:
+        serializedVersion: 2
+        x: 3241
+        y: 1951
+        width: 557
+        height: 318
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a86f430498ef49fd0800000000000000
+      internalID: -2335962441257257334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordAttack_SpriteSheet_25
+      rect:
+        serializedVersion: 2
+        x: 3874
+        y: 1951
+        width: 571
+        height: 315
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fcd528acacbf6d90800000000000000
+      internalID: -7102250637598532367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordAttack_SpriteSheet_26
+      rect:
+        serializedVersion: 2
+        x: 4509
+        y: 1951
+        width: 582
+        height: 318
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e52aab65cd6e8780800000000000000
+      internalID: -8678878737214069273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordAttack_SpriteSheet_27
+      rect:
+        serializedVersion: 2
+        x: 5147
+        y: 1951
+        width: 585
+        height: 318
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 677cb4aef9cd88910800000000000000
+      internalID: 1839963027169593206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordAttack_SpriteSheet_28
+      rect:
+        serializedVersion: 2
+        x: 5724
+        y: 2180
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17ac74a08d96d9010800000000000000
+      internalID: 1197229452556749425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordAttack_SpriteSheet_29
+      rect:
+        serializedVersion: 2
+        x: 733
+        y: 2168
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fc5feb3d5c2c62e0800000000000000
+      internalID: -2131279744703963911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordAttack_SpriteSheet_30
+      rect:
+        serializedVersion: 2
+        x: 1336
+        y: 2152
+        width: 22
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9812da99a123d8500800000000000000
+      internalID: 400031031734641033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordAttack_SpriteSheet_31
+      rect:
+        serializedVersion: 2
+        x: 1362
+        y: 2141
+        width: 26
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3ff10f7d59d276d0800000000000000
+      internalID: -2994091806661935301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordAttack_SpriteSheet_32
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 1567
+        width: 587
+        height: 318
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a2a6085a43083f70800000000000000
+      internalID: 9167080659351937702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordAttack_SpriteSheet_33
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 1567
+        width: 590
+        height: 318
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a857819017c49190800000000000000
+      internalID: -7956515767681853274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordAttack_SpriteSheet_34
+      rect:
+        serializedVersion: 2
+        x: 1305
+        y: 1567
+        width: 590
+        height: 318
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d3f04eddf0f82850800000000000000
+      internalID: 6352592247552275410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordAttack_SpriteSheet_35
+      rect:
+        serializedVersion: 2
+        x: 1946
+        y: 1567
+        width: 587
+        height: 318
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d64632a438954c5b0800000000000000
+      internalID: -5349052036989885331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordAttack_SpriteSheet_36
+      rect:
+        serializedVersion: 2
+        x: 2587
+        y: 1567
+        width: 586
+        height: 318
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4355d459764eadc80800000000000000
+      internalID: -8297068229939079884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordAttack_SpriteSheet_37
+      rect:
+        serializedVersion: 2
+        x: 3229
+        y: 1567
+        width: 582
+        height: 318
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 050f2aeaa949ee230800000000000000
+      internalID: 3670034138429321296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordAttack_SpriteSheet_38
+      rect:
+        serializedVersion: 2
+        x: 3869
+        y: 1567
+        width: 582
+        height: 318
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75e4359840b791e50800000000000000
+      internalID: 6780585973397016151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordAttack_SpriteSheet_39
+      rect:
+        serializedVersion: 2
+        x: 4513
+        y: 1567
+        width: 574
+        height: 318
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 498d4d90a00037870800000000000000
+      internalID: 8679280949987694740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordAttack_SpriteSheet_40
+      rect:
+        serializedVersion: 2
+        x: 5150
+        y: 1567
+        width: 579
+        height: 318
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4718187dc9d2d240800000000000000
+      internalID: 4815150428118849359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordAttack_SpriteSheet_41
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 1183
+        width: 582
+        height: 318
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8095ff0fe64ca9680800000000000000
+      internalID: -8747463345445054200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordAttack_SpriteSheet_42
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 1183
+        width: 579
+        height: 318
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6019f55cb421aa3c0800000000000000
+      internalID: -4347642373629570810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordAttack_SpriteSheet_43
+      rect:
+        serializedVersion: 2
+        x: 1312
+        y: 1183
+        width: 576
+        height: 318
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66f2ddb3c85787840800000000000000
+      internalID: 5222053013096312678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordAttack_SpriteSheet_44
+      rect:
+        serializedVersion: 2
+        x: 1953
+        y: 1183
+        width: 574
+        height: 318
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b359cf6874c8d350800000000000000
+      internalID: 6041794921668105140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordAttack_SpriteSheet_45
+      rect:
+        serializedVersion: 2
+        x: 2596
+        y: 1183
+        width: 568
+        height: 318
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1c79a4eb0a6bb1a0800000000000000
+      internalID: -6792719013644764133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordAttack_SpriteSheet_46
+      rect:
+        serializedVersion: 2
+        x: 3239
+        y: 1183
+        width: 562
+        height: 318
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2e59b3ee28865bf0800000000000000
+      internalID: -335931387222073809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordAttack_SpriteSheet_47
+      rect:
+        serializedVersion: 2
+        x: 3880
+        y: 1183
+        width: 560
+        height: 318
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c289ee461dcb54e0800000000000000
+      internalID: -1991772914484411710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordAttack_SpriteSheet_48
+      rect:
+        serializedVersion: 2
+        x: 4525
+        y: 1183
+        width: 549
+        height: 321
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 822e62fb5d208c7f0800000000000000
+      internalID: -592220233940934104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordAttack_SpriteSheet_49
+      rect:
+        serializedVersion: 2
+        x: 5167
+        y: 1183
+        width: 546
+        height: 324
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b3b2be3f08c1dca0800000000000000
+      internalID: -5993789661251456078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordAttack_SpriteSheet_50
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 799
+        width: 545
+        height: 325
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a70fe28e8f4ba3c0800000000000000
+      internalID: -4347293541795428446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordAttack_SpriteSheet_51
+      rect:
+        serializedVersion: 2
+        x: 691
+        y: 799
+        width: 538
+        height: 326
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9ba6495ca0d2c770800000000000000
+      internalID: 8629689274646047646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordAttack_SpriteSheet_52
+      rect:
+        serializedVersion: 2
+        x: 1336
+        y: 799
+        width: 527
+        height: 329
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 791aa03e94a9b6f20800000000000000
+      internalID: 3416994384423068055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordAttack_SpriteSheet_53
+      rect:
+        serializedVersion: 2
+        x: 1979
+        y: 799
+        width: 521
+        height: 332
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ea60800a273ae390800000000000000
+      internalID: -7788351952047281434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordAttack_SpriteSheet_54
+      rect:
+        serializedVersion: 2
+        x: 2626
+        y: 799
+        width: 507
+        height: 335
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e1c6c2f772bc4a00800000000000000
+      internalID: 742164266853253609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordAttack_SpriteSheet_55
+      rect:
+        serializedVersion: 2
+        x: 3272
+        y: 799
+        width: 496
+        height: 337
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c686d35f3e72b15a0800000000000000
+      internalID: -6549597373054752660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordAttack_SpriteSheet_56
+      rect:
+        serializedVersion: 2
+        x: 3920
+        y: 799
+        width: 480
+        height: 340
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65233a66553fef900800000000000000
+      internalID: 720280538545599062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordAttack_SpriteSheet_57
+      rect:
+        serializedVersion: 2
+        x: 4570
+        y: 799
+        width: 459
+        height: 343
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 004eb3afe9d521320800000000000000
+      internalID: 2527185278292714496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordAttack_SpriteSheet_58
+      rect:
+        serializedVersion: 2
+        x: 5217
+        y: 799
+        width: 445
+        height: 343
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed7d8e1e80808f5c0800000000000000
+      internalID: -4181583419770611746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordAttack_SpriteSheet_59
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 415
+        width: 424
+        height: 348
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4958ae565bf9e3a0800000000000000
+      internalID: -6635496227579864756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordAttack_SpriteSheet_60
+      rect:
+        serializedVersion: 2
+        x: 754
+        y: 415
+        width: 411
+        height: 348
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2987bb75ce53a7e30800000000000000
+      internalID: 4501970066710689938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordAttack_SpriteSheet_61
+      rect:
+        serializedVersion: 2
+        x: 1397
+        y: 415
+        width: 406
+        height: 351
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb2f561b81426d400800000000000000
+      internalID: 348505709641855679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordAttack_SpriteSheet_62
+      rect:
+        serializedVersion: 2
+        x: 2040
+        y: 415
+        width: 400
+        height: 354
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14ec45c0186df8870800000000000000
+      internalID: 8687398055966985793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordAttack_SpriteSheet_63
+      rect:
+        serializedVersion: 2
+        x: 2684
+        y: 415
+        width: 391
+        height: 354
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12d60e51bd8bd0f80800000000000000
+      internalID: -8138645700484240095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordAttack_SpriteSheet_64
+      rect:
+        serializedVersion: 2
+        x: 3326
+        y: 415
+        width: 388
+        height: 354
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8a5c01ed719f8f70800000000000000
+      internalID: 9191725334319094414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordAttack_SpriteSheet_65
+      rect:
+        serializedVersion: 2
+        x: 3969
+        y: 415
+        width: 381
+        height: 354
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef01e6ece19782cc0800000000000000
+      internalID: -3735602717684526850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordAttack_SpriteSheet_66
+      rect:
+        serializedVersion: 2
+        x: 4614
+        y: 415
+        width: 371
+        height: 354
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab55f195f782acf40800000000000000
+      internalID: 5749452401713042874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordAttack_SpriteSheet_67
+      rect:
+        serializedVersion: 2
+        x: 5255
+        y: 415
+        width: 369
+        height: 354
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9ef37ee28c030730800000000000000
+      internalID: 3964025853502029468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordAttack_SpriteSheet_68
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 31
+        width: 369
+        height: 354
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47f4996a98bcd24c0800000000000000
+      internalID: -4310565476257673356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordAttack_SpriteSheet_69
+      rect:
+        serializedVersion: 2
+        x: 778
+        y: 31
+        width: 363
+        height: 354
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 367c9ba962deaebb0800000000000000
+      internalID: -4905848094006327453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordAttack_SpriteSheet_70
+      rect:
+        serializedVersion: 2
+        x: 1421
+        y: 31
+        width: 357
+        height: 354
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b29bacbfb2c2fe610800000000000000
+      internalID: 1652588155687844139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordAttack_SpriteSheet_71
+      rect:
+        serializedVersion: 2
+        x: 2060
+        y: 31
+        width: 360
+        height: 354
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea5fe05b0de51b7a0800000000000000
+      internalID: -6363200548013935186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordAttack_SpriteSheet_72
+      rect:
+        serializedVersion: 2
+        x: 2705
+        y: 31
+        width: 350
+        height: 354
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eed14019de3710c20800000000000000
+      internalID: 3170943076822949358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordAttack_SpriteSheet_73
+      rect:
+        serializedVersion: 2
+        x: 3344
+        y: 31
+        width: 352
+        height: 354
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0f4548555a78c870800000000000000
+      internalID: 8703340786865229581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordAttack_SpriteSheet_74
+      rect:
+        serializedVersion: 2
+        x: 3983
+        y: 31
+        width: 353
+        height: 354
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf8d191786c0ddda0800000000000000
+      internalID: -5918560692573447941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordAttack_SpriteSheet_75
+      rect:
+        serializedVersion: 2
+        x: 4621
+        y: 31
+        width: 357
+        height: 354
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba3e915ca1954d2a0800000000000000
+      internalID: -6713643172991736917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordAttack_SpriteSheet_76
+      rect:
+        serializedVersion: 2
+        x: 5263
+        y: 31
+        width: 354
+        height: 354
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69a0d4c4e73959620800000000000000
+      internalID: 2780290515626429078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      swordAttack_SpriteSheet_0: -7003626204519573744
+      swordAttack_SpriteSheet_1: -5821041899571967609
+      swordAttack_SpriteSheet_10: -5356996546392950858
+      swordAttack_SpriteSheet_11: -2290856857749843298
+      swordAttack_SpriteSheet_12: -8591702540203602376
+      swordAttack_SpriteSheet_13: 1254198444978309521
+      swordAttack_SpriteSheet_14: 1143239627836024383
+      swordAttack_SpriteSheet_15: 3790364894168744930
+      swordAttack_SpriteSheet_16: 8525574210296955734
+      swordAttack_SpriteSheet_17: -4194281253899065932
+      swordAttack_SpriteSheet_18: 6630055130289997500
+      swordAttack_SpriteSheet_19: 6676442055468554998
+      swordAttack_SpriteSheet_2: -2642875183609455325
+      swordAttack_SpriteSheet_20: 1019948621567068825
+      swordAttack_SpriteSheet_21: -7718837574448569440
+      swordAttack_SpriteSheet_22: 80385720941327584
+      swordAttack_SpriteSheet_23: -2446747570641216948
+      swordAttack_SpriteSheet_24: -2335962441257257334
+      swordAttack_SpriteSheet_25: -7102250637598532367
+      swordAttack_SpriteSheet_26: -8678878737214069273
+      swordAttack_SpriteSheet_27: 1839963027169593206
+      swordAttack_SpriteSheet_28: 1197229452556749425
+      swordAttack_SpriteSheet_29: -2131279744703963911
+      swordAttack_SpriteSheet_3: 8044957470794340107
+      swordAttack_SpriteSheet_30: 400031031734641033
+      swordAttack_SpriteSheet_31: -2994091806661935301
+      swordAttack_SpriteSheet_32: 9167080659351937702
+      swordAttack_SpriteSheet_33: -7956515767681853274
+      swordAttack_SpriteSheet_34: 6352592247552275410
+      swordAttack_SpriteSheet_35: -5349052036989885331
+      swordAttack_SpriteSheet_36: -8297068229939079884
+      swordAttack_SpriteSheet_37: 3670034138429321296
+      swordAttack_SpriteSheet_38: 6780585973397016151
+      swordAttack_SpriteSheet_39: 8679280949987694740
+      swordAttack_SpriteSheet_4: 605124892806063888
+      swordAttack_SpriteSheet_40: 4815150428118849359
+      swordAttack_SpriteSheet_41: -8747463345445054200
+      swordAttack_SpriteSheet_42: -4347642373629570810
+      swordAttack_SpriteSheet_43: 5222053013096312678
+      swordAttack_SpriteSheet_44: 6041794921668105140
+      swordAttack_SpriteSheet_45: -6792719013644764133
+      swordAttack_SpriteSheet_46: -335931387222073809
+      swordAttack_SpriteSheet_47: -1991772914484411710
+      swordAttack_SpriteSheet_48: -592220233940934104
+      swordAttack_SpriteSheet_49: -5993789661251456078
+      swordAttack_SpriteSheet_5: -5413962877632479282
+      swordAttack_SpriteSheet_50: -4347293541795428446
+      swordAttack_SpriteSheet_51: 8629689274646047646
+      swordAttack_SpriteSheet_52: 3416994384423068055
+      swordAttack_SpriteSheet_53: -7788351952047281434
+      swordAttack_SpriteSheet_54: 742164266853253609
+      swordAttack_SpriteSheet_55: -6549597373054752660
+      swordAttack_SpriteSheet_56: 720280538545599062
+      swordAttack_SpriteSheet_57: 2527185278292714496
+      swordAttack_SpriteSheet_58: -4181583419770611746
+      swordAttack_SpriteSheet_59: -6635496227579864756
+      swordAttack_SpriteSheet_6: -1593979536480336111
+      swordAttack_SpriteSheet_60: 4501970066710689938
+      swordAttack_SpriteSheet_61: 348505709641855679
+      swordAttack_SpriteSheet_62: 8687398055966985793
+      swordAttack_SpriteSheet_63: -8138645700484240095
+      swordAttack_SpriteSheet_64: 9191725334319094414
+      swordAttack_SpriteSheet_65: -3735602717684526850
+      swordAttack_SpriteSheet_66: 5749452401713042874
+      swordAttack_SpriteSheet_67: 3964025853502029468
+      swordAttack_SpriteSheet_68: -4310565476257673356
+      swordAttack_SpriteSheet_69: -4905848094006327453
+      swordAttack_SpriteSheet_7: -1928838602230519124
+      swordAttack_SpriteSheet_70: 1652588155687844139
+      swordAttack_SpriteSheet_71: -6363200548013935186
+      swordAttack_SpriteSheet_72: 3170943076822949358
+      swordAttack_SpriteSheet_73: 8703340786865229581
+      swordAttack_SpriteSheet_74: -5918560692573447941
+      swordAttack_SpriteSheet_75: -6713643172991736917
+      swordAttack_SpriteSheet_76: 2780290515626429078
+      swordAttack_SpriteSheet_8: -4930831454421017332
+      swordAttack_SpriteSheet_9: 9057251447541663173
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

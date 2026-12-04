@@ -1,0 +1,3536 @@
+fileFormatVersion: 2
+guid: 24372c5afd42d104a84d9bd5d0191891
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6838346548863851745
+    second: dash_SpriteSheet_0
+  - first:
+      213: -6490128548940419453
+    second: dash_SpriteSheet_1
+  - first:
+      213: 8526238278839062810
+    second: dash_SpriteSheet_2
+  - first:
+      213: 3962799413138940241
+    second: dash_SpriteSheet_3
+  - first:
+      213: -5420495541218408436
+    second: dash_SpriteSheet_4
+  - first:
+      213: 4631589680227150197
+    second: dash_SpriteSheet_5
+  - first:
+      213: 9136999859138117442
+    second: dash_SpriteSheet_6
+  - first:
+      213: -4003215479043446727
+    second: dash_SpriteSheet_7
+  - first:
+      213: 8113307406876095147
+    second: dash_SpriteSheet_8
+  - first:
+      213: -4347951400215656149
+    second: dash_SpriteSheet_9
+  - first:
+      213: -2343840677813803128
+    second: dash_SpriteSheet_10
+  - first:
+      213: -6138000780651524773
+    second: dash_SpriteSheet_11
+  - first:
+      213: 5802279530495782957
+    second: dash_SpriteSheet_12
+  - first:
+      213: -5388528150943072631
+    second: dash_SpriteSheet_13
+  - first:
+      213: -2098648505815865146
+    second: dash_SpriteSheet_14
+  - first:
+      213: 281036768330344742
+    second: dash_SpriteSheet_15
+  - first:
+      213: 7098310018919846306
+    second: dash_SpriteSheet_16
+  - first:
+      213: -1730074014037783818
+    second: dash_SpriteSheet_17
+  - first:
+      213: 7733139617796373798
+    second: dash_SpriteSheet_18
+  - first:
+      213: -3333391755642486947
+    second: dash_SpriteSheet_19
+  - first:
+      213: 7681554816232354788
+    second: dash_SpriteSheet_20
+  - first:
+      213: -5648477218294426953
+    second: dash_SpriteSheet_21
+  - first:
+      213: -5902152710127718724
+    second: dash_SpriteSheet_22
+  - first:
+      213: 6546335824451443368
+    second: dash_SpriteSheet_23
+  - first:
+      213: -6302288090214071010
+    second: dash_SpriteSheet_24
+  - first:
+      213: 8583196991894692632
+    second: dash_SpriteSheet_25
+  - first:
+      213: -1274442931351422612
+    second: dash_SpriteSheet_26
+  - first:
+      213: 5977935337717534944
+    second: dash_SpriteSheet_27
+  - first:
+      213: 439747276281780782
+    second: dash_SpriteSheet_28
+  - first:
+      213: 5460610991739039844
+    second: dash_SpriteSheet_29
+  - first:
+      213: 3863482764592800204
+    second: dash_SpriteSheet_30
+  - first:
+      213: -1460884141186350352
+    second: dash_SpriteSheet_31
+  - first:
+      213: -6917238896424729671
+    second: dash_SpriteSheet_32
+  - first:
+      213: -6744298221326544848
+    second: dash_SpriteSheet_33
+  - first:
+      213: 3031225810094942393
+    second: dash_SpriteSheet_34
+  - first:
+      213: 4616757960598371543
+    second: dash_SpriteSheet_35
+  - first:
+      213: 5513266102928932175
+    second: dash_SpriteSheet_36
+  - first:
+      213: 7234956156581309873
+    second: dash_SpriteSheet_37
+  - first:
+      213: 6830937311114831361
+    second: dash_SpriteSheet_38
+  - first:
+      213: -9206549256683668310
+    second: dash_SpriteSheet_39
+  - first:
+      213: 5915887820728695207
+    second: dash_SpriteSheet_40
+  - first:
+      213: 2469475507100489225
+    second: dash_SpriteSheet_41
+  - first:
+      213: 8616576174461673917
+    second: dash_SpriteSheet_42
+  - first:
+      213: 8644109255668240834
+    second: dash_SpriteSheet_43
+  - first:
+      213: -5805426597024524069
+    second: dash_SpriteSheet_44
+  - first:
+      213: -2945181130916279890
+    second: dash_SpriteSheet_45
+  - first:
+      213: 4873639557315714622
+    second: dash_SpriteSheet_46
+  - first:
+      213: 943361913381392672
+    second: dash_SpriteSheet_47
+  - first:
+      213: -1565137597633747242
+    second: dash_SpriteSheet_48
+  - first:
+      213: -6947281762478950439
+    second: dash_SpriteSheet_49
+  - first:
+      213: 119630434018154454
+    second: dash_SpriteSheet_50
+  - first:
+      213: 5031611215699241561
+    second: dash_SpriteSheet_51
+  - first:
+      213: 7029236937489514115
+    second: dash_SpriteSheet_52
+  - first:
+      213: 5964023790076844873
+    second: dash_SpriteSheet_53
+  - first:
+      213: -4553052335409801880
+    second: dash_SpriteSheet_54
+  - first:
+      213: -6460019064859414711
+    second: dash_SpriteSheet_55
+  - first:
+      213: -3003267312078614636
+    second: dash_SpriteSheet_56
+  - first:
+      213: -7058997494894575800
+    second: dash_SpriteSheet_57
+  - first:
+      213: -8568371378298300807
+    second: dash_SpriteSheet_58
+  - first:
+      213: -8900052227874393132
+    second: dash_SpriteSheet_59
+  - first:
+      213: 1469492960112685217
+    second: dash_SpriteSheet_60
+  - first:
+      213: -3862216541000731434
+    second: dash_SpriteSheet_61
+  - first:
+      213: 6039988954096830948
+    second: dash_SpriteSheet_62
+  - first:
+      213: 7343379066873814949
+    second: dash_SpriteSheet_63
+  - first:
+      213: -5771700927618028736
+    second: dash_SpriteSheet_64
+  - first:
+      213: 7265537177115608357
+    second: dash_SpriteSheet_65
+  - first:
+      213: -9083826496332817126
+    second: dash_SpriteSheet_66
+  - first:
+      213: -1179910563032266979
+    second: dash_SpriteSheet_67
+  - first:
+      213: 1420014238951090638
+    second: dash_SpriteSheet_68
+  - first:
+      213: -4855426026461604594
+    second: dash_SpriteSheet_69
+  - first:
+      213: -339628519940870178
+    second: dash_SpriteSheet_70
+  - first:
+      213: 1142002340681832595
+    second: dash_SpriteSheet_71
+  - first:
+      213: -1724701558436961615
+    second: dash_SpriteSheet_72
+  - first:
+      213: -6010185158035320873
+    second: dash_SpriteSheet_73
+  - first:
+      213: -5373155863794263461
+    second: dash_SpriteSheet_74
+  - first:
+      213: 367063794826004939
+    second: dash_SpriteSheet_75
+  - first:
+      213: 5849406075584038055
+    second: dash_SpriteSheet_76
+  - first:
+      213: -7528838920146358349
+    second: dash_SpriteSheet_77
+  - first:
+      213: -6268696642028282754
+    second: dash_SpriteSheet_78
+  - first:
+      213: -5576896572748693257
+    second: dash_SpriteSheet_79
+  - first:
+      213: 2487631071045539061
+    second: dash_SpriteSheet_80
+  - first:
+      213: 1804396162324709682
+    second: dash_SpriteSheet_81
+  - first:
+      213: -1946059095956419535
+    second: dash_SpriteSheet_82
+  - first:
+      213: -3077126730273211704
+    second: dash_SpriteSheet_83
+  - first:
+      213: 4263286882824043542
+    second: dash_SpriteSheet_84
+  - first:
+      213: 4123287703317665677
+    second: dash_SpriteSheet_85
+  - first:
+      213: -6431147012838692655
+    second: dash_SpriteSheet_86
+  - first:
+      213: 631237801563390363
+    second: dash_SpriteSheet_87
+  - first:
+      213: 1313291907673776578
+    second: dash_SpriteSheet_88
+  - first:
+      213: 7072547655301042154
+    second: dash_SpriteSheet_89
+  - first:
+      213: -2132862740459333942
+    second: dash_SpriteSheet_90
+  - first:
+      213: -6847583933736147385
+    second: dash_SpriteSheet_91
+  - first:
+      213: -7123692197881810195
+    second: dash_SpriteSheet_92
+  - first:
+      213: 7410667775369105195
+    second: dash_SpriteSheet_93
+  - first:
+      213: 2442137522015490708
+    second: dash_SpriteSheet_94
+  - first:
+      213: -3299669871042495995
+    second: dash_SpriteSheet_95
+  - first:
+      213: -3617758497975029834
+    second: dash_SpriteSheet_96
+  - first:
+      213: -8462456589519407867
+    second: dash_SpriteSheet_97
+  - first:
+      213: -399180630848981018
+    second: dash_SpriteSheet_98
+  - first:
+      213: -3412734996762296911
+    second: dash_SpriteSheet_99
+  - first:
+      213: -4769430801932690273
+    second: dash_SpriteSheet_100
+  - first:
+      213: -52640902038814065
+    second: dash_SpriteSheet_101
+  - first:
+      213: 6892706150966684616
+    second: dash_SpriteSheet_102
+  - first:
+      213: 7059682063613751385
+    second: dash_SpriteSheet_103
+  - first:
+      213: 3543128680914212305
+    second: dash_SpriteSheet_104
+  - first:
+      213: -8334314963517779198
+    second: dash_SpriteSheet_105
+  - first:
+      213: -2430884952018675078
+    second: dash_SpriteSheet_106
+  - first:
+      213: -5792143729725899833
+    second: dash_SpriteSheet_107
+  - first:
+      213: 6058650887185510484
+    second: dash_SpriteSheet_108
+  - first:
+      213: -5476608669187726672
+    second: dash_SpriteSheet_109
+  - first:
+      213: 239681535152361548
+    second: dash_SpriteSheet_110
+  - first:
+      213: -5660491514373656709
+    second: dash_SpriteSheet_111
+  - first:
+      213: 6207367156098280749
+    second: dash_SpriteSheet_112
+  - first:
+      213: 7430190551157140335
+    second: dash_SpriteSheet_113
+  - first:
+      213: 177218834829830291
+    second: dash_SpriteSheet_114
+  - first:
+      213: 2922092208243169372
+    second: dash_SpriteSheet_115
+  - first:
+      213: -3754031349153923119
+    second: dash_SpriteSheet_116
+  - first:
+      213: -9075637998797421476
+    second: dash_SpriteSheet_117
+  - first:
+      213: 1367592569198180973
+    second: dash_SpriteSheet_118
+  - first:
+      213: -158176934111547784
+    second: dash_SpriteSheet_119
+  - first:
+      213: 2785720952731892050
+    second: dash_SpriteSheet_120
+  - first:
+      213: 6695817849613778536
+    second: dash_SpriteSheet_121
+  - first:
+      213: -157047041365376521
+    second: dash_SpriteSheet_122
+  - first:
+      213: -7185027990766397832
+    second: dash_SpriteSheet_123
+  - first:
+      213: -7213849249086621555
+    second: dash_SpriteSheet_124
+  - first:
+      213: -1956675433484167820
+    second: dash_SpriteSheet_125
+  - first:
+      213: 8737753934263997354
+    second: dash_SpriteSheet_126
+  - first:
+      213: 6748277504559118109
+    second: dash_SpriteSheet_127
+  - first:
+      213: -7275420021040815863
+    second: dash_SpriteSheet_128
+  - first:
+      213: 4942211298521553337
+    second: dash_SpriteSheet_129
+  - first:
+      213: 2311566140454893076
+    second: dash_SpriteSheet_130
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: dash_SpriteSheet_0
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 2719
+        width: 393
+        height: 302
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f13a3ff7b005911a0800000000000000
+      internalID: -6838346548863851745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dash_SpriteSheet_1
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 2826
+        width: 23
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38ee8cd887e6ee5a0800000000000000
+      internalID: -6490128548940419453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dash_SpriteSheet_2
+      rect:
+        serializedVersion: 2
+        x: 764
+        y: 2825
+        width: 23
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a115a886a88435670800000000000000
+      internalID: 8526238278839062810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dash_SpriteSheet_3
+      rect:
+        serializedVersion: 2
+        x: 766
+        y: 2719
+        width: 389
+        height: 298
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 151e5480211bef630800000000000000
+      internalID: 3962799413138940241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dash_SpriteSheet_4
+      rect:
+        serializedVersion: 2
+        x: 1407
+        y: 2827
+        width: 23
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c088617360886c4b0800000000000000
+      internalID: -5420495541218408436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dash_SpriteSheet_5
+      rect:
+        serializedVersion: 2
+        x: 1409
+        y: 2719
+        width: 384
+        height: 295
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 579ed436646b64040800000000000000
+      internalID: 4631589680227150197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dash_SpriteSheet_6
+      rect:
+        serializedVersion: 2
+        x: 2051
+        y: 2830
+        width: 23
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24fb8b446f42dce70800000000000000
+      internalID: 9136999859138117442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dash_SpriteSheet_7
+      rect:
+        serializedVersion: 2
+        x: 2056
+        y: 2719
+        width: 373
+        height: 295
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93825445bb8b178c0800000000000000
+      internalID: -4003215479043446727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dash_SpriteSheet_8
+      rect:
+        serializedVersion: 2
+        x: 2694
+        y: 2832
+        width: 23
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba23564b912489070800000000000000
+      internalID: 8113307406876095147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dash_SpriteSheet_9
+      rect:
+        serializedVersion: 2
+        x: 2699
+        y: 2719
+        width: 366
+        height: 294
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b29cb79ec39f8a3c0800000000000000
+      internalID: -4347951400215656149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dash_SpriteSheet_10
+      rect:
+        serializedVersion: 2
+        x: 3339
+        y: 2834
+        width: 23
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8872ccc5251097fd0800000000000000
+      internalID: -2343840677813803128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dash_SpriteSheet_11
+      rect:
+        serializedVersion: 2
+        x: 3344
+        y: 2719
+        width: 356
+        height: 295
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5d023e7fc071daa0800000000000000
+      internalID: -6138000780651524773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dash_SpriteSheet_12
+      rect:
+        serializedVersion: 2
+        x: 3983
+        y: 2838
+        width: 20
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d20b8bebd76d58050800000000000000
+      internalID: 5802279530495782957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dash_SpriteSheet_13
+      rect:
+        serializedVersion: 2
+        x: 3988
+        y: 2719
+        width: 348
+        height: 295
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98e78d4423a1835b0800000000000000
+      internalID: -5388528150943072631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dash_SpriteSheet_14
+      rect:
+        serializedVersion: 2
+        x: 4627
+        y: 2843
+        width: 23
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c8e0769d4a10e2e0800000000000000
+      internalID: -2098648505815865146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dash_SpriteSheet_15
+      rect:
+        serializedVersion: 2
+        x: 4634
+        y: 2719
+        width: 339
+        height: 297
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6296729a37176e300800000000000000
+      internalID: 281036768330344742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dash_SpriteSheet_16
+      rect:
+        serializedVersion: 2
+        x: 5267
+        y: 2847
+        width: 23
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a1505f8a53428260800000000000000
+      internalID: 7098310018919846306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dash_SpriteSheet_17
+      rect:
+        serializedVersion: 2
+        x: 5277
+        y: 2719
+        width: 336
+        height: 297
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fac42eb9da8df7e0800000000000000
+      internalID: -1730074014037783818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dash_SpriteSheet_18
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 2468
+        width: 23
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62db04da281a15b60800000000000000
+      internalID: 7733139617796373798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dash_SpriteSheet_19
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 2335
+        width: 341
+        height: 301
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5fb6bbfbd96db1d0800000000000000
+      internalID: -3333391755642486947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dash_SpriteSheet_20
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 2474
+        width: 25
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e37830286d5a9a60800000000000000
+      internalID: 7681554816232354788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dash_SpriteSheet_21
+      rect:
+        serializedVersion: 2
+        x: 798
+        y: 2335
+        width: 337
+        height: 302
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b29ca995e39c91b0800000000000000
+      internalID: -5648477218294426953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dash_SpriteSheet_22
+      rect:
+        serializedVersion: 2
+        x: 1418
+        y: 2477
+        width: 28
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbe6abe8167571ea0800000000000000
+      internalID: -5902152710127718724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dash_SpriteSheet_23
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 2335
+        width: 341
+        height: 305
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8aa97d49fb149da50800000000000000
+      internalID: 6546335824451443368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dash_SpriteSheet_24
+      rect:
+        serializedVersion: 2
+        x: 2052
+        y: 2484
+        width: 30
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e158d967f56c988a0800000000000000
+      internalID: -6302288090214071010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dash_SpriteSheet_25
+      rect:
+        serializedVersion: 2
+        x: 2081
+        y: 2335
+        width: 347
+        height: 310
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 813a51b3034ad1770800000000000000
+      internalID: 8583196991894692632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dash_SpriteSheet_26
+      rect:
+        serializedVersion: 2
+        x: 2688
+        y: 2491
+        width: 33
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c697a4ef7e4405ee0800000000000000
+      internalID: -1274442931351422612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dash_SpriteSheet_27
+      rect:
+        serializedVersion: 2
+        x: 2720
+        y: 2335
+        width: 351
+        height: 317
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e098e66484e5f250800000000000000
+      internalID: 5977935337717534944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dash_SpriteSheet_28
+      rect:
+        serializedVersion: 2
+        x: 3324
+        y: 2494
+        width: 35
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2a98b161db4a1600800000000000000
+      internalID: 439747276281780782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dash_SpriteSheet_29
+      rect:
+        serializedVersion: 2
+        x: 3358
+        y: 2335
+        width: 357
+        height: 320
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 460f233f3ccf7cb40800000000000000
+      internalID: 5460610991739039844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dash_SpriteSheet_30
+      rect:
+        serializedVersion: 2
+        x: 3963
+        y: 2489
+        width: 35
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc1e563da19dd9530800000000000000
+      internalID: 3863482764592800204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dash_SpriteSheet_31
+      rect:
+        serializedVersion: 2
+        x: 3997
+        y: 2335
+        width: 359
+        height: 325
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f2069a1d95e9bbe0800000000000000
+      internalID: -1460884141186350352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dash_SpriteSheet_32
+      rect:
+        serializedVersion: 2
+        x: 4606
+        y: 2479
+        width: 37
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b3c6107fd70100a0800000000000000
+      internalID: -6917238896424729671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dash_SpriteSheet_33
+      rect:
+        serializedVersion: 2
+        x: 4638
+        y: 2335
+        width: 356
+        height: 327
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 030588220807762a0800000000000000
+      internalID: -6744298221326544848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dash_SpriteSheet_34
+      rect:
+        serializedVersion: 2
+        x: 5279
+        y: 2335
+        width: 354
+        height: 325
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b864bc60d3111a20800000000000000
+      internalID: 3031225810094942393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dash_SpriteSheet_35
+      rect:
+        serializedVersion: 2
+        x: 5247
+        y: 2467
+        width: 38
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dc3c6f87e4021040800000000000000
+      internalID: 4616757960598371543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dash_SpriteSheet_36
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 1951
+        width: 366
+        height: 335
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4df7416f4e038c40800000000000000
+      internalID: 5513266102928932175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dash_SpriteSheet_37
+      rect:
+        serializedVersion: 2
+        x: 789
+        y: 1951
+        width: 354
+        height: 340
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bded8eba4ab76460800000000000000
+      internalID: 7234956156581309873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dash_SpriteSheet_38
+      rect:
+        serializedVersion: 2
+        x: 1423
+        y: 1951
+        width: 353
+        height: 340
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10626f7ea4d5cce50800000000000000
+      internalID: 6830937311114831361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dash_SpriteSheet_39
+      rect:
+        serializedVersion: 2
+        x: 2068
+        y: 1951
+        width: 343
+        height: 337
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aacbb3cba34cb3080800000000000000
+      internalID: -9206549256683668310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dash_SpriteSheet_40
+      rect:
+        serializedVersion: 2
+        x: 2714
+        y: 1951
+        width: 331
+        height: 335
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a9f79511a4791250800000000000000
+      internalID: 5915887820728695207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dash_SpriteSheet_41
+      rect:
+        serializedVersion: 2
+        x: 3353
+        y: 1951
+        width: 333
+        height: 335
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 906904ec3e6554220800000000000000
+      internalID: 2469475507100489225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dash_SpriteSheet_42
+      rect:
+        serializedVersion: 2
+        x: 3991
+        y: 2131
+        width: 18
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db1e1eac06a349770800000000000000
+      internalID: 8616576174461673917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dash_SpriteSheet_43
+      rect:
+        serializedVersion: 2
+        x: 3993
+        y: 1951
+        width: 336
+        height: 337
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c195cfc19b06f770800000000000000
+      internalID: 8644109255668240834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dash_SpriteSheet_44
+      rect:
+        serializedVersion: 2
+        x: 4626
+        y: 2136
+        width: 25
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd89fbab44bfe6fa0800000000000000
+      internalID: -5805426597024524069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dash_SpriteSheet_45
+      rect:
+        serializedVersion: 2
+        x: 4645
+        y: 1951
+        width: 329
+        height: 340
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea94d8c9d5d9027d0800000000000000
+      internalID: -2945181130916279890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dash_SpriteSheet_46
+      rect:
+        serializedVersion: 2
+        x: 5263
+        y: 2145
+        width: 32
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3e58111b55a2a340800000000000000
+      internalID: 4873639557315714622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dash_SpriteSheet_47
+      rect:
+        serializedVersion: 2
+        x: 5295
+        y: 1951
+        width: 321
+        height: 345
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0211bbd79ae771d00800000000000000
+      internalID: 943361913381392672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dash_SpriteSheet_48
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 2083
+        width: 32
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d6ae6cb5a3874ae0800000000000000
+      internalID: -1565137597633747242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dash_SpriteSheet_49
+      rect:
+        serializedVersion: 2
+        x: 777
+        y: 2083
+        width: 28
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d774e89b0c469f90800000000000000
+      internalID: -6947281762478950439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dash_SpriteSheet_50
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 1754
+        width: 37
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d75af3fe3309a100800000000000000
+      internalID: 119630434018154454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dash_SpriteSheet_51
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 1567
+        width: 316
+        height: 335
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95aef97fdbfd3d540800000000000000
+      internalID: 5031611215699241561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dash_SpriteSheet_52
+      rect:
+        serializedVersion: 2
+        x: 787
+        y: 1739
+        width: 37
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38efd1d80cddc8160800000000000000
+      internalID: 7029236937489514115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dash_SpriteSheet_53
+      rect:
+        serializedVersion: 2
+        x: 824
+        y: 1567
+        width: 309
+        height: 335
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94b528fc90874c250800000000000000
+      internalID: 5964023790076844873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dash_SpriteSheet_54
+      rect:
+        serializedVersion: 2
+        x: 1428
+        y: 1731
+        width: 32
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 865d228260f40d0c0800000000000000
+      internalID: -4553052335409801880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dash_SpriteSheet_55
+      rect:
+        serializedVersion: 2
+        x: 1460
+        y: 1567
+        width: 311
+        height: 335
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94fadcc13e66956a0800000000000000
+      internalID: -6460019064859414711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dash_SpriteSheet_56
+      rect:
+        serializedVersion: 2
+        x: 2096
+        y: 1567
+        width: 317
+        height: 331
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49f030aaa404256d0800000000000000
+      internalID: -3003267312078614636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dash_SpriteSheet_57
+      rect:
+        serializedVersion: 2
+        x: 2735
+        y: 1567
+        width: 316
+        height: 327
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84fbf66bd27690e90800000000000000
+      internalID: -7058997494894575800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dash_SpriteSheet_58
+      rect:
+        serializedVersion: 2
+        x: 3411
+        y: 1567
+        width: 277
+        height: 322
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 976d7ece0a7071980800000000000000
+      internalID: -8568371378298300807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dash_SpriteSheet_59
+      rect:
+        serializedVersion: 2
+        x: 4001
+        y: 1567
+        width: 323
+        height: 325
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d37f1b37a9ac7480800000000000000
+      internalID: -8900052227874393132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dash_SpriteSheet_60
+      rect:
+        serializedVersion: 2
+        x: 4626
+        y: 1567
+        width: 348
+        height: 327
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a0347fbf00b46410800000000000000
+      internalID: 1469492960112685217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dash_SpriteSheet_61
+      rect:
+        serializedVersion: 2
+        x: 5258
+        y: 1567
+        width: 363
+        height: 332
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d47304d486a66ac0800000000000000
+      internalID: -3862216541000731434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dash_SpriteSheet_62
+      rect:
+        serializedVersion: 2
+        x: 2067
+        y: 1716
+        width: 35
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e98938d3f952d350800000000000000
+      internalID: 6039988954096830948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dash_SpriteSheet_63
+      rect:
+        serializedVersion: 2
+        x: 2708
+        y: 1704
+        width: 37
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5af9d0cba5ce8e560800000000000000
+      internalID: 7343379066873814949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dash_SpriteSheet_64
+      rect:
+        serializedVersion: 2
+        x: 3371
+        y: 1721
+        width: 46
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04be88b069cc6efa0800000000000000
+      internalID: -5771700927618028736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dash_SpriteSheet_65
+      rect:
+        serializedVersion: 2
+        x: 3352
+        y: 1694
+        width: 32
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 525ce50719f54d460800000000000000
+      internalID: 7265537177115608357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dash_SpriteSheet_66
+      rect:
+        serializedVersion: 2
+        x: 3996
+        y: 1691
+        width: 25
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1d1dc40ee3cfe180800000000000000
+      internalID: -9083826496332817126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dash_SpriteSheet_67
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 1183
+        width: 371
+        height: 331
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d170bb7289d10afe0800000000000000
+      internalID: -1179910563032266979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dash_SpriteSheet_68
+      rect:
+        serializedVersion: 2
+        x: 774
+        y: 1183
+        width: 374
+        height: 331
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec92da04d67e4b310800000000000000
+      internalID: 1420014238951090638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dash_SpriteSheet_69
+      rect:
+        serializedVersion: 2
+        x: 1409
+        y: 1352
+        width: 20
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e05d19b01cf0e9cb0800000000000000
+      internalID: -4855426026461604594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dash_SpriteSheet_70
+      rect:
+        serializedVersion: 2
+        x: 1421
+        y: 1183
+        width: 369
+        height: 337
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edf255919a5694bf0800000000000000
+      internalID: -339628519940870178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dash_SpriteSheet_71
+      rect:
+        serializedVersion: 2
+        x: 2047
+        y: 1370
+        width: 30
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3985109041539df00800000000000000
+      internalID: 1142002340681832595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dash_SpriteSheet_72
+      rect:
+        serializedVersion: 2
+        x: 2071
+        y: 1183
+        width: 362
+        height: 340
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b26dc90211a018e0800000000000000
+      internalID: -1724701558436961615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dash_SpriteSheet_73
+      rect:
+        serializedVersion: 2
+        x: 2689
+        y: 1378
+        width: 35
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dfcafc2178879ca0800000000000000
+      internalID: -6010185158035320873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dash_SpriteSheet_74
+      rect:
+        serializedVersion: 2
+        x: 2718
+        y: 1183
+        width: 352
+        height: 341
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5a5cb7c537be65b0800000000000000
+      internalID: -5373155863794263461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dash_SpriteSheet_75
+      rect:
+        serializedVersion: 2
+        x: 3339
+        y: 1183
+        width: 361
+        height: 336
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc9c28c9392181500800000000000000
+      internalID: 367063794826004939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dash_SpriteSheet_76
+      rect:
+        serializedVersion: 2
+        x: 3988
+        y: 1183
+        width: 343
+        height: 332
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a4c23295d34d2150800000000000000
+      internalID: 5849406075584038055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dash_SpriteSheet_77
+      rect:
+        serializedVersion: 2
+        x: 4628
+        y: 1183
+        width: 343
+        height: 335
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bf6a8144e0348790800000000000000
+      internalID: -7528838920146358349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dash_SpriteSheet_78
+      rect:
+        serializedVersion: 2
+        x: 5301
+        y: 1183
+        width: 309
+        height: 337
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7c5837fd9d1109a0800000000000000
+      internalID: -6268696642028282754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dash_SpriteSheet_79
+      rect:
+        serializedVersion: 2
+        x: 772
+        y: 1337
+        width: 18
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f088306d12ea92b0800000000000000
+      internalID: -5576896572748693257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dash_SpriteSheet_80
+      rect:
+        serializedVersion: 2
+        x: 5269
+        y: 1347
+        width: 33
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f4d4e17747d58220800000000000000
+      internalID: 2487631071045539061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dash_SpriteSheet_81
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 950
+        width: 35
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2314171efb08a0910800000000000000
+      internalID: 1804396162324709682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dash_SpriteSheet_82
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 799
+        width: 309
+        height: 343
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13c899910953ef4e0800000000000000
+      internalID: -1946059095956419535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dash_SpriteSheet_83
+      rect:
+        serializedVersion: 2
+        x: 819
+        y: 799
+        width: 309
+        height: 343
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cab439ca89db45d0800000000000000
+      internalID: -3077126730273211704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dash_SpriteSheet_84
+      rect:
+        serializedVersion: 2
+        x: 1444
+        y: 799
+        width: 319
+        height: 328
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61c3f4205dc3a2b30800000000000000
+      internalID: 4263286882824043542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dash_SpriteSheet_85
+      rect:
+        serializedVersion: 2
+        x: 2088
+        y: 950
+        width: 43
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d875cfee15cd83930800000000000000
+      internalID: 4123287703317665677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dash_SpriteSheet_86
+      rect:
+        serializedVersion: 2
+        x: 2103
+        y: 799
+        width: 296
+        height: 337
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d86f619dd9ffb6a0800000000000000
+      internalID: -6431147012838692655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dash_SpriteSheet_87
+      rect:
+        serializedVersion: 2
+        x: 2722
+        y: 799
+        width: 316
+        height: 338
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b910cf2af6b92c800800000000000000
+      internalID: 631237801563390363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dash_SpriteSheet_88
+      rect:
+        serializedVersion: 2
+        x: 3358
+        y: 799
+        width: 323
+        height: 337
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c16a4b2800c93210800000000000000
+      internalID: 1313291907673776578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dash_SpriteSheet_89
+      rect:
+        serializedVersion: 2
+        x: 3994
+        y: 799
+        width: 331
+        height: 332
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aef8d3bde9cb62260800000000000000
+      internalID: 7072547655301042154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dash_SpriteSheet_90
+      rect:
+        serializedVersion: 2
+        x: 4633
+        y: 799
+        width: 333
+        height: 327
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac6514053ac8662e0800000000000000
+      internalID: -2132862740459333942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dash_SpriteSheet_91
+      rect:
+        serializedVersion: 2
+        x: 5272
+        y: 799
+        width: 336
+        height: 327
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7462cfb31be78f0a0800000000000000
+      internalID: -6847583933736147385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dash_SpriteSheet_92
+      rect:
+        serializedVersion: 2
+        x: 5272
+        y: 962
+        width: 18
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de2780060bf832d90800000000000000
+      internalID: -7123692197881810195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dash_SpriteSheet_93
+      rect:
+        serializedVersion: 2
+        x: 792
+        y: 934
+        width: 35
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2f4f4b041bf7d660800000000000000
+      internalID: 7410667775369105195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dash_SpriteSheet_94
+      rect:
+        serializedVersion: 2
+        x: 2081
+        y: 913
+        width: 25
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 492d264232734e120800000000000000
+      internalID: 2442137522015490708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dash_SpriteSheet_95
+      rect:
+        serializedVersion: 2
+        x: 1437
+        y: 911
+        width: 35
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50af3741cb73532d0800000000000000
+      internalID: -3299669871042495995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dash_SpriteSheet_96
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 585
+        width: 20
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bf2c0550d32bcdc0800000000000000
+      internalID: -3617758497975029834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dash_SpriteSheet_97
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 415
+        width: 336
+        height: 330
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 505388e51905f8a80800000000000000
+      internalID: -8462456589519407867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dash_SpriteSheet_98
+      rect:
+        serializedVersion: 2
+        x: 777
+        y: 589
+        width: 25
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e7b709c453d57af0800000000000000
+      internalID: -399180630848981018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dash_SpriteSheet_99
+      rect:
+        serializedVersion: 2
+        x: 789
+        y: 415
+        width: 354
+        height: 332
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bd70751a9783a0d0800000000000000
+      internalID: -3412734996762296911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dash_SpriteSheet_100
+      rect:
+        serializedVersion: 2
+        x: 1409
+        y: 595
+        width: 30
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9cdef584f39fcdb0800000000000000
+      internalID: -4769430801932690273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dash_SpriteSheet_101
+      rect:
+        serializedVersion: 2
+        x: 1424
+        y: 415
+        width: 366
+        height: 337
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f820255e06bf44ff0800000000000000
+      internalID: -52640902038814065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dash_SpriteSheet_102
+      rect:
+        serializedVersion: 2
+        x: 2047
+        y: 590
+        width: 35
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cbe485a9bfc7af50800000000000000
+      internalID: 6892706150966684616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dash_SpriteSheet_103
+      rect:
+        serializedVersion: 2
+        x: 2076
+        y: 415
+        width: 357
+        height: 333
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 950f4ecde6709f160800000000000000
+      internalID: 7059682063613751385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dash_SpriteSheet_104
+      rect:
+        serializedVersion: 2
+        x: 2687
+        y: 579
+        width: 33
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d5d36353c8bb2130800000000000000
+      internalID: 3543128680914212305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dash_SpriteSheet_105
+      rect:
+        serializedVersion: 2
+        x: 2716
+        y: 415
+        width: 357
+        height: 326
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 203dc41a2b0965c80800000000000000
+      internalID: -8334314963517779198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dash_SpriteSheet_106
+      rect:
+        serializedVersion: 2
+        x: 3327
+        y: 584
+        width: 38
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7a9519f303c34ed0800000000000000
+      internalID: -2430884952018675078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dash_SpriteSheet_107
+      rect:
+        serializedVersion: 2
+        x: 3361
+        y: 415
+        width: 352
+        height: 337
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cb7ea547fb2e9fa0800000000000000
+      internalID: -5792143729725899833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dash_SpriteSheet_108
+      rect:
+        serializedVersion: 2
+        x: 3968
+        y: 584
+        width: 40
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4503cccb1e6a41450800000000000000
+      internalID: 6058650887185510484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dash_SpriteSheet_109
+      rect:
+        serializedVersion: 2
+        x: 4000
+        y: 415
+        width: 351
+        height: 342
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b2ad338e6d2ff3b0800000000000000
+      internalID: -5476608669187726672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dash_SpriteSheet_110
+      rect:
+        serializedVersion: 2
+        x: 4611
+        y: 582
+        width: 37
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c401af91615835300800000000000000
+      internalID: 239681535152361548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dash_SpriteSheet_111
+      rect:
+        serializedVersion: 2
+        x: 4643
+        y: 415
+        width: 346
+        height: 340
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7f25af45f4e171b0800000000000000
+      internalID: -5660491514373656709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dash_SpriteSheet_112
+      rect:
+        serializedVersion: 2
+        x: 5253
+        y: 574
+        width: 37
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2d2aa95a8ff42650800000000000000
+      internalID: 6207367156098280749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dash_SpriteSheet_113
+      rect:
+        serializedVersion: 2
+        x: 5282
+        y: 415
+        width: 344
+        height: 337
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6b6f2f70f65d1760800000000000000
+      internalID: 7430190551157140335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dash_SpriteSheet_114
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 183
+        width: 32
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3986a81679b957200800000000000000
+      internalID: 177218834829830291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dash_SpriteSheet_115
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 31
+        width: 331
+        height: 335
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c585549a16b5d8820800000000000000
+      internalID: 2922092208243169372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dash_SpriteSheet_116
+      rect:
+        serializedVersion: 2
+        x: 789
+        y: 175
+        width: 35
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dffffda06007ebc0800000000000000
+      internalID: -3754031349153923119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dash_SpriteSheet_117
+      rect:
+        serializedVersion: 2
+        x: 813
+        y: 31
+        width: 317
+        height: 335
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5484ab235bdc0280800000000000000
+      internalID: -9075637998797421476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dash_SpriteSheet_118
+      rect:
+        serializedVersion: 2
+        x: 1451
+        y: 31
+        width: 317
+        height: 337
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6a7584223aaaf210800000000000000
+      internalID: 1367592569198180973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dash_SpriteSheet_119
+      rect:
+        serializedVersion: 2
+        x: 2088
+        y: 31
+        width: 316
+        height: 340
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87eee9e9aea0ecdf0800000000000000
+      internalID: -158176934111547784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dash_SpriteSheet_120
+      rect:
+        serializedVersion: 2
+        x: 2724
+        y: 193
+        width: 42
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25972f6727ed8a620800000000000000
+      internalID: 2785720952731892050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dash_SpriteSheet_121
+      rect:
+        serializedVersion: 2
+        x: 2761
+        y: 31
+        width: 279
+        height: 345
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86ef2f6bbd25cec50800000000000000
+      internalID: 6695817849613778536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dash_SpriteSheet_122
+      rect:
+        serializedVersion: 2
+        x: 3362
+        y: 194
+        width: 40
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f104664c8e02ddf0800000000000000
+      internalID: -157047041365376521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dash_SpriteSheet_123
+      rect:
+        serializedVersion: 2
+        x: 3396
+        y: 31
+        width: 282
+        height: 342
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 876512d3c17a94c90800000000000000
+      internalID: -7185027990766397832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dash_SpriteSheet_124
+      rect:
+        serializedVersion: 2
+        x: 4002
+        y: 31
+        width: 316
+        height: 325
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8839fc145243eb90800000000000000
+      internalID: -7213849249086621555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dash_SpriteSheet_125
+      rect:
+        serializedVersion: 2
+        x: 4637
+        y: 31
+        width: 326
+        height: 337
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47551766f0e78d4e0800000000000000
+      internalID: -1956675433484167820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dash_SpriteSheet_126
+      rect:
+        serializedVersion: 2
+        x: 5272
+        y: 31
+        width: 336
+        height: 343
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa3d39a98ecb24970800000000000000
+      internalID: 8737753934263997354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dash_SpriteSheet_127
+      rect:
+        serializedVersion: 2
+        x: 1432
+        y: 168
+        width: 38
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d177101f2a2b6ad50800000000000000
+      internalID: 6748277504559118109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dash_SpriteSheet_128
+      rect:
+        serializedVersion: 2
+        x: 2076
+        y: 160
+        width: 35
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 901e816a904880b90800000000000000
+      internalID: -7275420021040815863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dash_SpriteSheet_129
+      rect:
+        serializedVersion: 2
+        x: 2719
+        y: 155
+        width: 30
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b99c45bdf2469440800000000000000
+      internalID: 4942211298521553337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dash_SpriteSheet_130
+      rect:
+        serializedVersion: 2
+        x: 3362
+        y: 151
+        width: 25
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41672a45825541020800000000000000
+      internalID: 2311566140454893076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      dash_SpriteSheet_0: -6838346548863851745
+      dash_SpriteSheet_1: -6490128548940419453
+      dash_SpriteSheet_10: -2343840677813803128
+      dash_SpriteSheet_100: -4769430801932690273
+      dash_SpriteSheet_101: -52640902038814065
+      dash_SpriteSheet_102: 6892706150966684616
+      dash_SpriteSheet_103: 7059682063613751385
+      dash_SpriteSheet_104: 3543128680914212305
+      dash_SpriteSheet_105: -8334314963517779198
+      dash_SpriteSheet_106: -2430884952018675078
+      dash_SpriteSheet_107: -5792143729725899833
+      dash_SpriteSheet_108: 6058650887185510484
+      dash_SpriteSheet_109: -5476608669187726672
+      dash_SpriteSheet_11: -6138000780651524773
+      dash_SpriteSheet_110: 239681535152361548
+      dash_SpriteSheet_111: -5660491514373656709
+      dash_SpriteSheet_112: 6207367156098280749
+      dash_SpriteSheet_113: 7430190551157140335
+      dash_SpriteSheet_114: 177218834829830291
+      dash_SpriteSheet_115: 2922092208243169372
+      dash_SpriteSheet_116: -3754031349153923119
+      dash_SpriteSheet_117: -9075637998797421476
+      dash_SpriteSheet_118: 1367592569198180973
+      dash_SpriteSheet_119: -158176934111547784
+      dash_SpriteSheet_12: 5802279530495782957
+      dash_SpriteSheet_120: 2785720952731892050
+      dash_SpriteSheet_121: 6695817849613778536
+      dash_SpriteSheet_122: -157047041365376521
+      dash_SpriteSheet_123: -7185027990766397832
+      dash_SpriteSheet_124: -7213849249086621555
+      dash_SpriteSheet_125: -1956675433484167820
+      dash_SpriteSheet_126: 8737753934263997354
+      dash_SpriteSheet_127: 6748277504559118109
+      dash_SpriteSheet_128: -7275420021040815863
+      dash_SpriteSheet_129: 4942211298521553337
+      dash_SpriteSheet_13: -5388528150943072631
+      dash_SpriteSheet_130: 2311566140454893076
+      dash_SpriteSheet_14: -2098648505815865146
+      dash_SpriteSheet_15: 281036768330344742
+      dash_SpriteSheet_16: 7098310018919846306
+      dash_SpriteSheet_17: -1730074014037783818
+      dash_SpriteSheet_18: 7733139617796373798
+      dash_SpriteSheet_19: -3333391755642486947
+      dash_SpriteSheet_2: 8526238278839062810
+      dash_SpriteSheet_20: 7681554816232354788
+      dash_SpriteSheet_21: -5648477218294426953
+      dash_SpriteSheet_22: -5902152710127718724
+      dash_SpriteSheet_23: 6546335824451443368
+      dash_SpriteSheet_24: -6302288090214071010
+      dash_SpriteSheet_25: 8583196991894692632
+      dash_SpriteSheet_26: -1274442931351422612
+      dash_SpriteSheet_27: 5977935337717534944
+      dash_SpriteSheet_28: 439747276281780782
+      dash_SpriteSheet_29: 5460610991739039844
+      dash_SpriteSheet_3: 3962799413138940241
+      dash_SpriteSheet_30: 3863482764592800204
+      dash_SpriteSheet_31: -1460884141186350352
+      dash_SpriteSheet_32: -6917238896424729671
+      dash_SpriteSheet_33: -6744298221326544848
+      dash_SpriteSheet_34: 3031225810094942393
+      dash_SpriteSheet_35: 4616757960598371543
+      dash_SpriteSheet_36: 5513266102928932175
+      dash_SpriteSheet_37: 7234956156581309873
+      dash_SpriteSheet_38: 6830937311114831361
+      dash_SpriteSheet_39: -9206549256683668310
+      dash_SpriteSheet_4: -5420495541218408436
+      dash_SpriteSheet_40: 5915887820728695207
+      dash_SpriteSheet_41: 2469475507100489225
+      dash_SpriteSheet_42: 8616576174461673917
+      dash_SpriteSheet_43: 8644109255668240834
+      dash_SpriteSheet_44: -5805426597024524069
+      dash_SpriteSheet_45: -2945181130916279890
+      dash_SpriteSheet_46: 4873639557315714622
+      dash_SpriteSheet_47: 943361913381392672
+      dash_SpriteSheet_48: -1565137597633747242
+      dash_SpriteSheet_49: -6947281762478950439
+      dash_SpriteSheet_5: 4631589680227150197
+      dash_SpriteSheet_50: 119630434018154454
+      dash_SpriteSheet_51: 5031611215699241561
+      dash_SpriteSheet_52: 7029236937489514115
+      dash_SpriteSheet_53: 5964023790076844873
+      dash_SpriteSheet_54: -4553052335409801880
+      dash_SpriteSheet_55: -6460019064859414711
+      dash_SpriteSheet_56: -3003267312078614636
+      dash_SpriteSheet_57: -7058997494894575800
+      dash_SpriteSheet_58: -8568371378298300807
+      dash_SpriteSheet_59: -8900052227874393132
+      dash_SpriteSheet_6: 9136999859138117442
+      dash_SpriteSheet_60: 1469492960112685217
+      dash_SpriteSheet_61: -3862216541000731434
+      dash_SpriteSheet_62: 6039988954096830948
+      dash_SpriteSheet_63: 7343379066873814949
+      dash_SpriteSheet_64: -5771700927618028736
+      dash_SpriteSheet_65: 7265537177115608357
+      dash_SpriteSheet_66: -9083826496332817126
+      dash_SpriteSheet_67: -1179910563032266979
+      dash_SpriteSheet_68: 1420014238951090638
+      dash_SpriteSheet_69: -4855426026461604594
+      dash_SpriteSheet_7: -4003215479043446727
+      dash_SpriteSheet_70: -339628519940870178
+      dash_SpriteSheet_71: 1142002340681832595
+      dash_SpriteSheet_72: -1724701558436961615
+      dash_SpriteSheet_73: -6010185158035320873
+      dash_SpriteSheet_74: -5373155863794263461
+      dash_SpriteSheet_75: 367063794826004939
+      dash_SpriteSheet_76: 5849406075584038055
+      dash_SpriteSheet_77: -7528838920146358349
+      dash_SpriteSheet_78: -6268696642028282754
+      dash_SpriteSheet_79: -5576896572748693257
+      dash_SpriteSheet_8: 8113307406876095147
+      dash_SpriteSheet_80: 2487631071045539061
+      dash_SpriteSheet_81: 1804396162324709682
+      dash_SpriteSheet_82: -1946059095956419535
+      dash_SpriteSheet_83: -3077126730273211704
+      dash_SpriteSheet_84: 4263286882824043542
+      dash_SpriteSheet_85: 4123287703317665677
+      dash_SpriteSheet_86: -6431147012838692655
+      dash_SpriteSheet_87: 631237801563390363
+      dash_SpriteSheet_88: 1313291907673776578
+      dash_SpriteSheet_89: 7072547655301042154
+      dash_SpriteSheet_9: -4347951400215656149
+      dash_SpriteSheet_90: -2132862740459333942
+      dash_SpriteSheet_91: -6847583933736147385
+      dash_SpriteSheet_92: -7123692197881810195
+      dash_SpriteSheet_93: 7410667775369105195
+      dash_SpriteSheet_94: 2442137522015490708
+      dash_SpriteSheet_95: -3299669871042495995
+      dash_SpriteSheet_96: -3617758497975029834
+      dash_SpriteSheet_97: -8462456589519407867
+      dash_SpriteSheet_98: -399180630848981018
+      dash_SpriteSheet_99: -3412734996762296911
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

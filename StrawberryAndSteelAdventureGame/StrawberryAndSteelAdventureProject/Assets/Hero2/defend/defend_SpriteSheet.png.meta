@@ -1,0 +1,3172 @@
+fileFormatVersion: 2
+guid: c68ac9f6b1c0dd74c843550882e3ded3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2839060674835093259
+    second: defend_SpriteSheet_0
+  - first:
+      213: -8463584272194553522
+    second: defend_SpriteSheet_1
+  - first:
+      213: -9201540039582264965
+    second: defend_SpriteSheet_2
+  - first:
+      213: 1878848759350060659
+    second: defend_SpriteSheet_3
+  - first:
+      213: -799575558143511856
+    second: defend_SpriteSheet_4
+  - first:
+      213: -151473251594154252
+    second: defend_SpriteSheet_5
+  - first:
+      213: 3592338178983750539
+    second: defend_SpriteSheet_6
+  - first:
+      213: -3495438914744859375
+    second: defend_SpriteSheet_7
+  - first:
+      213: -4940116778652881682
+    second: defend_SpriteSheet_8
+  - first:
+      213: -5243133292489979102
+    second: defend_SpriteSheet_9
+  - first:
+      213: -3816603727885722194
+    second: defend_SpriteSheet_10
+  - first:
+      213: -4769913276422447545
+    second: defend_SpriteSheet_11
+  - first:
+      213: 6058283625279423590
+    second: defend_SpriteSheet_12
+  - first:
+      213: 6865407648697272411
+    second: defend_SpriteSheet_13
+  - first:
+      213: -2381986418519774707
+    second: defend_SpriteSheet_14
+  - first:
+      213: -1898563992331660162
+    second: defend_SpriteSheet_15
+  - first:
+      213: 4025533050714174917
+    second: defend_SpriteSheet_16
+  - first:
+      213: 3120190749843741883
+    second: defend_SpriteSheet_17
+  - first:
+      213: 7042916392714932607
+    second: defend_SpriteSheet_18
+  - first:
+      213: 5049238605551678022
+    second: defend_SpriteSheet_19
+  - first:
+      213: -1530001399631154158
+    second: defend_SpriteSheet_20
+  - first:
+      213: 8670959905698291994
+    second: defend_SpriteSheet_21
+  - first:
+      213: 5392390824431419140
+    second: defend_SpriteSheet_22
+  - first:
+      213: -8441260505205427752
+    second: defend_SpriteSheet_23
+  - first:
+      213: -6007976259892038403
+    second: defend_SpriteSheet_24
+  - first:
+      213: -1099022296695829267
+    second: defend_SpriteSheet_25
+  - first:
+      213: -6181192408720040271
+    second: defend_SpriteSheet_26
+  - first:
+      213: 8164925321298576676
+    second: defend_SpriteSheet_27
+  - first:
+      213: 8103352944266441898
+    second: defend_SpriteSheet_28
+  - first:
+      213: 6526320280610589896
+    second: defend_SpriteSheet_29
+  - first:
+      213: -5037618403897528450
+    second: defend_SpriteSheet_30
+  - first:
+      213: 8707182712353301187
+    second: defend_SpriteSheet_31
+  - first:
+      213: -8299365519625490082
+    second: defend_SpriteSheet_32
+  - first:
+      213: 875622956705931194
+    second: defend_SpriteSheet_33
+  - first:
+      213: 1386488608549249037
+    second: defend_SpriteSheet_34
+  - first:
+      213: 5958467998037558366
+    second: defend_SpriteSheet_35
+  - first:
+      213: 3369659523294279968
+    second: defend_SpriteSheet_36
+  - first:
+      213: -8140449156906627196
+    second: defend_SpriteSheet_37
+  - first:
+      213: -1170935347047777384
+    second: defend_SpriteSheet_38
+  - first:
+      213: -7179041560621559801
+    second: defend_SpriteSheet_39
+  - first:
+      213: 6168645815421895132
+    second: defend_SpriteSheet_40
+  - first:
+      213: -859331065635394234
+    second: defend_SpriteSheet_41
+  - first:
+      213: 6963026468735623007
+    second: defend_SpriteSheet_42
+  - first:
+      213: -7201557226989837574
+    second: defend_SpriteSheet_43
+  - first:
+      213: -7538296419937980074
+    second: defend_SpriteSheet_44
+  - first:
+      213: -7588530803111675830
+    second: defend_SpriteSheet_45
+  - first:
+      213: -7841701290582954125
+    second: defend_SpriteSheet_46
+  - first:
+      213: 4568539662184885755
+    second: defend_SpriteSheet_47
+  - first:
+      213: -6333095708110210529
+    second: defend_SpriteSheet_48
+  - first:
+      213: 42221050242852003
+    second: defend_SpriteSheet_49
+  - first:
+      213: -783948200499731445
+    second: defend_SpriteSheet_50
+  - first:
+      213: -1102007399710106724
+    second: defend_SpriteSheet_51
+  - first:
+      213: -3362829063575651194
+    second: defend_SpriteSheet_52
+  - first:
+      213: -945206126576708809
+    second: defend_SpriteSheet_53
+  - first:
+      213: -3723673976339452767
+    second: defend_SpriteSheet_54
+  - first:
+      213: 1083353892151955804
+    second: defend_SpriteSheet_55
+  - first:
+      213: -5368195538800937500
+    second: defend_SpriteSheet_56
+  - first:
+      213: 6092234733269352147
+    second: defend_SpriteSheet_57
+  - first:
+      213: -5515542906290698192
+    second: defend_SpriteSheet_58
+  - first:
+      213: 3826020847671974146
+    second: defend_SpriteSheet_59
+  - first:
+      213: -4622869017116483479
+    second: defend_SpriteSheet_60
+  - first:
+      213: -2138254797984844173
+    second: defend_SpriteSheet_61
+  - first:
+      213: 3736133847036586315
+    second: defend_SpriteSheet_62
+  - first:
+      213: -8053837273248945387
+    second: defend_SpriteSheet_63
+  - first:
+      213: -4627499190590235289
+    second: defend_SpriteSheet_64
+  - first:
+      213: 8087163636618898107
+    second: defend_SpriteSheet_65
+  - first:
+      213: -7040255730745867232
+    second: defend_SpriteSheet_66
+  - first:
+      213: 8310505266184124285
+    second: defend_SpriteSheet_67
+  - first:
+      213: 2923565147469574821
+    second: defend_SpriteSheet_68
+  - first:
+      213: -4976667924018916122
+    second: defend_SpriteSheet_69
+  - first:
+      213: 6364355664073868660
+    second: defend_SpriteSheet_70
+  - first:
+      213: -1460130086640667316
+    second: defend_SpriteSheet_71
+  - first:
+      213: 464488111570796570
+    second: defend_SpriteSheet_72
+  - first:
+      213: 674654067896188950
+    second: defend_SpriteSheet_73
+  - first:
+      213: -2187681498796414429
+    second: defend_SpriteSheet_74
+  - first:
+      213: -1695782584096477758
+    second: defend_SpriteSheet_75
+  - first:
+      213: 7972345324845291283
+    second: defend_SpriteSheet_76
+  - first:
+      213: -6676652772508615407
+    second: defend_SpriteSheet_77
+  - first:
+      213: 9212901328707418016
+    second: defend_SpriteSheet_78
+  - first:
+      213: -7535267104252090517
+    second: defend_SpriteSheet_79
+  - first:
+      213: -7057199970842248918
+    second: defend_SpriteSheet_80
+  - first:
+      213: -6228289930498950540
+    second: defend_SpriteSheet_81
+  - first:
+      213: 8069751002734728372
+    second: defend_SpriteSheet_82
+  - first:
+      213: -4774287077649505042
+    second: defend_SpriteSheet_83
+  - first:
+      213: 1481183154165825411
+    second: defend_SpriteSheet_84
+  - first:
+      213: 933971249467293714
+    second: defend_SpriteSheet_85
+  - first:
+      213: -5991569389744690313
+    second: defend_SpriteSheet_86
+  - first:
+      213: -5810770584863276745
+    second: defend_SpriteSheet_87
+  - first:
+      213: 6115246926105036147
+    second: defend_SpriteSheet_88
+  - first:
+      213: 6005424812709438413
+    second: defend_SpriteSheet_89
+  - first:
+      213: -3043854659710387011
+    second: defend_SpriteSheet_90
+  - first:
+      213: 5876013976555612508
+    second: defend_SpriteSheet_91
+  - first:
+      213: -720841620925462355
+    second: defend_SpriteSheet_92
+  - first:
+      213: 7964207549046186338
+    second: defend_SpriteSheet_93
+  - first:
+      213: 213058978535157540
+    second: defend_SpriteSheet_94
+  - first:
+      213: 6725079112960896998
+    second: defend_SpriteSheet_95
+  - first:
+      213: 1425777888278784408
+    second: defend_SpriteSheet_96
+  - first:
+      213: 5246603523121805386
+    second: defend_SpriteSheet_97
+  - first:
+      213: -120417532434170653
+    second: defend_SpriteSheet_98
+  - first:
+      213: -935019289609995138
+    second: defend_SpriteSheet_99
+  - first:
+      213: -5368530467264101730
+    second: defend_SpriteSheet_100
+  - first:
+      213: -5043355246533630984
+    second: defend_SpriteSheet_101
+  - first:
+      213: -1539641491714686121
+    second: defend_SpriteSheet_102
+  - first:
+      213: -4777624453943116533
+    second: defend_SpriteSheet_103
+  - first:
+      213: 3788486721581198560
+    second: defend_SpriteSheet_104
+  - first:
+      213: 3446501453369094042
+    second: defend_SpriteSheet_105
+  - first:
+      213: 5996645276822775378
+    second: defend_SpriteSheet_106
+  - first:
+      213: -6213529532488822087
+    second: defend_SpriteSheet_107
+  - first:
+      213: -7313978002607488106
+    second: defend_SpriteSheet_108
+  - first:
+      213: 1441326144740238340
+    second: defend_SpriteSheet_109
+  - first:
+      213: -554267825847912069
+    second: defend_SpriteSheet_110
+  - first:
+      213: -288726292781026892
+    second: defend_SpriteSheet_111
+  - first:
+      213: -7130386028991188382
+    second: defend_SpriteSheet_112
+  - first:
+      213: 4031620384136530657
+    second: defend_SpriteSheet_113
+  - first:
+      213: -6148915280956146897
+    second: defend_SpriteSheet_114
+  - first:
+      213: 8395976121615270921
+    second: defend_SpriteSheet_115
+  - first:
+      213: 5379163069542440821
+    second: defend_SpriteSheet_116
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: defend_SpriteSheet_0
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 2843
+        width: 32
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b07935b44ae566720800000000000000
+      internalID: 2839060674835093259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defend_SpriteSheet_1
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 2719
+        width: 283
+        height: 346
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e49b24942fe4b8a80800000000000000
+      internalID: -8463584272194553522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defend_SpriteSheet_2
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 2843
+        width: 32
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b715a2af5109d4080800000000000000
+      internalID: -9201540039582264965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defend_SpriteSheet_3
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 2719
+        width: 283
+        height: 346
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3766eb7fdf2031a10800000000000000
+      internalID: 1878848759350060659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defend_SpriteSheet_4
+      rect:
+        serializedVersion: 2
+        x: 1457
+        y: 2843
+        width: 32
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d275c5244657e4f0800000000000000
+      internalID: -799575558143511856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defend_SpriteSheet_5
+      rect:
+        serializedVersion: 2
+        x: 1461
+        y: 2719
+        width: 281
+        height: 344
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fec1c551ebd5edf0800000000000000
+      internalID: -151473251594154252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defend_SpriteSheet_6
+      rect:
+        serializedVersion: 2
+        x: 2096
+        y: 2843
+        width: 32
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8b666f6a8c8ad130800000000000000
+      internalID: 3592338178983750539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defend_SpriteSheet_7
+      rect:
+        serializedVersion: 2
+        x: 2100
+        y: 2719
+        width: 283
+        height: 344
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1154e80a3d4bd7fc0800000000000000
+      internalID: -3495438914744859375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defend_SpriteSheet_8
+      rect:
+        serializedVersion: 2
+        x: 2736
+        y: 2843
+        width: 32
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eeca273b6fd217bb0800000000000000
+      internalID: -4940116778652881682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defend_SpriteSheet_9
+      rect:
+        serializedVersion: 2
+        x: 2740
+        y: 2719
+        width: 283
+        height: 341
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22b4c1fbc06ac37b0800000000000000
+      internalID: -5243133292489979102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defend_SpriteSheet_10
+      rect:
+        serializedVersion: 2
+        x: 3375
+        y: 2719
+        width: 289
+        height: 339
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ead90f67123b80bc0800000000000000
+      internalID: -3816603727885722194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defend_SpriteSheet_11
+      rect:
+        serializedVersion: 2
+        x: 4015
+        y: 2845
+        width: 29
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74e9b6da52dddcdb0800000000000000
+      internalID: -4769913276422447545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defend_SpriteSheet_12
+      rect:
+        serializedVersion: 2
+        x: 4019
+        y: 2719
+        width: 285
+        height: 336
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6648859ebd8531450800000000000000
+      internalID: 6058283625279423590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defend_SpriteSheet_13
+      rect:
+        serializedVersion: 2
+        x: 4654
+        y: 2719
+        width: 292
+        height: 336
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b58c9dac1e3d64f50800000000000000
+      internalID: 6865407648697272411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defend_SpriteSheet_14
+      rect:
+        serializedVersion: 2
+        x: 5291
+        y: 2719
+        width: 297
+        height: 330
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0ae25009fb71fed0800000000000000
+      internalID: -2381986418519774707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defend_SpriteSheet_15
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 2464
+        width: 29
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7459b5ab12f6a5e0800000000000000
+      internalID: -1898563992331660162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defend_SpriteSheet_16
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 2335
+        width: 290
+        height: 327
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c5b96f3bf09dd730800000000000000
+      internalID: 4025533050714174917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defend_SpriteSheet_17
+      rect:
+        serializedVersion: 2
+        x: 809
+        y: 2469
+        width: 32
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbc55eb94f42d4b20800000000000000
+      internalID: 3120190749843741883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defend_SpriteSheet_18
+      rect:
+        serializedVersion: 2
+        x: 818
+        y: 2335
+        width: 292
+        height: 322
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f719c8ae4277db160800000000000000
+      internalID: 7042916392714932607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defend_SpriteSheet_19
+      rect:
+        serializedVersion: 2
+        x: 1448
+        y: 2469
+        width: 32
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 642b81e72cf721640800000000000000
+      internalID: 5049238605551678022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defend_SpriteSheet_20
+      rect:
+        serializedVersion: 2
+        x: 1457
+        y: 2335
+        width: 295
+        height: 317
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 214722555d754cae0800000000000000
+      internalID: -1530001399631154158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defend_SpriteSheet_21
+      rect:
+        serializedVersion: 2
+        x: 2087
+        y: 2473
+        width: 34
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a112dc0f710755870800000000000000
+      internalID: 8670959905698291994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defend_SpriteSheet_22
+      rect:
+        serializedVersion: 2
+        x: 2099
+        y: 2335
+        width: 294
+        height: 316
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40f7f4c72ee95da40800000000000000
+      internalID: 5392390824431419140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defend_SpriteSheet_23
+      rect:
+        serializedVersion: 2
+        x: 2725
+        y: 2476
+        width: 32
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d132b25b4e9ada80800000000000000
+      internalID: -8441260505205427752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defend_SpriteSheet_24
+      rect:
+        serializedVersion: 2
+        x: 2737
+        y: 2335
+        width: 297
+        height: 312
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df4b72a5c616f9ca0800000000000000
+      internalID: -6007976259892038403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defend_SpriteSheet_25
+      rect:
+        serializedVersion: 2
+        x: 3364
+        y: 2478
+        width: 34
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dec06354b0d7fb0f0800000000000000
+      internalID: -1099022296695829267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defend_SpriteSheet_26
+      rect:
+        serializedVersion: 2
+        x: 3378
+        y: 2335
+        width: 297
+        height: 311
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1be96ede04ef73aa0800000000000000
+      internalID: -6181192408720040271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defend_SpriteSheet_27
+      rect:
+        serializedVersion: 2
+        x: 4005
+        y: 2481
+        width: 32
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4250891f154af4170800000000000000
+      internalID: 8164925321298576676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defend_SpriteSheet_28
+      rect:
+        serializedVersion: 2
+        x: 4019
+        y: 2335
+        width: 295
+        height: 310
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa4fd94c194e47070800000000000000
+      internalID: 8103352944266441898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defend_SpriteSheet_29
+      rect:
+        serializedVersion: 2
+        x: 4645
+        y: 2335
+        width: 309
+        height: 312
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ccc830a7b5229a50800000000000000
+      internalID: 6526320280610589896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defend_SpriteSheet_30
+      rect:
+        serializedVersion: 2
+        x: 5289
+        y: 2335
+        width: 301
+        height: 317
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7fa7b980c8c61ab0800000000000000
+      internalID: -5037618403897528450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defend_SpriteSheet_31
+      rect:
+        serializedVersion: 2
+        x: 3376
+        y: 2446
+        width: 20
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c2ad345b8026d870800000000000000
+      internalID: 8707182712353301187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defend_SpriteSheet_32
+      rect:
+        serializedVersion: 2
+        x: 4014
+        y: 2447
+        width: 20
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e51f895280bb2dc80800000000000000
+      internalID: -8299365519625490082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defend_SpriteSheet_33
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 1951
+        width: 294
+        height: 327
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abf52ab9076d62c00800000000000000
+      internalID: 875622956705931194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defend_SpriteSheet_34
+      rect:
+        serializedVersion: 2
+        x: 813
+        y: 1951
+        width: 294
+        height: 332
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0024b52b0ccd3310800000000000000
+      internalID: 1386488608549249037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defend_SpriteSheet_35
+      rect:
+        serializedVersion: 2
+        x: 1453
+        y: 1951
+        width: 294
+        height: 334
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e54cf8c231bb0b250800000000000000
+      internalID: 5958467998037558366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defend_SpriteSheet_36
+      rect:
+        serializedVersion: 2
+        x: 2091
+        y: 2040
+        width: 20
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 029b7f3bb7f63ce20800000000000000
+      internalID: 3369659523294279968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defend_SpriteSheet_37
+      rect:
+        serializedVersion: 2
+        x: 2093
+        y: 1951
+        width: 295
+        height: 336
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48fc37a2f90570f80800000000000000
+      internalID: -8140449156906627196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defend_SpriteSheet_38
+      rect:
+        serializedVersion: 2
+        x: 2733
+        y: 2038
+        width: 17
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89bb448718000cfe0800000000000000
+      internalID: -1170935347047777384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defend_SpriteSheet_39
+      rect:
+        serializedVersion: 2
+        x: 2735
+        y: 1951
+        width: 292
+        height: 336
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 700d26f9cbbee5c90800000000000000
+      internalID: -7179041560621559801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defend_SpriteSheet_40
+      rect:
+        serializedVersion: 2
+        x: 3374
+        y: 1951
+        width: 292
+        height: 339
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd10c6dafae6b9550800000000000000
+      internalID: 6168645815421895132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defend_SpriteSheet_41
+      rect:
+        serializedVersion: 2
+        x: 3374
+        y: 2036
+        width: 17
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64d2850e2fa0314f0800000000000000
+      internalID: -859331065635394234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defend_SpriteSheet_42
+      rect:
+        serializedVersion: 2
+        x: 4014
+        y: 2029
+        width: 20
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5f11ae7ea3a1a060800000000000000
+      internalID: 6963026468735623007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defend_SpriteSheet_43
+      rect:
+        serializedVersion: 2
+        x: 4021
+        y: 1951
+        width: 285
+        height: 339
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af2af978bddee0c90800000000000000
+      internalID: -7201557226989837574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defend_SpriteSheet_44
+      rect:
+        serializedVersion: 2
+        x: 4656
+        y: 2024
+        width: 17
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6517ffd7857926790800000000000000
+      internalID: -7538296419937980074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defend_SpriteSheet_45
+      rect:
+        serializedVersion: 2
+        x: 4658
+        y: 1951
+        width: 285
+        height: 341
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a483b69b07f10b690800000000000000
+      internalID: -7588530803111675830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defend_SpriteSheet_46
+      rect:
+        serializedVersion: 2
+        x: 5297
+        y: 1951
+        width: 285
+        height: 341
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37fa41c293eac2390800000000000000
+      internalID: -7841701290582954125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defend_SpriteSheet_47
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 1567
+        width: 285
+        height: 341
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfd20da1e96b66f30800000000000000
+      internalID: 4568539662184885755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defend_SpriteSheet_48
+      rect:
+        serializedVersion: 2
+        x: 819
+        y: 1567
+        width: 282
+        height: 344
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1a3a85f1035c18a0800000000000000
+      internalID: -6333095708110210529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defend_SpriteSheet_49
+      rect:
+        serializedVersion: 2
+        x: 1461
+        y: 1567
+        width: 277
+        height: 341
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a4e4cd42dff59000800000000000000
+      internalID: 42221050242852003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defend_SpriteSheet_50
+      rect:
+        serializedVersion: 2
+        x: 2101
+        y: 1567
+        width: 277
+        height: 340
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0428e2e34bde15f0800000000000000
+      internalID: -783948200499731445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defend_SpriteSheet_51
+      rect:
+        serializedVersion: 2
+        x: 2741
+        y: 1567
+        width: 277
+        height: 336
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9b5d60db12e4b0f0800000000000000
+      internalID: -1102007399710106724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defend_SpriteSheet_52
+      rect:
+        serializedVersion: 2
+        x: 3379
+        y: 1567
+        width: 282
+        height: 334
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68cb631a8c4d451d0800000000000000
+      internalID: -3362829063575651194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defend_SpriteSheet_53
+      rect:
+        serializedVersion: 2
+        x: 4016
+        y: 1567
+        width: 287
+        height: 332
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7335fd92904f1e2f0800000000000000
+      internalID: -945206126576708809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defend_SpriteSheet_54
+      rect:
+        serializedVersion: 2
+        x: 4016
+        y: 1696
+        width: 24
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1acabe45f3ad25cc0800000000000000
+      internalID: -3723673976339452767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defend_SpriteSheet_55
+      rect:
+        serializedVersion: 2
+        x: 4653
+        y: 1703
+        width: 24
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5111c300a8d80f00800000000000000
+      internalID: 1083353892151955804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defend_SpriteSheet_56
+      rect:
+        serializedVersion: 2
+        x: 4660
+        y: 1567
+        width: 287
+        height: 332
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e5fee079965085b0800000000000000
+      internalID: -5368195538800937500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defend_SpriteSheet_57
+      rect:
+        serializedVersion: 2
+        x: 5290
+        y: 1710
+        width: 24
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3def0dc3637fb8450800000000000000
+      internalID: 6092234733269352147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defend_SpriteSheet_58
+      rect:
+        serializedVersion: 2
+        x: 5302
+        y: 1567
+        width: 287
+        height: 330
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0380e1703fad473b0800000000000000
+      internalID: -5515542906290698192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defend_SpriteSheet_59
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 1338
+        width: 27
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2091ab890b1c81530800000000000000
+      internalID: 3826020847671974146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defend_SpriteSheet_60
+      rect:
+        serializedVersion: 2
+        x: 186
+        y: 1183
+        width: 287
+        height: 332
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 960ec973f1548dfb0800000000000000
+      internalID: -4622869017116483479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defend_SpriteSheet_61
+      rect:
+        serializedVersion: 2
+        x: 805
+        y: 1345
+        width: 27
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 376b6d617946352e0800000000000000
+      internalID: -2138254797984844173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defend_SpriteSheet_62
+      rect:
+        serializedVersion: 2
+        x: 826
+        y: 1183
+        width: 288
+        height: 329
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b49ede160f969d330800000000000000
+      internalID: 3736133847036586315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defend_SpriteSheet_63
+      rect:
+        serializedVersion: 2
+        x: 1443
+        y: 1355
+        width: 32
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51b2239cba50b3090800000000000000
+      internalID: -8053837273248945387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defend_SpriteSheet_64
+      rect:
+        serializedVersion: 2
+        x: 1469
+        y: 1183
+        width: 287
+        height: 329
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76d1672f002d7cfb0800000000000000
+      internalID: -4627499190590235289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defend_SpriteSheet_65
+      rect:
+        serializedVersion: 2
+        x: 2083
+        y: 1360
+        width: 32
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bba2029da706b3070800000000000000
+      internalID: 8087163636618898107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defend_SpriteSheet_66
+      rect:
+        serializedVersion: 2
+        x: 2109
+        y: 1183
+        width: 287
+        height: 329
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0240cf8b6bcfb4e90800000000000000
+      internalID: -7040255730745867232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defend_SpriteSheet_67
+      rect:
+        serializedVersion: 2
+        x: 2722
+        y: 1183
+        width: 316
+        height: 329
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d77fae63288d45370800000000000000
+      internalID: 8310505266184124285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defend_SpriteSheet_68
+      rect:
+        serializedVersion: 2
+        x: 3362
+        y: 1183
+        width: 316
+        height: 329
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a2f2ac0307929820800000000000000
+      internalID: 2923565147469574821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defend_SpriteSheet_69
+      rect:
+        serializedVersion: 2
+        x: 4002
+        y: 1183
+        width: 316
+        height: 329
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e495cff3e25feab0800000000000000
+      internalID: -4976667924018916122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defend_SpriteSheet_70
+      rect:
+        serializedVersion: 2
+        x: 4642
+        y: 1183
+        width: 316
+        height: 329
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4754e55b1cbb25850800000000000000
+      internalID: 6364355664073868660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defend_SpriteSheet_71
+      rect:
+        serializedVersion: 2
+        x: 5282
+        y: 1183
+        width: 316
+        height: 329
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c453ceb1c639cbbe0800000000000000
+      internalID: -1460130086640667316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defend_SpriteSheet_72
+      rect:
+        serializedVersion: 2
+        x: 5282
+        y: 1336
+        width: 17
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a10c19cf971327600800000000000000
+      internalID: 464488111570796570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defend_SpriteSheet_73
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 1311
+        width: 22
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 610893fdc4adc5900800000000000000
+      internalID: 674654067896188950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defend_SpriteSheet_74
+      rect:
+        serializedVersion: 2
+        x: 817
+        y: 1316
+        width: 22
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32aab86844bc3a1e0800000000000000
+      internalID: -2187681498796414429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defend_SpriteSheet_75
+      rect:
+        serializedVersion: 2
+        x: 1455
+        y: 1323
+        width: 20
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cda2a279be5778e0800000000000000
+      internalID: -1695782584096477758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defend_SpriteSheet_76
+      rect:
+        serializedVersion: 2
+        x: 2092
+        y: 1326
+        width: 20
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 317562a65d573ae60800000000000000
+      internalID: 7972345324845291283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defend_SpriteSheet_77
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 953
+        width: 20
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11d3ff58da3c753a0800000000000000
+      internalID: -6676652772508615407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defend_SpriteSheet_78
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 799
+        width: 312
+        height: 332
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a7745842fccadf70800000000000000
+      internalID: 9212901328707418016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defend_SpriteSheet_79
+      rect:
+        serializedVersion: 2
+        x: 802
+        y: 952
+        width: 20
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b672e530e7a5d6790800000000000000
+      internalID: -7535267104252090517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defend_SpriteSheet_80
+      rect:
+        serializedVersion: 2
+        x: 809
+        y: 799
+        width: 309
+        height: 332
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a29fc05640acf0e90800000000000000
+      internalID: -7057199970842248918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defend_SpriteSheet_81
+      rect:
+        serializedVersion: 2
+        x: 1442
+        y: 951
+        width: 20
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47ab77e9e4ba099a0800000000000000
+      internalID: -6228289930498950540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defend_SpriteSheet_82
+      rect:
+        serializedVersion: 2
+        x: 1451
+        y: 799
+        width: 307
+        height: 332
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b41bd718c38dff60800000000000000
+      internalID: 8069751002734728372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defend_SpriteSheet_83
+      rect:
+        serializedVersion: 2
+        x: 2082
+        y: 948
+        width: 22
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee4a6f8b2335ebdb0800000000000000
+      internalID: -4774287077649505042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defend_SpriteSheet_84
+      rect:
+        serializedVersion: 2
+        x: 2094
+        y: 799
+        width: 304
+        height: 332
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38fb8572b383e8410800000000000000
+      internalID: 1481183154165825411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defend_SpriteSheet_85
+      rect:
+        serializedVersion: 2
+        x: 2723
+        y: 946
+        width: 19
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2100dea27e126fc00800000000000000
+      internalID: 933971249467293714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defend_SpriteSheet_86
+      rect:
+        serializedVersion: 2
+        x: 2730
+        y: 799
+        width: 306
+        height: 332
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77be92d726ba9dca0800000000000000
+      internalID: -5991569389744690313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defend_SpriteSheet_87
+      rect:
+        serializedVersion: 2
+        x: 3364
+        y: 941
+        width: 22
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7318fe990fefb5fa0800000000000000
+      internalID: -5810770584863276745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defend_SpriteSheet_88
+      rect:
+        serializedVersion: 2
+        x: 3378
+        y: 799
+        width: 297
+        height: 332
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3754a48eda8bdd450800000000000000
+      internalID: 6115246926105036147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defend_SpriteSheet_89
+      rect:
+        serializedVersion: 2
+        x: 4005
+        y: 936
+        width: 22
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc3ecde8c0e875350800000000000000
+      internalID: 6005424812709438413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defend_SpriteSheet_90
+      rect:
+        serializedVersion: 2
+        x: 4021
+        y: 799
+        width: 293
+        height: 334
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbc7b04605e02c5d0800000000000000
+      internalID: -3043854659710387011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defend_SpriteSheet_91
+      rect:
+        serializedVersion: 2
+        x: 4648
+        y: 931
+        width: 22
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c59e3d7449bcb8150800000000000000
+      internalID: 5876013976555612508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defend_SpriteSheet_92
+      rect:
+        serializedVersion: 2
+        x: 4662
+        y: 799
+        width: 290
+        height: 334
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da8cb6d6d5e0ff5f0800000000000000
+      internalID: -720841620925462355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defend_SpriteSheet_93
+      rect:
+        serializedVersion: 2
+        x: 5306
+        y: 799
+        width: 283
+        height: 334
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 261e166d19c868e60800000000000000
+      internalID: 7964207549046186338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defend_SpriteSheet_94
+      rect:
+        serializedVersion: 2
+        x: 5290
+        y: 924
+        width: 22
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42fabcb1300f4f200800000000000000
+      internalID: 213058978535157540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defend_SpriteSheet_95
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 534
+        width: 19
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6efee6e72d7445d50800000000000000
+      internalID: 6725079112960896998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defend_SpriteSheet_96
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 415
+        width: 280
+        height: 336
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 899a67f6f6169c310800000000000000
+      internalID: 1425777888278784408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defend_SpriteSheet_97
+      rect:
+        serializedVersion: 2
+        x: 815
+        y: 528
+        width: 19
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a48fcf84b1eafc840800000000000000
+      internalID: 5246603523121805386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defend_SpriteSheet_98
+      rect:
+        serializedVersion: 2
+        x: 824
+        y: 415
+        width: 280
+        height: 334
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ec388a64e0345ef0800000000000000
+      internalID: -120417532434170653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defend_SpriteSheet_99
+      rect:
+        serializedVersion: 2
+        x: 1457
+        y: 518
+        width: 20
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7c78a8f8e42603f0800000000000000
+      internalID: -935019289609995138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defend_SpriteSheet_100
+      rect:
+        serializedVersion: 2
+        x: 1461
+        y: 415
+        width: 281
+        height: 334
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e928cd4dbf52f75b0800000000000000
+      internalID: -5368530467264101730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defend_SpriteSheet_101
+      rect:
+        serializedVersion: 2
+        x: 2100
+        y: 415
+        width: 280
+        height: 336
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f3a246cf17620ab0800000000000000
+      internalID: -5043355246533630984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defend_SpriteSheet_102
+      rect:
+        serializedVersion: 2
+        x: 2100
+        y: 511
+        width: 20
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 753c4ec783812aae0800000000000000
+      internalID: -1539641491714686121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defend_SpriteSheet_103
+      rect:
+        serializedVersion: 2
+        x: 2742
+        y: 415
+        width: 275
+        height: 336
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0d30804fd772bdb0800000000000000
+      internalID: -4777624453943116533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defend_SpriteSheet_104
+      rect:
+        serializedVersion: 2
+        x: 3382
+        y: 415
+        width: 275
+        height: 336
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0eca12cd998639430800000000000000
+      internalID: 3788486721581198560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defend_SpriteSheet_105
+      rect:
+        serializedVersion: 2
+        x: 4022
+        y: 415
+        width: 275
+        height: 336
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9faeedbfce64df20800000000000000
+      internalID: 3446501453369094042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defend_SpriteSheet_106
+      rect:
+        serializedVersion: 2
+        x: 4662
+        y: 415
+        width: 275
+        height: 336
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 256ab019b1d583350800000000000000
+      internalID: 5996645276822775378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defend_SpriteSheet_107
+      rect:
+        serializedVersion: 2
+        x: 5302
+        y: 415
+        width: 275
+        height: 339
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b2da969fcb15c9a0800000000000000
+      internalID: -6213529532488822087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defend_SpriteSheet_108
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 31
+        width: 275
+        height: 339
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6934f8bf1c78f7a90800000000000000
+      internalID: -7313978002607488106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defend_SpriteSheet_109
+      rect:
+        serializedVersion: 2
+        x: 822
+        y: 31
+        width: 275
+        height: 339
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 404a9befd7e900410800000000000000
+      internalID: 1441326144740238340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defend_SpriteSheet_110
+      rect:
+        serializedVersion: 2
+        x: 1462
+        y: 31
+        width: 275
+        height: 336
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7938e95958de48f0800000000000000
+      internalID: -554267825847912069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defend_SpriteSheet_111
+      rect:
+        serializedVersion: 2
+        x: 2102
+        y: 31
+        width: 275
+        height: 336
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b1b87967fc3efbf0800000000000000
+      internalID: -288726292781026892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defend_SpriteSheet_112
+      rect:
+        serializedVersion: 2
+        x: 2742
+        y: 31
+        width: 275
+        height: 336
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 262729e5fa7cb0d90800000000000000
+      internalID: -7130386028991188382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defend_SpriteSheet_113
+      rect:
+        serializedVersion: 2
+        x: 3382
+        y: 31
+        width: 275
+        height: 336
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ea8ea1016133f730800000000000000
+      internalID: 4031620384136530657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defend_SpriteSheet_114
+      rect:
+        serializedVersion: 2
+        x: 4022
+        y: 31
+        width: 275
+        height: 336
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2b33ac512aaaaaa0800000000000000
+      internalID: -6148915280956146897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defend_SpriteSheet_115
+      rect:
+        serializedVersion: 2
+        x: 4662
+        y: 31
+        width: 275
+        height: 336
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9044a8f7ccf748470800000000000000
+      internalID: 8395976121615270921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defend_SpriteSheet_116
+      rect:
+        serializedVersion: 2
+        x: 5301
+        y: 31
+        width: 277
+        height: 334
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57f1afccf40a6aa40800000000000000
+      internalID: 5379163069542440821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      defend_SpriteSheet_0: 2839060674835093259
+      defend_SpriteSheet_1: -8463584272194553522
+      defend_SpriteSheet_10: -3816603727885722194
+      defend_SpriteSheet_100: -5368530467264101730
+      defend_SpriteSheet_101: -5043355246533630984
+      defend_SpriteSheet_102: -1539641491714686121
+      defend_SpriteSheet_103: -4777624453943116533
+      defend_SpriteSheet_104: 3788486721581198560
+      defend_SpriteSheet_105: 3446501453369094042
+      defend_SpriteSheet_106: 5996645276822775378
+      defend_SpriteSheet_107: -6213529532488822087
+      defend_SpriteSheet_108: -7313978002607488106
+      defend_SpriteSheet_109: 1441326144740238340
+      defend_SpriteSheet_11: -4769913276422447545
+      defend_SpriteSheet_110: -554267825847912069
+      defend_SpriteSheet_111: -288726292781026892
+      defend_SpriteSheet_112: -7130386028991188382
+      defend_SpriteSheet_113: 4031620384136530657
+      defend_SpriteSheet_114: -6148915280956146897
+      defend_SpriteSheet_115: 8395976121615270921
+      defend_SpriteSheet_116: 5379163069542440821
+      defend_SpriteSheet_12: 6058283625279423590
+      defend_SpriteSheet_13: 6865407648697272411
+      defend_SpriteSheet_14: -2381986418519774707
+      defend_SpriteSheet_15: -1898563992331660162
+      defend_SpriteSheet_16: 4025533050714174917
+      defend_SpriteSheet_17: 3120190749843741883
+      defend_SpriteSheet_18: 7042916392714932607
+      defend_SpriteSheet_19: 5049238605551678022
+      defend_SpriteSheet_2: -9201540039582264965
+      defend_SpriteSheet_20: -1530001399631154158
+      defend_SpriteSheet_21: 8670959905698291994
+      defend_SpriteSheet_22: 5392390824431419140
+      defend_SpriteSheet_23: -8441260505205427752
+      defend_SpriteSheet_24: -6007976259892038403
+      defend_SpriteSheet_25: -1099022296695829267
+      defend_SpriteSheet_26: -6181192408720040271
+      defend_SpriteSheet_27: 8164925321298576676
+      defend_SpriteSheet_28: 8103352944266441898
+      defend_SpriteSheet_29: 6526320280610589896
+      defend_SpriteSheet_3: 1878848759350060659
+      defend_SpriteSheet_30: -5037618403897528450
+      defend_SpriteSheet_31: 8707182712353301187
+      defend_SpriteSheet_32: -8299365519625490082
+      defend_SpriteSheet_33: 875622956705931194
+      defend_SpriteSheet_34: 1386488608549249037
+      defend_SpriteSheet_35: 5958467998037558366
+      defend_SpriteSheet_36: 3369659523294279968
+      defend_SpriteSheet_37: -8140449156906627196
+      defend_SpriteSheet_38: -1170935347047777384
+      defend_SpriteSheet_39: -7179041560621559801
+      defend_SpriteSheet_4: -799575558143511856
+      defend_SpriteSheet_40: 6168645815421895132
+      defend_SpriteSheet_41: -859331065635394234
+      defend_SpriteSheet_42: 6963026468735623007
+      defend_SpriteSheet_43: -7201557226989837574
+      defend_SpriteSheet_44: -7538296419937980074
+      defend_SpriteSheet_45: -7588530803111675830
+      defend_SpriteSheet_46: -7841701290582954125
+      defend_SpriteSheet_47: 4568539662184885755
+      defend_SpriteSheet_48: -6333095708110210529
+      defend_SpriteSheet_49: 42221050242852003
+      defend_SpriteSheet_5: -151473251594154252
+      defend_SpriteSheet_50: -783948200499731445
+      defend_SpriteSheet_51: -1102007399710106724
+      defend_SpriteSheet_52: -3362829063575651194
+      defend_SpriteSheet_53: -945206126576708809
+      defend_SpriteSheet_54: -3723673976339452767
+      defend_SpriteSheet_55: 1083353892151955804
+      defend_SpriteSheet_56: -5368195538800937500
+      defend_SpriteSheet_57: 6092234733269352147
+      defend_SpriteSheet_58: -5515542906290698192
+      defend_SpriteSheet_59: 3826020847671974146
+      defend_SpriteSheet_6: 3592338178983750539
+      defend_SpriteSheet_60: -4622869017116483479
+      defend_SpriteSheet_61: -2138254797984844173
+      defend_SpriteSheet_62: 3736133847036586315
+      defend_SpriteSheet_63: -8053837273248945387
+      defend_SpriteSheet_64: -4627499190590235289
+      defend_SpriteSheet_65: 8087163636618898107
+      defend_SpriteSheet_66: -7040255730745867232
+      defend_SpriteSheet_67: 8310505266184124285
+      defend_SpriteSheet_68: 2923565147469574821
+      defend_SpriteSheet_69: -4976667924018916122
+      defend_SpriteSheet_7: -3495438914744859375
+      defend_SpriteSheet_70: 6364355664073868660
+      defend_SpriteSheet_71: -1460130086640667316
+      defend_SpriteSheet_72: 464488111570796570
+      defend_SpriteSheet_73: 674654067896188950
+      defend_SpriteSheet_74: -2187681498796414429
+      defend_SpriteSheet_75: -1695782584096477758
+      defend_SpriteSheet_76: 7972345324845291283
+      defend_SpriteSheet_77: -6676652772508615407
+      defend_SpriteSheet_78: 9212901328707418016
+      defend_SpriteSheet_79: -7535267104252090517
+      defend_SpriteSheet_8: -4940116778652881682
+      defend_SpriteSheet_80: -7057199970842248918
+      defend_SpriteSheet_81: -6228289930498950540
+      defend_SpriteSheet_82: 8069751002734728372
+      defend_SpriteSheet_83: -4774287077649505042
+      defend_SpriteSheet_84: 1481183154165825411
+      defend_SpriteSheet_85: 933971249467293714
+      defend_SpriteSheet_86: -5991569389744690313
+      defend_SpriteSheet_87: -5810770584863276745
+      defend_SpriteSheet_88: 6115246926105036147
+      defend_SpriteSheet_89: 6005424812709438413
+      defend_SpriteSheet_9: -5243133292489979102
+      defend_SpriteSheet_90: -3043854659710387011
+      defend_SpriteSheet_91: 5876013976555612508
+      defend_SpriteSheet_92: -720841620925462355
+      defend_SpriteSheet_93: 7964207549046186338
+      defend_SpriteSheet_94: 213058978535157540
+      defend_SpriteSheet_95: 6725079112960896998
+      defend_SpriteSheet_96: 1425777888278784408
+      defend_SpriteSheet_97: 5246603523121805386
+      defend_SpriteSheet_98: -120417532434170653
+      defend_SpriteSheet_99: -935019289609995138
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

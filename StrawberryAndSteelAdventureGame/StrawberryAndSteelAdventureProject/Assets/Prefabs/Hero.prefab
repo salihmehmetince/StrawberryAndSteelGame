@@ -25,7 +25,7 @@ Transform:
   m_GameObject: {fileID: 3833895415885812081}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: -1.2, z: 0}
+  m_LocalPosition: {x: 0, y: -1.52, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -47,6 +47,8 @@ GameObject:
   - component: {fileID: 6877844145541654734}
   - component: {fileID: 4726180096080341893}
   - component: {fileID: 883247984602243266}
+  - component: {fileID: 4954663666696684734}
+  - component: {fileID: 3317654126890737403}
   m_Layer: 0
   m_Name: Hero
   m_TagString: Player
@@ -64,7 +66,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: -3.7500002, y: -3.29, z: 0}
-  m_LocalScale: {x: 0.7, y: 0.7, z: 1}
+  m_LocalScale: {x: 0.5, y: 0.5, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 7095275095973124711}
@@ -141,12 +143,12 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 7
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 8952162519530382178, guid: 564054cef7f5365498397178ee06e075, type: 3}
+  m_Sprite: {fileID: 21300000, guid: fb91504e4b90e3541ac3de0c9a2c9908, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
-  m_Size: {x: 0.87, y: 1.5}
+  m_Size: {x: 6.4, y: 3.84}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
@@ -185,8 +187,8 @@ CapsuleCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0.026569128, y: 0.0023013353}
-  m_Size: {x: 0.94398546, y: 2.5000172}
+  m_Offset: {x: 0.026569128, y: -0.004946232}
+  m_Size: {x: 0.94398546, y: 3.2135797}
   m_Direction: 0
 --- !u!50 &5312671483842135993
 Rigidbody2D:
@@ -257,7 +259,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9b0c6e76a25d0144db373b6dee4f85c6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerMovement
-  moveSpeed: 5
   jumpForce: 13
   groundCheck: {fileID: 7095275095973124711}
   groundCheckRadius: 0.15
@@ -266,6 +267,7 @@ MonoBehaviour:
     m_Bits: 8
   inputHandler: {fileID: 883247984602243266}
   animator: {fileID: 7811618984741860344}
+  swordAttack: {fileID: 3317654126890737403}
 --- !u!114 &883247984602243266
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -278,3 +280,44 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 551da413438bd4b43861fd0add64fe3a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerInputHandler
+--- !u!114 &4954663666696684734
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8380566823044202087}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b98688bc3bb3eac46b577f330c3468a6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerDashAfterimage
+  afterimageCount: 3
+  spawnInterval: 0.07
+  fadeDuration: 0.18
+  initialAlpha: 0.55
+--- !u!114 &3317654126890737403
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8380566823044202087}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f292b0293fd6e844d83e5271f475dafd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerSwordAttack
+  animator: {fileID: 7811618984741860344}
+  inputHandler: {fileID: 883247984602243266}
+  playerMovement: {fileID: 4726180096080341893}
+  attackAnimationName: Transformation1AttackWithSword2
+  attackParameterName: IsSwordAttack
+  attackBoxSize: {x: 1.5, y: 1}
+  attackOffset: {x: 1, y: 0}
+  attackTargetLayers:
+    serializedVersion: 2
+    m_Bits: 769
+  obstructionLayers:
+    serializedVersion: 2
+    m_Bits: 1160
