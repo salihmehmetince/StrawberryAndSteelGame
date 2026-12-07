@@ -11,6 +11,8 @@ public class EnemyDialogue : MonoBehaviour
     private AudioSource audioSource;
     private AudioClip currentDialogueClip;
 
+    public bool IsPlaying => audioSource != null && audioSource.isPlaying;
+
     private void Awake()
     {
         audioSource = GetComponent<AudioSource>();
@@ -32,37 +34,22 @@ public class EnemyDialogue : MonoBehaviour
         }
 
         AudioClip dialogueClip = GetDialogueClip(state);
+
         if (dialogueClip == null)
             dialogueClip = audioDefinition.DefaultAudio;
 
         if (dialogueClip == null)
         {
             if (debugLogs)
-                Debug.Log($"[EnemyDialogue] State={state}; no audio clip configured.", this);
+                Debug.LogWarning($"[EnemyDialogue] State={state}; no audio clip configured.", this);
             return;
         }
 
         if (audioSource.isPlaying)
         {
             if (!interruptCurrent)
-            {
-                if (debugLogs)
-                {
-                    string playingName = currentDialogueClip != null
-                        ? currentDialogueClip.name
-                        : "unknown";
-                    Debug.Log($"[EnemyDialogue] State={state}; keeping current SFX='{playingName}'.", this);
-                }
                 return;
-            }
 
-            if (debugLogs)
-            {
-                string playingName = currentDialogueClip != null
-                    ? currentDialogueClip.name
-                    : "unknown";
-                Debug.Log($"[EnemyDialogue] interrupt SFX='{playingName}' for State={state}.", this);
-            }
             audioSource.Stop();
         }
 
@@ -75,14 +62,6 @@ public class EnemyDialogue : MonoBehaviour
 
     public void StopSpeaking()
     {
-        if (audioSource.isPlaying && debugLogs)
-        {
-            string playingName = currentDialogueClip != null
-                ? currentDialogueClip.name
-                : "unknown";
-            Debug.Log($"[EnemyDialogue] SFX='{playingName}' stopped.", this);
-        }
-
         audioSource.Stop();
         currentDialogueClip = null;
     }

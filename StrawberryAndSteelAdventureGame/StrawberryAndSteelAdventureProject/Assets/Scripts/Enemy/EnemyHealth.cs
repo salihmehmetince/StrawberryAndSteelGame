@@ -1,4 +1,6 @@
 
+using System;
+using System.Collections;
 using UnityEngine;
 
 public class EnemyHealth : MonoBehaviour
@@ -6,18 +8,29 @@ public class EnemyHealth : MonoBehaviour
     [Header("References")]
     [SerializeField] private EnemyDefinition enemyDefinition;
     [SerializeField] private Animator animator;
+    [SerializeField] private EnemyDialogue enemyDialogue;
+
+    [Header("Death Effect")]
+    [SerializeField] private int blinkCount = 3;
+    [SerializeField] private float blinkInterval = 0.15f;
 
     private EnemyAnimationController animationController;
+    private SpriteRenderer[] spriteRenderers;
 
     public float CurrentHealth { get; private set; }
     public float MaxHealth => enemyDefinition.MaxHealth;
-
     public bool IsDead { get; private set; }
+
+    public event Action<float, float> OnHealthChanged;
+    public event Action<int, bool> OnDamageReceived;
 
     private void Awake()
     {
         if (animator == null)
             animator = GetComponentInChildren<Animator>();
+
+        if (enemyDialogue == null)
+            enemyDialogue = GetComponentInChildren<EnemyDialogue>(true);
 
         if (enemyDefinition == null)
         {
@@ -26,18 +39,37 @@ public class EnemyHealth : MonoBehaviour
             return;
         }
 
+        if (enemyDialogue == null)
+            Debug.LogWarning("EnemyHealth: EnemyDialogue not found!", this);
+
+        spriteRenderers = GetComponentsInChildren<SpriteRenderer>();
+
         CurrentHealth = enemyDefinition.MaxHealth;
 
         if (animator != null)
             animationController = new EnemyAnimationController(animator);
     }
 
+    private void Start()
+    {
+        OnHealthChanged?.Invoke(CurrentHealth, MaxHealth);
+    }
+
+    // Mevcut tek parametreli çaðrýlarla uyumluluk.
     public void TakeDamage(int damage)
+    {
+        TakeDamage(damage, false);
+    }
+
+    public void TakeDamage(int damage, bool isCritical)
     {
         if (IsDead || damage <= 0)
             return;
 
         CurrentHealth = Mathf.Max(0, CurrentHealth - damage);
+
+        OnDamageReceived?.Invoke(damage, isCritical);
+        OnHealthChanged?.Invoke(CurrentHealth, MaxHealth);
 
         if (CurrentHealth == 0)
         {
@@ -54,6 +86,8 @@ public class EnemyHealth : MonoBehaviour
             return;
 
         CurrentHealth = Mathf.Min(MaxHealth, CurrentHealth + amount);
+
+        OnHealthChanged?.Invoke(CurrentHealth, MaxHealth);
     }
 
     private void Die()
@@ -64,5 +98,37 @@ public class EnemyHealth : MonoBehaviour
         IsDead = true;
 
         animationController?.PlayDeath();
+
+        enemyDialogue?.Speak(EnemyState.Death, true);
+
+        StartCoroutine(DeathEffect());
+    }
+
+    private IEnumerator DeathEffect()
+    {
+        for (int i = 0; i < blinkCount; i++)
+        {
+            SetSpriteVisibility(false);
+            yield return new WaitForSeconds(blinkInterval);
+
+            SetSpriteVisibility(true);
+            yield return new WaitForSeconds(blinkInterval);
+        }
+
+        SetSpriteVisibility(false);
+
+        while (enemyDialogue != null && enemyDialogue.IsPlaying)
+            yield return null;
+
+        Destroy(gameObject);
+    }
+
+    private void SetSpriteVisibility(bool visible)
+    {
+        foreach (SpriteRenderer spriteRenderer in spriteRenderers)
+        {
+            if (spriteRenderer != null)
+                spriteRenderer.enabled = visible;
+        }
     }
 }

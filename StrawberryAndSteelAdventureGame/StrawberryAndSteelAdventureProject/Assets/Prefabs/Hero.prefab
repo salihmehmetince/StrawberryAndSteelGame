@@ -9,7 +9,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 7095275095973124711}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: GroundCheck
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -49,7 +49,7 @@ GameObject:
   - component: {fileID: 883247984602243266}
   - component: {fileID: 4954663666696684734}
   - component: {fileID: 3317654126890737403}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Hero
   m_TagString: Player
   m_Icon: {fileID: 0}
@@ -311,8 +311,12 @@ MonoBehaviour:
   animator: {fileID: 7811618984741860344}
   inputHandler: {fileID: 883247984602243266}
   playerMovement: {fileID: 4726180096080341893}
-  attackAnimationName: Transformation1AttackWithSword2
+  attackStateName: Transformation1AttackWithSword2
   attackParameterName: IsSwordAttack
+  animatorLayer: 0
+  speedMultiplierParameter: 
+  finishNormalizedTime: 0.95
+  stateEnterTimeout: 0.5
   attackBoxSize: {x: 1.5, y: 1}
   attackOffset: {x: 1, y: 0}
   attackTargetLayers:
@@ -321,3 +325,6 @@ MonoBehaviour:
   obstructionLayers:
     serializedVersion: 2
     m_Bits: 1160
+  obstructionRayOriginOffset: {x: 0, y: 0.5}
+  useTimedHitFallback: 1
+  hitNormalizedTime: 0.5

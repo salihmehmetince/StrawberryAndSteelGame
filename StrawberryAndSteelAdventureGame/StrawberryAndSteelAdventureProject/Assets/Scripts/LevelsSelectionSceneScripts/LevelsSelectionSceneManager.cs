@@ -84,9 +84,13 @@ public class LevelsSelectionSceneManager : MonoBehaviour
                 continue;
             }
 
-            // Kilit kontrolü
-            level.LevelButton.interactable =
-                levelNumber <= lastUnlockedLevel;
+            bool isUnlocked = levelNumber <= lastUnlockedLevel;
+
+            // Kilitli butonlar týklanamaz ancak görselleri deðiþmez.
+            if (!isUnlocked)
+                level.LevelButton.transition = Selectable.Transition.None;
+
+            level.LevelButton.interactable = isUnlocked;
 
             if (levelNumber < lastUnlockedLevel)
             {

@@ -525,9 +525,9 @@ MonoBehaviour:
   m_DynamicOriginRange: 100
   m_ControlPath: <Gamepad>/leftStick
   m_Behaviour: 0
-  m_UseIsolatedInputActions: 0
+  m_UseIsolatedInputActions: 1
   m_PointerDownAction:
-    m_Name: 
+    m_Name: Pointer Down
     m_Type: 0
     m_ExpectedControlType: 
     m_Id: 80004fbb-fecf-486f-ad5c-65a983f3ebb9
@@ -537,7 +537,7 @@ MonoBehaviour:
     m_Flags: 0
     m_Priority: 0
   m_PointerMoveAction:
-    m_Name: 
+    m_Name: Pointer Move
     m_Type: 0
     m_ExpectedControlType: 
     m_Id: eb434abe-551f-46fa-bca9-37734417697b

@@ -464,6 +464,17 @@
                 },
                 {
                     "name": "",
+                    "id": "db010f67-c828-4620-8208-9c747faf7009",
+                    "path": "<Touchscreen>/primaryTouch/position",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Point",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
                     "id": "42577e06-6457-4113-a177-3c6b96e6dc15",
                     "path": "<Mouse>/leftButton",
                     "interactions": "",
@@ -477,6 +488,17 @@
                     "name": "",
                     "id": "2dc17de6-16f7-43e1-88bb-8dbd2f5f4d2a",
                     "path": "<Gamepad>/buttonSouth",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Click",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "6733e15b-b28b-4ea1-a61e-46eed5a1fd31",
+                    "path": "<Touchscreen>/Press",
                     "interactions": "",
                     "processors": "",
                     "groups": "",

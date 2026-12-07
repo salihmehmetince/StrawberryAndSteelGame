@@ -19,6 +19,6 @@ MonoBehaviour:
   manaMultiplier: 1
   damageMultiplier: 2
   speedMultiplier: 1
-  movementSpeed: 6
+  movementSpeed: 0.5
   speedReductionPerSecond: 1
   lifetime: 5
