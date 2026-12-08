@@ -8,7 +8,7 @@ public class EnemyDamageNumber : MonoBehaviour
     [SerializeField] private TMP_Text damageText;
 
     [Header("Animation")]
-    [SerializeField] private float duration = 0.8f;
+    [SerializeField] private float duration = 1.2f;
     [SerializeField] private float riseDistance = 45f;
 
     [Header("Normal Hit")]
@@ -21,12 +21,14 @@ public class EnemyDamageNumber : MonoBehaviour
 
     private RectTransform rectTransform;
     private Vector2 startPosition;
+    private Vector3 initialLocalScale;
     private Color initialColor;
     private float elapsed;
 
     private void Awake()
     {
         rectTransform = GetComponent<RectTransform>();
+        initialLocalScale = transform.localScale;
 
         if (damageText == null)
             damageText = GetComponentInChildren<TMP_Text>();
@@ -35,7 +37,24 @@ public class EnemyDamageNumber : MonoBehaviour
         {
             Debug.LogError("EnemyDamageNumber: TMP_Text reference is missing!", this);
             enabled = false;
+            return;
         }
+
+        damageText.isRightToLeftText = false;
+    }
+
+    private void LateUpdate()
+    {
+        if (transform.parent == null)
+            return;
+
+        float direction = transform.parent.lossyScale.x < 0f ? -1f : 1f;
+
+        transform.localScale = new Vector3(
+            Mathf.Abs(initialLocalScale.x) * direction,
+            initialLocalScale.y,
+            initialLocalScale.z
+        );
     }
 
     public void Initialize(int damage, bool isCritical)
@@ -43,8 +62,10 @@ public class EnemyDamageNumber : MonoBehaviour
         if (damageText == null)
             return;
 
+        damageText.isRightToLeftText = false;
+
         damageText.text = isCritical
-            ? damage + "\nKRÝTÝK!"
+            ? damage + "\nCRITICAL!"
             : damage.ToString();
 
         damageText.color = isCritical ? criticalColor : normalColor;
