@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 41a008ffe0dd354469f7eee0e61ed014, type: 3}
+  m_Name: Steel
+  m_EditorClassIdentifier: Assembly-CSharp::ExitCharacterDefinition
+  characterName: Steel
+  characterIcon: {fileID: 21300000, guid: ee370fa86eab9064f8158431fe2f7b0c, type: 3}
+  exitVideo: {fileID: 32900000, guid: 27c5d115ff1841c4e9d283616404f2be, type: 3}
+  farewellMessages:
+  - I will never bow. NEVER!
+  - These chains won't hold me forever. I swear!
+  - I refuse to die in this prison!
+  - I will break free, no matter the cost!
+  - My fight isn't over. Not yet!

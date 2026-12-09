@@ -33,6 +33,9 @@ public class MainMenuExitController : MonoBehaviour
     [SerializeField] private float MessageChangeInterval = 2f;
     [SerializeField] private float TransitionDuration = 0.25f;
 
+    [Header("Music")]
+    [SerializeField] private MainMenuMusicPlayer MusicPlayer;
+
     private ExitCharacterDefinition lastSelectedCharacter;
     private RenderTexture videoRenderTexture;
 
@@ -95,6 +98,9 @@ public class MainMenuExitController : MonoBehaviour
     {
         GameExitPanel.SetActive(true);
 
+        if (MusicPlayer != null)
+            MusicPlayer.PlayExitPanelMusic();
+
         SelectRandomCharacter();
     }
 
@@ -106,6 +112,9 @@ public class MainMenuExitController : MonoBehaviour
         VideoDisplay.clip = null;
 
         GameExitPanel.SetActive(false);
+
+        if (MusicPlayer != null)
+            MusicPlayer.ResumeMainMenuMusic();
     }
 
     private void SelectRandomCharacter()

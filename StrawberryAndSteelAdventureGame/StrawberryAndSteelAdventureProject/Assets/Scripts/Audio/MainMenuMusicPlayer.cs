@@ -7,10 +7,16 @@ public class MainMenuMusicPlayer : MonoBehaviour
     [Header("Background Music")]
     [SerializeField] private AudioClip[] musicClips;
 
+    [Header("Exit Panel Music")]
+    [SerializeField] private AudioClip[] exitMusicClips;
+
     private AudioSource audioSource;
     private int[] musicOrder;
     private int currentMusicIndex;
     private int lastMusicIndex = -1;
+    private int lastExitMusicIndex = -1;
+
+    private bool isPlayingExitMusic;
 
     private void Awake()
     {
@@ -26,7 +32,7 @@ public class MainMenuMusicPlayer : MonoBehaviour
 
         if (musicClips == null || musicClips.Length == 0)
         {
-            Debug.LogWarning("Herhangi bir müzik eklenmemiþ.");
+            Debug.LogWarning("Herhangi bir ana menü müziði eklenmemiþ.");
             return;
         }
 
@@ -36,6 +42,9 @@ public class MainMenuMusicPlayer : MonoBehaviour
 
     private void Update()
     {
+        if (isPlayingExitMusic)
+            return;
+
         if (musicClips == null || musicClips.Length == 0)
             return;
 
@@ -144,5 +153,65 @@ public class MainMenuMusicPlayer : MonoBehaviour
 
         audioSource.clip = selectedMusic;
         audioSource.Play();
+    }
+
+    public void PlayExitPanelMusic()
+    {
+        if (exitMusicClips == null || exitMusicClips.Length == 0)
+        {
+            Debug.LogWarning("Exit Panel için herhangi bir müzik eklenmemiþ.");
+            return;
+        }
+
+        int selectedIndex = GetRandomExitMusicIndex();
+
+        if (selectedIndex == -1)
+        {
+            Debug.LogWarning("Exit Panel müzik listesindeki tüm klipler boþ.");
+            return;
+        }
+
+        isPlayingExitMusic = true;
+
+        audioSource.Stop();
+        audioSource.clip = exitMusicClips[selectedIndex];
+        audioSource.Play();
+
+        lastExitMusicIndex = selectedIndex;
+    }
+
+    private int GetRandomExitMusicIndex()
+    {
+        int validCount = 0;
+
+        for (int i = 0; i < exitMusicClips.Length; i++)
+        {
+            if (exitMusicClips[i] != null)
+                validCount++;
+        }
+
+        if (validCount == 0)
+            return -1;
+
+        int selectedIndex;
+
+        do
+        {
+            selectedIndex = Random.Range(0, exitMusicClips.Length);
+        }
+        while (exitMusicClips[selectedIndex] == null ||
+               (validCount > 1 && selectedIndex == lastExitMusicIndex));
+
+        return selectedIndex;
+    }
+
+    public void ResumeMainMenuMusic()
+    {
+        if (!isPlayingExitMusic)
+            return;
+
+        isPlayingExitMusic = false;
+        audioSource.Stop();
+        PlayNextMusic();
     }
 }

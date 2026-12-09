@@ -8487,6 +8487,8 @@ MonoBehaviour:
   CancelButton: {fileID: 551678819}
   ExitCharacters:
   - {fileID: 11400000, guid: 2d90ae5856befcc4284d39503b55bbd0, type: 2}
+  - {fileID: 11400000, guid: db15ab4ba70c7fe4f882981933fac948, type: 2}
+  - {fileID: 11400000, guid: 7b1420d6dbaa5614fa597cec4230955a, type: 2}
   VideoDisplay: {fileID: 221782592}
   VideoRawImage: {fileID: 221782590}
   CharacterIcon: {fileID: 702729680}
@@ -8495,6 +8497,7 @@ MonoBehaviour:
   SpeechText: {fileID: 486601566}
   MessageChangeInterval: 2
   TransitionDuration: 0.25
+  MusicPlayer: {fileID: 1928570011}
 --- !u!1 &928220607
 GameObject:
   m_ObjectHideFlags: 0
@@ -16380,6 +16383,12 @@ MonoBehaviour:
   - {fileID: 8300000, guid: faae74f7e63621f42a3a234ca29a60f1, type: 3}
   - {fileID: 8300000, guid: febd2c6460b964020a21d8b7eb5a3880, type: 3}
   - {fileID: 8300000, guid: f29fd9080df8842c491fabe35bff9389, type: 3}
+  exitMusicClips:
+  - {fileID: 8300000, guid: a931fc24ca2b9c341ab2d961a5a5240f, type: 3}
+  - {fileID: 8300000, guid: b85e293f85723d64683a23d48250b560, type: 3}
+  - {fileID: 8300000, guid: 4c6b3e1546d1a2740b0458441fb31acb, type: 3}
+  - {fileID: 8300000, guid: 9291ce6939cdc554f80243f37024ff87, type: 3}
+  - {fileID: 8300000, guid: 9249668a145e344ed898d6f44be7cafa, type: 3}
 --- !u!82 &1928570012
 AudioSource:
   m_ObjectHideFlags: 0
@@ -17627,7 +17636,7 @@ RectTransform:
   m_AnchorMin: {x: 0, y: 0.5}
   m_AnchorMax: {x: 0, y: 0.5}
   m_AnchoredPosition: {x: 75, y: 50}
-  m_SizeDelta: {x: 100, y: 25}
+  m_SizeDelta: {x: 200, y: 25}
   m_Pivot: {x: 0, y: 0.5}
 --- !u!114 &2054388708
 MonoBehaviour:
