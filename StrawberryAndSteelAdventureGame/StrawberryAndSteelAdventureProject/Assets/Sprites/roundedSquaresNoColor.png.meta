@@ -1,0 +1,390 @@
+fileFormatVersion: 2
+guid: 67819e0483758d944be0978f1bdb36cf
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7031825608424657104
+    second: roundedSquaresNoColor_0
+  - first:
+      213: 3005423775477567125
+    second: roundedSquaresNoColor_1
+  - first:
+      213: 2920155134513023806
+    second: roundedSquaresNoColor_2
+  - first:
+      213: 5750573188647860355
+    second: roundedSquaresNoColor_3
+  - first:
+      213: 2294524529542613043
+    second: roundedSquaresNoColor_4
+  - first:
+      213: 5552750613569267146
+    second: roundedSquaresNoColor_5
+  - first:
+      213: 4687286830566684352
+    second: roundedSquaresNoColor_6
+  - first:
+      213: 850259510500545455
+    second: roundedSquaresNoColor_7
+  - first:
+      213: 1625979619485927125
+    second: roundedSquaresNoColor_8
+  - first:
+      213: -4011045572675247507
+    second: roundedSquaresNoColor_9
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: roundedSquaresNoColor_0
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 463
+        width: 229
+        height: 102
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d095a87220169160800000000000000
+      internalID: 7031825608424657104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roundedSquaresNoColor_1
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 463
+        width: 223
+        height: 101
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59e8ad8100965b920800000000000000
+      internalID: 3005423775477567125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roundedSquaresNoColor_2
+      rect:
+        serializedVersion: 2
+        x: 509
+        y: 463
+        width: 226
+        height: 102
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3b8ea98f99768820800000000000000
+      internalID: 2920155134513023806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roundedSquaresNoColor_3
+      rect:
+        serializedVersion: 2
+        x: 750
+        y: 466
+        width: 228
+        height: 97
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 388bd34e8d32ecf40800000000000000
+      internalID: 5750573188647860355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roundedSquaresNoColor_4
+      rect:
+        serializedVersion: 2
+        x: 996
+        y: 463
+        width: 230
+        height: 101
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 338cec717e9c7df10800000000000000
+      internalID: 2294524529542613043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roundedSquaresNoColor_5
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 269
+        width: 226
+        height: 104
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac5e02863455f0d40800000000000000
+      internalID: 5552750613569267146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roundedSquaresNoColor_6
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 272
+        width: 223
+        height: 99
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c63b40c9869c0140800000000000000
+      internalID: 4687286830566684352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roundedSquaresNoColor_7
+      rect:
+        serializedVersion: 2
+        x: 509
+        y: 272
+        width: 226
+        height: 99
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa3584a158abccb00800000000000000
+      internalID: 850259510500545455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roundedSquaresNoColor_8
+      rect:
+        serializedVersion: 2
+        x: 749
+        y: 272
+        width: 231
+        height: 99
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d6cb7f59d3a09610800000000000000
+      internalID: 1625979619485927125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roundedSquaresNoColor_9
+      rect:
+        serializedVersion: 2
+        x: 996
+        y: 272
+        width: 231
+        height: 99
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d62e9c69d47e558c0800000000000000
+      internalID: -4011045572675247507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 9e972cb59c5a27f47a7e813aa5ef8ede
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      roundedSquaresNoColor_0: 7031825608424657104
+      roundedSquaresNoColor_1: 3005423775477567125
+      roundedSquaresNoColor_2: 2920155134513023806
+      roundedSquaresNoColor_3: 5750573188647860355
+      roundedSquaresNoColor_4: 2294524529542613043
+      roundedSquaresNoColor_5: 5552750613569267146
+      roundedSquaresNoColor_6: 4687286830566684352
+      roundedSquaresNoColor_7: 850259510500545455
+      roundedSquaresNoColor_8: 1625979619485927125
+      roundedSquaresNoColor_9: -4011045572675247507
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
