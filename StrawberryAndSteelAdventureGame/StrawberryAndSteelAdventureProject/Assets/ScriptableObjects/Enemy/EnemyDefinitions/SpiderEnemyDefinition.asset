@@ -15,7 +15,7 @@ MonoBehaviour:
   enemyId: enemy_spider
   enemyName: Spider
   description: A small but dangerous spider that attacks intruders.
-  attackDamage: 10
+  attackDamage: 20
   maxHealth: 500
   movementSpeed: 2
   xpReward: 15

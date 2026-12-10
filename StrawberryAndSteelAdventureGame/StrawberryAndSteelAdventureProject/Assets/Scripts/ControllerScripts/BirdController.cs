@@ -115,7 +115,7 @@ public class BirdControl
             birdTrail.GetComponent<ParticleSystemRenderer>();
 
         particleRenderer.renderMode = ParticleSystemRenderMode.Billboard;
-        particleRenderer.sortingOrder = 5;
+        particleRenderer.sortingOrder = 4;
         if (particleRenderer.material != null)
             particleRenderer.material.color = Color.white;
 

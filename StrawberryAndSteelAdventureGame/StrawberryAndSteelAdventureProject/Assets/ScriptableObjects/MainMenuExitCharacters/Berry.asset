@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ExitCharacterDefinition
   characterName: Berry
   characterIcon: {fileID: 21300000, guid: f047c13dc841f9a4187db9e746df6b04, type: 3}
-  exitVideo: {fileID: 32900000, guid: 103711da63ac1b542a1a53d67ea1080c, type: 3}
+  exitVideo: {fileID: 32900000, guid: 0f1d687a0d2f6234d92b0e99bc33bc95, type: 3}
   farewellMessages:
   - Are you gonna leave us in darkness?
   - Ahmet! Please dont leave us. Please.
