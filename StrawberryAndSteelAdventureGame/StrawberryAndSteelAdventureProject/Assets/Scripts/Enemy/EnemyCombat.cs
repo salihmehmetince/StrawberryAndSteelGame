@@ -6,26 +6,41 @@ public class EnemyCombat : MonoBehaviour
     [Header("References")]
     [SerializeField] private EnemyDefinition enemyDefinition;
 
-    private PlayerCharacterSession playerSession;
+    private PlayerHealth playerHealth;
 
-    public void SetPlayerSession(PlayerCharacterSession session)
+    public void SetPlayerHealth(PlayerHealth health)
     {
-        playerSession = session;
+        playerHealth = health;
     }
 
     public void Attack()
     {
-        if (playerSession == null || playerSession.IsDead)
+        ResolvePlayerHealth();
+
+        if (playerHealth == null || playerHealth.IsDead)
             return;
 
-        playerSession.TakeDamage(enemyDefinition.AttackDamage);
+        playerHealth.TakeDamage(enemyDefinition.AttackDamage);
     }
 
     public void SpecialAttack(int damage)
     {
-        if (playerSession == null || playerSession.IsDead || damage <= 0)
+        ResolvePlayerHealth();
+
+        if (playerHealth == null || playerHealth.IsDead || damage <= 0)
             return;
 
-        playerSession.TakeDamage(damage);
+        playerHealth.TakeDamage(damage);
+    }
+
+    private void ResolvePlayerHealth()
+    {
+        if (playerHealth != null)
+            return;
+
+        GameObject player = GameObject.FindGameObjectWithTag("Player");
+
+        if (player != null)
+            playerHealth = player.GetComponent<PlayerHealth>();
     }
 }

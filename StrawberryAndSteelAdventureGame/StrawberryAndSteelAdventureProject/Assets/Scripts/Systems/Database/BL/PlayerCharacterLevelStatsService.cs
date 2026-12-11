@@ -130,6 +130,43 @@ public class PlayerCharacterLevelStatsService
         };
     }
 
+    /// <summary>
+    /// Gets Defense modifiers from equipped body armor slots only:
+    /// helmet, bracers, chest, legs and boots.
+    /// </summary>
+    public float GetEquippedBodyArmorDefense(int playerId)
+    {
+        if (playerId <= 0)
+            return 0f;
+
+        float totalDefense = 0f;
+
+        for (int slotId = 1; slotId <= 5; slotId++)
+        {
+            totalDefense += GetEquipmentModifier(
+                playerId,
+                slotId,
+                StatType.Defense);
+        }
+
+        return Mathf.Max(0f, totalDefense);
+    }
+
+    /// <summary>Gets Defense modifiers from the equipped shield slot only.</summary>
+    public float GetEquippedShieldDefense(int playerId)
+    {
+        if (playerId <= 0)
+            return 0f;
+
+        float shieldDefense = GetEquipmentModifier(
+            playerId,
+            6,
+            StatType.Defense
+        );
+
+        return Mathf.Max(1f, shieldDefense);
+    }
+
     private float GetTotalEquipmentModifier(
         int playerId,
         StatType statType)

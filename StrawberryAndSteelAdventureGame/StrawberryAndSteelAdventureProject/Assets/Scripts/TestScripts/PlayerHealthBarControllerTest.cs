@@ -16,57 +16,59 @@ public class PlayerHealthBarControllerTest : MonoBehaviour
     [SerializeField] private KeyCode testDamageKey = KeyCode.H;
     [SerializeField] private int testDamageAmount = 10;
 
-    private PlayerCharacterSession characterSession;
+    private PlayerHealth playerHealth;
 
     private void OnEnable()
     {
-        GameBootstrapper bootstrapper = GameBootstrapper.Instance;
-
-        if (bootstrapper == null ||
-            bootstrapper.PlayerCharacterSession == null)
-        {
-            Debug.LogError("Player character session not found.");
-            return;
-        }
-
-        characterSession = bootstrapper.PlayerCharacterSession;
-        characterSession.OnStatsChanged += RefreshHealthBar;
-
+        BindPlayerHealth();
         RefreshHealthBar();
-    }
-
-    private void OnDisable()
-    {
-        if (characterSession == null)
-            return;
-
-        characterSession.OnStatsChanged -= RefreshHealthBar;
     }
 
     private void Update()
     {
-        if (characterSession == null)
+        if (playerHealth == null)
+            BindPlayerHealth();
+
+        if (playerHealth == null)
             return;
 
-        if (Keyboard.current != null &&
-            Keyboard.current.hKey.wasPressedThisFrame)
-        {
-            characterSession.TakeDamage(testDamageAmount);
-        }
+        if (Keyboard.current != null && Keyboard.current.hKey.wasPressedThisFrame)
+            playerHealth.TakeDamage(testDamageAmount);
+    }
+
+    private void OnDisable()
+    {
+        if (playerHealth == null)
+            return;
+
+        playerHealth.OnHealthChanged -= RefreshHealthBar;
+    }
+
+    private void BindPlayerHealth()
+    {
+        GameObject player = GameObject.FindGameObjectWithTag("Player");
+
+        if (player == null)
+            return;
+
+        PlayerHealth health = player.GetComponent<PlayerHealth>();
+
+        if (health == null)
+            return;
+
+        playerHealth = health;
+        playerHealth.OnHealthChanged += RefreshHealthBar;
     }
 
     private void RefreshHealthBar()
     {
-        if (characterSession == null)
-            return;
-
         float healthPercentage = 0f;
 
-        if (characterSession.MaxHealth > 0)
+        if (playerHealth != null && playerHealth.MaxHealth > 0)
         {
             healthPercentage = Mathf.Clamp01(
-                (float)characterSession.CurrentHealth /
-                characterSession.MaxHealth
+                (float)playerHealth.CurrentHealth /
+                playerHealth.MaxHealth
             );
         }
 

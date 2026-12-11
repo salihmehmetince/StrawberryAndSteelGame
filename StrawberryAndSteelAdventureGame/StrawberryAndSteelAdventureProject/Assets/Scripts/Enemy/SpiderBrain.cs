@@ -106,7 +106,7 @@ public sealed class SpiderBrain : MonoBehaviour
             specialAttackMinimumInterval,
             specialAttackMaximumInterval);
 
-        BindPlayerSession();
+        BindPlayerHealth();
         StartPatrol();
         SetState(EnemyState.Patrol);
         PlayAnimation(BrainAnimation.Run);
@@ -145,7 +145,7 @@ public sealed class SpiderBrain : MonoBehaviour
             return;
         }
 
-        BindPlayerSession();
+        BindPlayerHealth();
 
         float dt = Time.deltaTime;
         attackTimer = Mathf.Max(0f, attackTimer - dt);
@@ -281,12 +281,22 @@ public sealed class SpiderBrain : MonoBehaviour
         UpdateStateAudio();
     }
 
-    private void BindPlayerSession()
+    private void BindPlayerHealth()
     {
-        GameBootstrapper bootstrapper = GameBootstrapper.Instance;
+        Transform player = detection != null ? detection.PlayerTransform : null;
 
-        if (bootstrapper != null && bootstrapper.PlayerCharacterSession != null)
-            combat?.SetPlayerSession(bootstrapper.PlayerCharacterSession);
+        if (player == null || combat == null)
+            return;
+
+        PlayerHealth playerHealth = player.GetComponent<PlayerHealth>();
+
+        if (playerHealth == null)
+            playerHealth = player.GetComponentInChildren<PlayerHealth>();
+
+        if (playerHealth == null)
+            playerHealth = player.GetComponentInParent<PlayerHealth>();
+
+        combat.SetPlayerHealth(playerHealth);
     }
 
     private void StopMoving()

@@ -11,48 +11,56 @@ public class PlayerHealthBarController : MonoBehaviour
     [Header("Health Percentage")]
     [SerializeField] private TextMeshProUGUI healthPercentageText;
 
-    private PlayerCharacterSession characterSession;
+    private PlayerHealth playerHealth;
 
     private void OnEnable()
     {
-        GameBootstrapper bootstrapper = GameBootstrapper.Instance;
-
-        if (bootstrapper == null ||
-            bootstrapper.PlayerCharacterSession == null)
-        {
-            Debug.LogError("Player character session not found.");
-            return;
-        }
-
-        characterSession = bootstrapper.PlayerCharacterSession;
-
-        characterSession.OnStatsChanged += RefreshHealthBar;
-
+        BindPlayerHealth();
         RefreshHealthBar();
+    }
+
+    private void Update()
+    {
+        if (playerHealth == null)
+            BindPlayerHealth();
     }
 
     private void OnDisable()
     {
-        if (characterSession == null)
+        if (playerHealth == null)
             return;
 
-        characterSession.OnStatsChanged -= RefreshHealthBar;
+        playerHealth.OnHealthChanged -= RefreshHealthBar;
+    }
+
+    private void BindPlayerHealth()
+    {
+        GameObject player = GameObject.FindGameObjectWithTag("Player");
+
+        if (player == null)
+            return;
+
+        PlayerHealth health = player.GetComponent<PlayerHealth>();
+
+        if (health == null)
+            return;
+
+        if (playerHealth != null)
+            playerHealth.OnHealthChanged -= RefreshHealthBar;
+
+        playerHealth = health;
+        playerHealth.OnHealthChanged += RefreshHealthBar;
+        RefreshHealthBar();
     }
 
     private void RefreshHealthBar()
     {
-        if (characterSession == null)
-            return;
-
         float healthPercentage = 0f;
 
-        if (characterSession.MaxHealth > 0)
+        if (playerHealth != null && playerHealth.MaxHealth > 0)
         {
-            healthPercentage =
-                Mathf.Clamp01(
-                    (float)characterSession.CurrentHealth /
-                    characterSession.MaxHealth
-                );
+            healthPercentage = Mathf.Clamp01(
+                (float)playerHealth.CurrentHealth / playerHealth.MaxHealth);
         }
 
         if (healthFillImage != null)
@@ -65,7 +73,7 @@ public class PlayerHealthBarController : MonoBehaviour
             );
 
             healthPercentageText.text =
-                percentage + "% = " + characterSession.CurrentHealth;
+                percentage + "% = " + (playerHealth != null ? playerHealth.CurrentHealth : 0);
         }
     }
 }

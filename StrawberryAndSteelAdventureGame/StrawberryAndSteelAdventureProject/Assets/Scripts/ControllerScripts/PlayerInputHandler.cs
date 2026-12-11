@@ -1,4 +1,3 @@
-
 using UnityEngine;
 using UnityEngine.InputSystem;
 
@@ -18,7 +17,21 @@ public class PlayerInputHandler : MonoBehaviour
 
     private bool wasUpPressed;
 
-    // WASD, yön tuþlarý ve gamepad sol analog çubuðu.
+    private InputAction defendAction;
+
+    private void Awake()
+    {
+        var playerInput = GetComponent<PlayerInput>();
+        if (playerInput != null)
+            defendAction = playerInput.actions["Defend"];
+    }
+
+    private void Update()
+    {
+        IsDefending = defendAction?.IsPressed() ?? false;
+    }
+
+    // WASD, yön tuþlarý ve gamepad sol analog küpü.
     public void OnMove(InputValue value)
     {
         MoveInput = value.Get<Vector2>();
@@ -32,7 +45,7 @@ public class PlayerInputHandler : MonoBehaviour
         wasUpPressed = isUpPressed;
     }
 
-    // Yakýn dövüþ saldýrýsý: Sol fare tuþu / Gamepad West.
+    // Yakýn dýþý saldýrý: Sol fare tuþu / Gamepad West.
     public void OnAttackWithSword(InputValue value)
     {
         if (value.isPressed)
@@ -56,7 +69,8 @@ public class PlayerInputHandler : MonoBehaviour
     // F / Gamepad East.
     public void OnDefend(InputValue value)
     {
-        IsDefending = value.isPressed;
+        // IsDefending is driven by Update() via defendAction.IsPressed()
+        // to reliably handle hold state without depending on callback phase.
     }
 
     // Shift / Gamepad South.
