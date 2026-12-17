@@ -15,10 +15,13 @@ public class Act1VideoManager : MonoBehaviour
     [SerializeField] private AudioSource backgroundMusic;
 
     [SerializeField] private string firstLevelSceneName = "Level1Scene";
+
     private int currentVideoIndex;
 
     private void Start()
     {
+        ApplyMusicVolume();
+
         videoPlayer.targetTexture = new RenderTexture(
             (int)videoDisplay.rectTransform.rect.width,
             (int)videoDisplay.rectTransform.rect.height,
@@ -32,6 +35,23 @@ public class Act1VideoManager : MonoBehaviour
         ShowCurrentStoryPart();
 
         continueButton.onClick.AddListener(NextVideo);
+    }
+
+    private void ApplyMusicVolume()
+    {
+        GameSettingsService gameSettingsService =
+            GameBootstrapper.Instance.GameSettingsService;
+
+        GameSettings settings = gameSettingsService.GetSettings();
+
+        if (settings == null)
+        {
+            gameSettingsService.EnsureDefaultSettings();
+            settings = gameSettingsService.GetSettings();
+        }
+
+        if (settings != null)
+            backgroundMusic.volume = Mathf.Clamp01(settings.MusicLevel);
     }
 
     private void ShowCurrentStoryPart()
