@@ -62,12 +62,27 @@ public class PlayerCharacterLevelStatsService
             totalXP = bootstrapper.PlayerCharacterSession.CurrentXP;
         }
 
-        return BuildLevelStats(playerId, totalXP);
+        return BuildLevelStats(playerId, totalXP, true);
     }
 
     public PlayerCharacterLevelStats GetLevelStats(
         int playerId,
         long totalXP)
+    {
+        return GetLevelStats(playerId, totalXP, true);
+    }
+
+    internal PlayerCharacterLevelStats GetBaseLevelStats(
+        int playerId,
+        long totalXP)
+    {
+        return GetLevelStats(playerId, totalXP, false);
+    }
+
+    private PlayerCharacterLevelStats GetLevelStats(
+        int playerId,
+        long totalXP,
+        bool applyTemporaryMultiplier)
     {
         if (playerId <= 0 || totalXP < 0)
         {
@@ -90,12 +105,17 @@ public class PlayerCharacterLevelStatsService
             return null;
         }
 
-        return BuildLevelStats(playerId, totalXP);
+        return BuildLevelStats(
+            playerId,
+            totalXP,
+            applyTemporaryMultiplier
+        );
     }
 
     private PlayerCharacterLevelStats BuildLevelStats(
         int playerId,
-        long totalXP)
+        long totalXP,
+        bool applyTemporaryMultiplier)
     {
         CharacterLevelDefinition definition =
             levelDefinitionService.GetDefinitionByTotalXP(totalXP);
@@ -111,7 +131,7 @@ public class PlayerCharacterLevelStatsService
 
         int levelIncreaseCount = definition.Level - 1;
 
-        return new PlayerCharacterLevelStats
+        PlayerCharacterLevelStats stats = new PlayerCharacterLevelStats
         {
             Level = definition.Level,
 
@@ -174,6 +194,49 @@ public class PlayerCharacterLevelStatsService
                 levelIncreaseCount * definition.HealingPowerIncrease +
                 GetTotalEquipmentModifier(playerId, StatType.HealingPower)
         };
+
+        if (applyTemporaryMultiplier)
+            ApplyTemporaryMultiplier(playerId, stats);
+
+        return stats;
+    }
+
+    private void ApplyTemporaryMultiplier(
+        int playerId,
+        PlayerCharacterLevelStats stats)
+    {
+        float multiplier = GetTemporaryStatMultiplier(playerId);
+
+        if (Mathf.Approximately(multiplier, 1f))
+            return;
+
+        stats.MaxHealth = Mathf.RoundToInt(stats.MaxHealth * multiplier);
+        stats.MaxMana = Mathf.RoundToInt(stats.MaxMana * multiplier);
+        stats.Attack *= multiplier;
+        stats.Defense *= multiplier;
+        stats.MovementSpeed *= multiplier;
+        stats.AttackSpeed *= multiplier;
+        stats.CriticalChance *= multiplier;
+        stats.CriticalDamage *= multiplier;
+        stats.RangedAttack *= multiplier;
+        stats.SpellAttack *= multiplier;
+        stats.HealingPower *= multiplier;
+    }
+
+    private float GetTemporaryStatMultiplier(int playerId)
+    {
+        GameBootstrapper bootstrapper = GameBootstrapper.Instance;
+
+        if (bootstrapper == null ||
+            bootstrapper.GameSession == null ||
+            !bootstrapper.GameSession.HasActivePlayer ||
+            bootstrapper.GameSession.CurrentPlayerId != playerId ||
+            bootstrapper.PlayerCharacterSession == null)
+        {
+            return 1f;
+        }
+
+        return bootstrapper.PlayerCharacterSession.TemporaryStatMultiplier;
     }
 
     /// <summary>
@@ -195,7 +258,8 @@ public class PlayerCharacterLevelStatsService
                 StatType.Defense);
         }
 
-        return Mathf.Max(0f, totalDefense);
+        return Mathf.Max(0f, totalDefense) *
+               GetTemporaryStatMultiplier(playerId);
     }
 
     /// <summary>Gets Defense modifiers from the equipped shield slot only.</summary>
@@ -210,7 +274,8 @@ public class PlayerCharacterLevelStatsService
             StatType.Defense
         );
 
-        return Mathf.Max(1f, shieldDefense);
+        return Mathf.Max(1f, shieldDefense) *
+               GetTemporaryStatMultiplier(playerId);
     }
 
     private float GetTotalEquipmentModifier(

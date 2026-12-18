@@ -62,7 +62,7 @@ public class PlayerCharacterLevelProgressionService
             return;
 
         PlayerCharacterLevelStats levelStats =
-            levelStatsService.GetLevelStats(
+            levelStatsService.GetBaseLevelStats(
                 gameSession.CurrentPlayerId,
                 characterSession.CurrentXP
             );

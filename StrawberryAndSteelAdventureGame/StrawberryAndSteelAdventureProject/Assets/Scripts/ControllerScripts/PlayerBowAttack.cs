@@ -10,14 +10,14 @@ public class PlayerBowAttack : MonoBehaviour
 
     [Header("Animation")]
     [SerializeField] private string attackStateName = "Transformation1IAttackWithBow2";
-    [SerializeField] private string attackParameterName = "IsRangedAttack";
+    [SerializeField] private string attackParameterName = "IsRangedWeaponAttack";
     [SerializeField] private int animatorLayer = 0;
     [SerializeField] private string speedMultiplierParameter = "";
     [SerializeField, Range(0.5f, 1f)] private float finishNormalizedTime = 0.95f;
     [SerializeField] private float stateEnterTimeout = 0.5f;
 
     [Header("Animation Timing (saniye, 1x hýzda)")]
-    [SerializeField] private float animationLength = 5.11f;
+    [SerializeField] private float animationLength = 6f;
     [SerializeField] private float fireTime = 3f;
 
     [Header("Arrow")]
@@ -125,7 +125,7 @@ public class PlayerBowAttack : MonoBehaviour
 
         attackCooldownTimer = Mathf.Max(MinimumCooldown, baseCooldown / attackSpeed);
 
-        currentAttackDamage = Mathf.Max(0, Mathf.RoundToInt(stats.Attack));
+        currentAttackDamage = Mathf.Max(0, Mathf.RoundToInt(stats.RangedAttack));
 
         isCriticalHit = Random.Range(0f, 100f) < stats.CriticalChance;
 

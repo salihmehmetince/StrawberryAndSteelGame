@@ -28237,14 +28237,6 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1541945795}
     m_Modifications:
-    - target: {fileID: 1240329178267036936, guid: 00dccfdc61b81ab4ab0b18198691a102, type: 3}
-      propertyPath: attackStateName
-      value: Transformation1IAttackWithBow2
-      objectReference: {fileID: 0}
-    - target: {fileID: 3317654126890737403, guid: 00dccfdc61b81ab4ab0b18198691a102, type: 3}
-      propertyPath: attackBoxSize.x
-      value: 1.5
-      objectReference: {fileID: 0}
     - target: {fileID: 6969405341137567988, guid: 00dccfdc61b81ab4ab0b18198691a102, type: 3}
       propertyPath: m_LocalPosition.x
       value: -5
@@ -28288,10 +28280,6 @@ PrefabInstance:
     - target: {fileID: 8380566823044202087, guid: 00dccfdc61b81ab4ab0b18198691a102, type: 3}
       propertyPath: m_Name
       value: Hero
-      objectReference: {fileID: 0}
-    - target: {fileID: 8380566823044202087, guid: 00dccfdc61b81ab4ab0b18198691a102, type: 3}
-      propertyPath: m_IsActive
-      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

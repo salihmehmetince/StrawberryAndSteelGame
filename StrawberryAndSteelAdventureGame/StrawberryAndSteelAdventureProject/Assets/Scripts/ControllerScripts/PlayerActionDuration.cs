@@ -18,4 +18,8 @@ public static class PlayerActionDuration
 
     // Health Regeneration
     public const float HealthRegenerationInterval = 5f;
+
+    // Transformation
+    public const float TransformationDuration = 20f;
+    public const float TransformationCooldown = 60f;
 }

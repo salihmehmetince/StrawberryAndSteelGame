@@ -10,6 +10,7 @@ public class PlayerInputHandler : MonoBehaviour
     private bool jumpPressed;
     private bool attackPressed;
     private bool rangedAttackPressed;
+    private bool transformPressed;
     private bool dashPressed;
     private bool interactPressed;
     private bool castSpellPressed;
@@ -64,6 +65,13 @@ public class PlayerInputHandler : MonoBehaviour
     {
         if (value.isPressed)
             rangedAttackPressed = true;
+    }
+
+    // Transform action: one press activates the temporary special form.
+    public void OnTransform(InputValue value)
+    {
+        if (value.isPressed)
+            transformPressed = true;
     }
 
     // F / Gamepad East.
@@ -122,6 +130,13 @@ public class PlayerInputHandler : MonoBehaviour
         return pressed;
     }
 
+    public bool ConsumeTransform()
+    {
+        bool pressed = transformPressed;
+        transformPressed = false;
+        return pressed;
+    }
+
     public bool ConsumeDash()
     {
         bool pressed = dashPressed;
@@ -169,6 +184,7 @@ public class PlayerInputHandler : MonoBehaviour
         jumpPressed = false;
         attackPressed = false;
         rangedAttackPressed = false;
+        transformPressed = false;
         dashPressed = false;
         interactPressed = false;
         castSpellPressed = false;

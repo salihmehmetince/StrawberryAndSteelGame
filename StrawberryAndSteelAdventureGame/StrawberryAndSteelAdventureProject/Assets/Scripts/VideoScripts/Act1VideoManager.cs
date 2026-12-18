@@ -3,7 +3,6 @@ using UnityEngine;
 using UnityEngine.Video;
 using UnityEngine.UI;
 using TMPro;
-using UnityEngine.SceneManagement;
 
 public class Act1VideoManager : MonoBehaviour
 {
@@ -59,7 +58,20 @@ public class Act1VideoManager : MonoBehaviour
         if (currentVideoIndex >= actStoryData.storyParts.Length)
         {
             backgroundMusic.Stop();
-            SceneManager.LoadScene(firstLevelSceneName);
+
+            SceneTransitionManager transitionManager =
+                SceneTransitionManager.Instance;
+
+            if (transitionManager == null)
+            {
+                Debug.LogError(
+                    "SceneTransitionManager bulunamadı. " +
+                    "LoadingScene üzerinden Level1'e geçiş yapılamadı."
+                );
+                return;
+            }
+
+            transitionManager.LoadScene(firstLevelSceneName);
             return;
         }
 

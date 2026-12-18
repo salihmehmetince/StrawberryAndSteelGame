@@ -227,7 +227,7 @@ public class PlayerSwordAttack : MonoBehaviour
 
     public void SwordAttackHit()
     {
-        if (!isAttacking)
+        if (!isAttacking || hitPerformed)
             return;
 
         hitPerformed = true;
@@ -238,7 +238,7 @@ public class PlayerSwordAttack : MonoBehaviour
         {
             useLayerMask = true,
             layerMask = attackTargetLayers,
-            useTriggers = true
+            useTriggers = false
         };
 
         int count = Physics2D.OverlapBox(attackCenter, attackBoxSize, 0f, filter, hitBuffer);

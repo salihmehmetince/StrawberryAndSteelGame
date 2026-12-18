@@ -7,6 +7,7 @@ public class PlayerCharacterSession
     public event Action OnStatsChanged;
 
     public PlayerCharacterLevelStats CharacterStats { get; private set; }
+    public float TemporaryStatMultiplier { get; private set; } = 1f;
 
     // Health
     public int MaxHealth { get; private set; }
@@ -32,6 +33,7 @@ public class PlayerCharacterSession
             throw new ArgumentNullException(nameof(characterStats));
 
         CharacterStats = characterStats;
+        TemporaryStatMultiplier = 1f;
 
         MaxHealth = characterStats.MaxHealth;
         CurrentHealth = MaxHealth;
@@ -75,10 +77,39 @@ public class PlayerCharacterSession
         NextLevelRequiredXP = nextLevelRequiredXP;
         CharacterStats = characterStats;
 
-        MaxHealth = characterStats.MaxHealth;
+        RecalculateMaximumResources();
+    }
+
+    public void SetTemporaryStatMultiplier(float multiplier)
+    {
+        if (multiplier <= 0f ||
+            float.IsNaN(multiplier) ||
+            float.IsInfinity(multiplier) ||
+            Mathf.Approximately(TemporaryStatMultiplier, multiplier))
+        {
+            return;
+        }
+
+        TemporaryStatMultiplier = multiplier;
+        RecalculateMaximumResources();
+        OnStatsChanged?.Invoke();
+    }
+
+    private void RecalculateMaximumResources()
+    {
+        if (CharacterStats == null)
+            return;
+
+        MaxHealth = Mathf.Max(
+            0,
+            Mathf.RoundToInt(CharacterStats.MaxHealth * TemporaryStatMultiplier)
+        );
         CurrentHealth = Math.Min(CurrentHealth, MaxHealth);
 
-        MaxMana = characterStats.MaxMana;
+        MaxMana = Mathf.Max(
+            0,
+            Mathf.RoundToInt(CharacterStats.MaxMana * TemporaryStatMultiplier)
+        );
         CurrentMana = Math.Min(CurrentMana, MaxMana);
     }
 
@@ -174,6 +205,7 @@ public class PlayerCharacterSession
         CurrentLevelStartXP = 0;
         NextLevelRequiredXP = 0;
         IsXPInitialized = false;
+        TemporaryStatMultiplier = 1f;
 
         OnStatsChanged?.Invoke();
     }
