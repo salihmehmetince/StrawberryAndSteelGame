@@ -37,6 +37,7 @@ public class GameBootstrapper : MonoBehaviour
     public DatabaseSchemaVersionService DatabaseSchemaVersionService { get; private set; }
     public PlayerProfileService PlayerProfileService { get; private set; }
     public PlayerCharacterLevelStatsService PlayerCharacterLevelStatsService { get; private set; }
+    public PlayerCharacterLevelProgressionService PlayerCharacterLevelProgressionService { get; private set; }
 
     private void Awake()
     {
@@ -194,6 +195,14 @@ public class GameBootstrapper : MonoBehaviour
                 ItemStatModifierService
             );
 
+        PlayerCharacterLevelProgressionService =
+            new PlayerCharacterLevelProgressionService(
+                GameSession,
+                PlayerCharacterSession,
+                CharacterLevelDefinitionService,
+                PlayerCharacterLevelStatsService
+            );
+
         PlayerLevelCompletionService =
             new PlayerLevelCompletionService(
                 playerLevelCompletionRepository
@@ -246,6 +255,7 @@ public class GameBootstrapper : MonoBehaviour
         if (Instance != this)
             return;
 
+        PlayerCharacterLevelProgressionService?.Dispose();
         DatabaseContext?.Dispose();
         Instance = null;
     }

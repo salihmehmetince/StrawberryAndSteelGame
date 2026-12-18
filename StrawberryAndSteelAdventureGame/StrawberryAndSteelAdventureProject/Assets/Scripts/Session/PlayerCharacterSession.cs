@@ -22,6 +22,7 @@ public class PlayerCharacterSession
 
     public long CurrentLevelStartXP { get; private set; }
     public long NextLevelRequiredXP { get; private set; }
+    public bool IsXPInitialized { get; private set; }
 
     public bool IsDead => CurrentHealth <= 0;
 
@@ -37,6 +38,7 @@ public class PlayerCharacterSession
 
         MaxMana = characterStats.MaxMana;
         CurrentMana = MaxMana;
+        IsXPInitialized = false;
 
         OnStatsChanged?.Invoke();
     }
@@ -56,8 +58,28 @@ public class PlayerCharacterSession
 
         CurrentLevelStartXP = currentLevelStartXP;
         NextLevelRequiredXP = nextLevelRequiredXP;
+        IsXPInitialized = true;
 
         OnStatsChanged?.Invoke();
+    }
+
+    internal void ApplyLevelProgress(
+        long currentLevelStartXP,
+        long nextLevelRequiredXP,
+        PlayerCharacterLevelStats characterStats)
+    {
+        if (!IsXPInitialized || characterStats == null)
+            return;
+
+        CurrentLevelStartXP = currentLevelStartXP;
+        NextLevelRequiredXP = nextLevelRequiredXP;
+        CharacterStats = characterStats;
+
+        MaxHealth = characterStats.MaxHealth;
+        CurrentHealth = Math.Min(CurrentHealth, MaxHealth);
+
+        MaxMana = characterStats.MaxMana;
+        CurrentMana = Math.Min(CurrentMana, MaxMana);
     }
 
     public void GainXP(long amount)
@@ -151,6 +173,7 @@ public class PlayerCharacterSession
 
         CurrentLevelStartXP = 0;
         NextLevelRequiredXP = 0;
+        IsXPInitialized = false;
 
         OnStatsChanged?.Invoke();
     }

@@ -24,6 +24,7 @@ public class PlayerMovement : MonoBehaviour
 
     private Rigidbody2D rb;
     private PlayerDashAfterimage dashAfterimage;
+    private PlayerCharacterSession characterSession;
 
     private bool isGrounded;
     private bool wasFacingRight = true;
@@ -54,7 +55,44 @@ public class PlayerMovement : MonoBehaviour
 
     private void Start()
     {
+        BindCharacterSession();
         UpdateMovementSpeed();
+    }
+
+    private void OnEnable()
+    {
+        BindCharacterSession();
+        UpdateMovementSpeed();
+    }
+
+    private void OnDisable()
+    {
+        if (characterSession != null)
+            characterSession.OnStatsChanged -= UpdateMovementSpeed;
+
+        characterSession = null;
+
+        if (dashAfterimage != null)
+            dashAfterimage.StopAfterimages();
+    }
+
+    private void BindCharacterSession()
+    {
+        GameBootstrapper bootstrapper = GameBootstrapper.Instance;
+        PlayerCharacterSession activeSession = bootstrapper != null
+            ? bootstrapper.PlayerCharacterSession
+            : null;
+
+        if (characterSession == activeSession)
+            return;
+
+        if (characterSession != null)
+            characterSession.OnStatsChanged -= UpdateMovementSpeed;
+
+        characterSession = activeSession;
+
+        if (characterSession != null)
+            characterSession.OnStatsChanged += UpdateMovementSpeed;
     }
 
     private void UpdateMovementSpeed()
@@ -291,9 +329,4 @@ public class PlayerMovement : MonoBehaviour
         );
     }
 
-    private void OnDisable()
-    {
-        if (dashAfterimage != null)
-            dashAfterimage.StopAfterimages();
-    }
 }

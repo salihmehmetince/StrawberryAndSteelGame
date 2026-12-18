@@ -179,7 +179,9 @@ public class Level1PortalManager : MonoBehaviour
 
         if (bootstrapper == null ||
             !bootstrapper.GameSession.HasActivePlayer ||
-            bootstrapper.LevelCollectableSession == null)
+            bootstrapper.LevelCollectableSession == null ||
+            bootstrapper.PlayerCharacterSession == null ||
+            !bootstrapper.PlayerCharacterSession.IsXPInitialized)
         {
             Debug.LogError("Game session could not be loaded.");
             return;
@@ -194,6 +196,8 @@ public class Level1PortalManager : MonoBehaviour
 
         int diamondCount =
             bootstrapper.LevelCollectableSession.DiamondCount;
+        long currentXP =
+            bootstrapper.PlayerCharacterSession.CurrentXP;
 
         int coinItemId = GetCollectableItemId(bootstrapper, "Coin");
         int diamondItemId = GetCollectableItemId(bootstrapper, "Diamond");
@@ -216,6 +220,15 @@ public class Level1PortalManager : MonoBehaviour
         {
             bootstrapper.DatabaseContext.Connection.RunInTransaction(() =>
             {
+                if (!bootstrapper.PlayerCharacterStatsService.SetTotalXP(
+                    playerId,
+                    currentXP))
+                {
+                    throw new InvalidOperationException(
+                        "Character XP could not be saved."
+                    );
+                }
+
                 if (coinCount > 0 &&
                     bootstrapper.PlayerHasItemService.AddItem(
                         playerId,
@@ -248,6 +261,7 @@ public class Level1PortalManager : MonoBehaviour
                 }
             });
 
+            bootstrapper.PlayerCharacterSession.MarkXPSaved();
             bootstrapper.LevelCollectableSession.Clear();
             bootstrapper.PlayerCharacterSession.Clear();
 

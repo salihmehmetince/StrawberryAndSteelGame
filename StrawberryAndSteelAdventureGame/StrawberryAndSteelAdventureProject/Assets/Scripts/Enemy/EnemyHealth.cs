@@ -55,7 +55,6 @@ public class EnemyHealth : MonoBehaviour
         OnHealthChanged?.Invoke(CurrentHealth, MaxHealth);
     }
 
-    // Mevcut tek parametreli çaðrýlarla uyumluluk.
     public void TakeDamage(int damage)
     {
         TakeDamage(damage, false);
@@ -97,11 +96,40 @@ public class EnemyHealth : MonoBehaviour
 
         IsDead = true;
 
+        GiveXPReward();
+
         animationController?.PlayDeath();
 
         enemyDialogue?.Speak(EnemyState.Death, true);
 
         StartCoroutine(DeathEffect());
+    }
+
+    private void GiveXPReward()
+    {
+        if (enemyDefinition.XpReward <= 0)
+            return;
+
+        if (GameBootstrapper.Instance == null)
+        {
+            Debug.LogError("GameBootstrapper instance could not be found.", this);
+            return;
+        }
+
+        PlayerCharacterSession playerSession =
+            GameBootstrapper.Instance.PlayerCharacterSession;
+
+        if (playerSession == null)
+        {
+            Debug.LogError("PlayerCharacterSession could not be found.", this);
+            return;
+        }
+
+        playerSession.GainXP(enemyDefinition.XpReward);
+        Debug.Log(
+            $"{enemyDefinition.EnemyName} defeated. " +
+            $"{enemyDefinition.XpReward} XP awarded."
+        );
     }
 
     private IEnumerator DeathEffect()

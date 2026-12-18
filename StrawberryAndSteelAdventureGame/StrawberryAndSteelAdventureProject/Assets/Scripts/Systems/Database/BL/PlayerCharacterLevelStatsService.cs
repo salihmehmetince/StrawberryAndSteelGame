@@ -49,16 +49,62 @@ public class PlayerCharacterLevelStatsService
             return null;
         }
 
-        CharacterLevelDefinition definition =
-            levelDefinitionService.GetDefinitionByTotalXP(
-                characterStats.TotalXP
+        long totalXP = characterStats.TotalXP;
+        GameBootstrapper bootstrapper = GameBootstrapper.Instance;
+
+        if (bootstrapper != null &&
+            bootstrapper.GameSession != null &&
+            bootstrapper.GameSession.HasActivePlayer &&
+            bootstrapper.GameSession.CurrentPlayerId == playerId &&
+            bootstrapper.PlayerCharacterSession != null &&
+            bootstrapper.PlayerCharacterSession.IsXPInitialized)
+        {
+            totalXP = bootstrapper.PlayerCharacterSession.CurrentXP;
+        }
+
+        return BuildLevelStats(playerId, totalXP);
+    }
+
+    public PlayerCharacterLevelStats GetLevelStats(
+        int playerId,
+        long totalXP)
+    {
+        if (playerId <= 0 || totalXP < 0)
+        {
+            Debug.LogError(
+                "GetLevelStats: Invalid PlayerId or TotalXP. PlayerId: " +
+                playerId + ", TotalXP: " + totalXP
             );
+            return null;
+        }
+
+        PlayerCharacterStats characterStats =
+            characterStatsService.GetStats(playerId);
+
+        if (characterStats == null)
+        {
+            Debug.LogError(
+                "GetLevelStats: PlayerCharacterStats not found. PlayerId: " +
+                playerId
+            );
+            return null;
+        }
+
+        return BuildLevelStats(playerId, totalXP);
+    }
+
+    private PlayerCharacterLevelStats BuildLevelStats(
+        int playerId,
+        long totalXP)
+    {
+        CharacterLevelDefinition definition =
+            levelDefinitionService.GetDefinitionByTotalXP(totalXP);
 
         if (definition == null)
         {
             Debug.LogError(
                 "GetLevelStats: CharacterLevelDefinition not found. TotalXP: " +
-                characterStats.TotalXP
+                totalXP
             );
             return null;
         }
