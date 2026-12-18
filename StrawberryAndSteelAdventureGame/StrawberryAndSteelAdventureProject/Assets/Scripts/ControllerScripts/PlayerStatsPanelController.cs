@@ -1,3 +1,4 @@
+
 using UnityEngine;
 
 public class PlayerStatsPanelController : MonoBehaviour
@@ -42,6 +43,11 @@ public class PlayerStatsPanelController : MonoBehaviour
             return;
         }
 
-        gameObject.SetActive(settings.ShowStats);
+        ApplyVisibility(settings.ShowStats);
+    }
+
+    public void ApplyVisibility(bool showStats)
+    {
+        gameObject.SetActive(showStats);
     }
 }

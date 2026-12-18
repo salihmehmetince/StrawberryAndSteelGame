@@ -1,11 +1,16 @@
 using System;
+using System.Collections.Generic;
 using SQLite;
 
 public static class DatabaseInitializer
 {
-    private const int CurrentSchemaVersion = 16;
+    private const int CurrentSchemaVersion = 17;
 
     private const int RangedWeaponItemTypeId = 5;
+    private const int WeaponItemTypeId = 3;
+    private const int SwordEquipmentSlotId = 7;
+    private const int RangedWeaponEquipmentSlotId = 8;
+    private const int SpellEquipmentSlotId = 9;
 
     public static void Initialize(DatabaseContext context)
     {
@@ -47,10 +52,15 @@ public static class DatabaseInitializer
         else
         {
             CreateTables(database);
+        }
 
+        database.RunInTransaction(() =>
+        {
+            EnsureSpellEquipmentSlot(database);
             UpdateAdditionalWeaponImagePaths(database);
             UpdateAdditionalWeaponTypes(database);
-        }
+            MoveEquippedMeleeWeaponsToSwordSlot(database);
+        });
 
         UnityEngine.Debug.Log(
             "Database initialization completed. Version: " +
@@ -104,17 +114,119 @@ public static class DatabaseInitializer
             "RangedWeapon"
         );
 
-        database.Execute(
-            "UPDATE Item SET ItemTypeId = ? WHERE ItemName = ?",
-            RangedWeaponItemTypeId,
-            "Crossbow"
-        );
+        string[] meleeWeaponNames =
+        {
+            "Dagger",
+            "Axe",
+            "Spear",
+            "Hammer",
+            "Scythe",
+            "Katana",
+            "Rapier",
+            "Mace"
+        };
 
+        foreach (string weaponName in meleeWeaponNames)
+        {
+            database.Execute(
+                "UPDATE Item SET ItemTypeId = ?, EquipmentSlotId = ? WHERE ItemName = ?",
+                WeaponItemTypeId,
+                SwordEquipmentSlotId,
+                weaponName
+            );
+        }
+
+        string[] bowMaterials =
+        {
+            "Wooden", "Stone", "Iron", "Steel", "Silver",
+            "Gold", "Crystal", "Dark", "Dragon", "Legendary"
+        };
+
+        foreach (string material in bowMaterials)
+        {
+            database.Execute(
+                "UPDATE Item SET ItemTypeId = ?, EquipmentSlotId = ? WHERE ItemName = ?",
+                RangedWeaponItemTypeId,
+                RangedWeaponEquipmentSlotId,
+                material + "Bow"
+            );
+        }
+
+        string[] rangedWeaponNames = { "Crossbow", "Staff" };
+
+        foreach (string weaponName in rangedWeaponNames)
+        {
+            database.Execute(
+                "UPDATE Item SET ItemTypeId = ?, EquipmentSlotId = ? WHERE ItemName = ?",
+                RangedWeaponItemTypeId,
+                RangedWeaponEquipmentSlotId,
+                weaponName
+            );
+        }
+    }
+
+    private static void EnsureSpellEquipmentSlot(
+        SQLiteConnection database)
+    {
         database.Execute(
-            "UPDATE Item SET ItemTypeId = ? WHERE ItemName = ?",
-            RangedWeaponItemTypeId,
-            "Staff"
+            "INSERT OR IGNORE INTO EquipmentSlot (EquipmentSlotId, SlotName) VALUES (?, ?)",
+            SpellEquipmentSlotId,
+            "Spell"
         );
+    }
+
+    private static void MoveEquippedMeleeWeaponsToSwordSlot(
+        SQLiteConnection database)
+    {
+        List<PlayerEquipment> genericWeaponAssignments = database.Query<PlayerEquipment>(
+            "SELECT * FROM PlayerEquipment WHERE EquipmentSlotId = ?",
+            RangedWeaponEquipmentSlotId);
+
+        foreach (PlayerEquipment assignment in genericWeaponAssignments)
+        {
+            PlayerHasItem playerItem =
+                database.Find<PlayerHasItem>(assignment.PlayerHasItemId);
+
+            if (playerItem == null)
+                continue;
+
+            Item item = database.Find<Item>(playerItem.ItemId);
+
+            if (item == null || !IsAdditionalMeleeWeapon(item.ItemName))
+                continue;
+
+            List<PlayerEquipment> swordAssignments = database.Query<PlayerEquipment>(
+                "SELECT * FROM PlayerEquipment WHERE PlayerId = ? AND EquipmentSlotId = ?",
+                assignment.PlayerId,
+                SwordEquipmentSlotId);
+
+            // Move existing records only when the sword slot is free. If it is
+            // occupied, retain both ownership and equipment records as saved.
+            if (swordAssignments.Count > 0)
+                continue;
+
+            assignment.EquipmentSlotId = SwordEquipmentSlotId;
+            database.Update(assignment);
+        }
+    }
+
+    private static bool IsAdditionalMeleeWeapon(string itemName)
+    {
+        switch (itemName)
+        {
+            case "Dagger":
+            case "Axe":
+            case "Spear":
+            case "Hammer":
+            case "Scythe":
+            case "Katana":
+            case "Rapier":
+            case "Mace":
+                return true;
+
+            default:
+                return false;
+        }
     }
 
     // ==================================================
@@ -630,7 +742,8 @@ public static class DatabaseInitializer
             "Boots",
             "Shield",
             "Sword",
-            "Weapon"
+            "Weapon",
+            "Spell"
         };
 
         for (int i = 0; i < slots.Length; i++)
@@ -1115,7 +1228,7 @@ public static class DatabaseInitializer
             AddEquipmentItem(
                 database,
                 materials[i] + "Bow",
-                3,
+                RangedWeaponItemTypeId,
                 8,
                 materials[i] + " bow with built-in unlimited ammunition. No separate ammunition is required.",
                 "Items/RangedWeapon/" + materials[i] + "Bow",
@@ -1220,7 +1333,7 @@ public static class DatabaseInitializer
                     database,
                     weaponName,
                     3,
-                    8,
+                    SwordEquipmentSlotId,
                     weaponName + " weapon.",
                     "Items/AdditionalWeapons/" + weaponName,
                     itemUniquenessValues[i],

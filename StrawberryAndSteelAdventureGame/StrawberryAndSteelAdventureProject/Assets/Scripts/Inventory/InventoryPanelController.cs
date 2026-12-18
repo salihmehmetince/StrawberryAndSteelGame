@@ -18,8 +18,13 @@ public class InventoryPanelController : MonoBehaviour
         Shields,
         Boots,
         Helmets,
-        Others
+        Others,
+        Spells
     }
+
+    private const int SpellEquipmentSlotId = 9;
+    private const int ActiveSpellSlot = 1;
+    private const int RangedWeaponItemTypeId = 5;
 
     [Header("Inventory UI")]
     [SerializeField] private RectTransform AllItems;
@@ -65,6 +70,7 @@ public class InventoryPanelController : MonoBehaviour
     [SerializeField] private Button RangedWeaponEquipmentButton;
     [SerializeField] private Button ChestEquipmentButton;
     [SerializeField] private Button BootsEquipmentButton;
+    [SerializeField] private Button SpellEquipmentButton;
 
     [Header("Grid Settings")]
     [SerializeField] private int ColumnCount = 5;
@@ -93,6 +99,7 @@ public class InventoryPanelController : MonoBehaviour
     private Image rangedWeaponEquipmentImage;
     private Image chestEquipmentImage;
     private Image bootsEquipmentImage;
+    private Image spellEquipmentImage;
 
     private Sprite defaultHelmetsSprite;
     private Sprite defaultSwordsSprite;
@@ -102,6 +109,7 @@ public class InventoryPanelController : MonoBehaviour
     private Sprite defaultRangedWeaponSprite;
     private Sprite defaultChestSprite;
     private Sprite defaultBootsSprite;
+    private Sprite defaultSpellSprite;
 
     private void Start()
     {
@@ -110,6 +118,7 @@ public class InventoryPanelController : MonoBehaviour
         CreateScrollView();
         ConnectCategoryButtons();
         ConnectEquipmentButtons();
+        ConnectEquipmentSlotDropTargets();
 
         LoadInventoryItems(InventoryCategory.All);
         RefreshEquipmentPart();
@@ -127,6 +136,7 @@ public class InventoryPanelController : MonoBehaviour
         rangedWeaponEquipmentImage = GetButtonImage(RangedWeaponEquipmentButton);
         chestEquipmentImage = GetButtonImage(ChestEquipmentButton);
         bootsEquipmentImage = GetButtonImage(BootsEquipmentButton);
+        spellEquipmentImage = GetButtonImage(SpellEquipmentButton);
 
         defaultHelmetsSprite = GetDefaultSprite(helmetsEquipmentImage);
         defaultSwordsSprite = GetDefaultSprite(swordsEquipmentImage);
@@ -136,6 +146,7 @@ public class InventoryPanelController : MonoBehaviour
         defaultRangedWeaponSprite = GetDefaultSprite(rangedWeaponEquipmentImage);
         defaultChestSprite = GetDefaultSprite(chestEquipmentImage);
         defaultBootsSprite = GetDefaultSprite(bootsEquipmentImage);
+        defaultSpellSprite = GetDefaultSprite(spellEquipmentImage);
     }
 
     private Image GetButtonImage(Button button)
@@ -177,6 +188,52 @@ public class InventoryPanelController : MonoBehaviour
         AddCategoryListener(BootsButton, InventoryCategory.Boots);
         AddCategoryListener(HelmetsButton, InventoryCategory.Helmets);
         AddCategoryListener(OthersButton, InventoryCategory.Others);
+
+        AddEquipmentSlotListener(
+            HelmetsEquipmentButton, InventoryCategory.Helmets, 1);
+        AddEquipmentSlotListener(
+            SwordsEquipmentButton, InventoryCategory.Swords, 7);
+        AddEquipmentSlotListener(
+            ShieldsEquipmentButton, InventoryCategory.Shields, 6);
+        AddEquipmentSlotListener(
+            BracersEquipmentButton, InventoryCategory.Bracers, 2);
+        AddEquipmentSlotListener(
+            LegsEquipmentButton, InventoryCategory.Legs, 4);
+        AddEquipmentSlotListener(
+            RangedWeaponEquipmentButton, InventoryCategory.RangedWeapons, 8);
+        AddEquipmentSlotListener(
+            ChestEquipmentButton, InventoryCategory.Chest, 3);
+        AddEquipmentSlotListener(
+            BootsEquipmentButton, InventoryCategory.Boots, 5);
+        AddEquipmentSlotListener(
+            SpellEquipmentButton, InventoryCategory.Spells, SpellEquipmentSlotId);
+    }
+
+    private void ConnectEquipmentSlotDropTargets()
+    {
+        ConfigureDropTarget(HelmetsEquipmentButton, 1);
+        ConfigureDropTarget(BracersEquipmentButton, 2);
+        ConfigureDropTarget(ChestEquipmentButton, 3);
+        ConfigureDropTarget(LegsEquipmentButton, 4);
+        ConfigureDropTarget(BootsEquipmentButton, 5);
+        ConfigureDropTarget(ShieldsEquipmentButton, 6);
+        ConfigureDropTarget(SwordsEquipmentButton, 7);
+        ConfigureDropTarget(RangedWeaponEquipmentButton, 8);
+        ConfigureDropTarget(SpellEquipmentButton, SpellEquipmentSlotId);
+    }
+
+    private void ConfigureDropTarget(Button button, int equipmentSlotId)
+    {
+        if (button == null)
+            return;
+
+        EquipmentSlotDropTarget dropTarget =
+            button.GetComponent<EquipmentSlotDropTarget>();
+
+        if (dropTarget == null)
+            dropTarget = button.gameObject.AddComponent<EquipmentSlotDropTarget>();
+
+        dropTarget.Initialize(equipmentSlotId, HandleEquipmentSlotDrop);
     }
 
     private void AddCategoryListener(
@@ -189,6 +246,74 @@ public class InventoryPanelController : MonoBehaviour
         button.onClick.AddListener(
             () => LoadInventoryItems(category)
         );
+    }
+
+    private void AddEquipmentSlotListener(
+        Button button,
+        InventoryCategory category,
+        int equipmentSlotId)
+    {
+        if (button == null)
+            return;
+
+        button.onClick.AddListener(() =>
+        {
+            LoadInventoryItems(category);
+
+            if (equipmentSlotId == SpellEquipmentSlotId)
+                SelectEquippedSpell();
+            else
+                SelectEquippedItem(equipmentSlotId);
+        });
+    }
+
+    private void SelectEquippedItem(int equipmentSlotId)
+    {
+        int playerId =
+            GameBootstrapper.Instance.GameSession.CurrentPlayerId;
+
+        PlayerEquipment equipment =
+            GameBootstrapper.Instance.PlayerEquipmentService
+                .GetBySlot(playerId, equipmentSlotId);
+
+        if (equipment == null)
+            return;
+
+        PlayerHasItem playerItem =
+            GameBootstrapper.Instance.PlayerHasItemService
+                .GetById(equipment.PlayerHasItemId);
+
+        if (playerItem == null || playerItem.PlayerId != playerId)
+            return;
+
+        InventoryItemSlotUI equippedItemSlot = itemSlots.Find(
+            slot =>
+                slot.ItemData != null &&
+                slot.ItemData.ItemId == playerItem.ItemId);
+
+        if (equippedItemSlot != null)
+            OnSlotSelected(equippedItemSlot);
+    }
+
+    private void SelectEquippedSpell()
+    {
+        int playerId =
+            GameBootstrapper.Instance.GameSession.CurrentPlayerId;
+
+        PlayerActiveSpell activeSpell =
+            GameBootstrapper.Instance.PlayerActiveSpellService
+                .GetByPlayerAndSlot(playerId, ActiveSpellSlot);
+
+        if (activeSpell == null)
+            return;
+
+        InventoryItemSlotUI equippedSpellSlot = itemSlots.Find(
+            slot =>
+                slot.SpellData != null &&
+                slot.SpellData.SpellId == activeSpell.SpellId);
+
+        if (equippedSpellSlot != null)
+            OnSlotSelected(equippedSpellSlot);
     }
 
     private void CreateScrollView()
@@ -344,6 +469,9 @@ public class InventoryPanelController : MonoBehaviour
 
         foreach (PlayerHasItem playerItem in playerItems)
         {
+            if (category == InventoryCategory.Spells)
+                continue;
+
             if (playerItem.Quantity <= 0)
                 continue;
 
@@ -363,8 +491,12 @@ public class InventoryPanelController : MonoBehaviour
             CreateItemSlot(item, playerItem.Quantity);
         }
 
-        if (category == InventoryCategory.Others)
+        if (category == InventoryCategory.All ||
+            category == InventoryCategory.Others ||
+            category == InventoryCategory.Spells)
+        {
             LoadPlayerSpells(playerId);
+        }
 
         UpdateGridCellSize();
 
@@ -393,11 +525,7 @@ public class InventoryPanelController : MonoBehaviour
 
             case InventoryCategory.RangedWeapons:
                 return slotId == 8 &&
-                       item.ItemImage != null &&
-                       item.ItemImage.StartsWith(
-                           "Items/RangedWeapon/",
-                           StringComparison.OrdinalIgnoreCase
-                       );
+                       item.ItemTypeId == RangedWeaponItemTypeId;
 
             case InventoryCategory.Legs:
                 return slotId == 4;
@@ -419,6 +547,9 @@ public class InventoryPanelController : MonoBehaviour
                            StringComparison.OrdinalIgnoreCase
                        );
 
+            case InventoryCategory.Spells:
+                return false;
+
             default:
                 return false;
         }
@@ -439,7 +570,7 @@ public class InventoryPanelController : MonoBehaviour
             if (spell == null || spell.IsActive != 1)
                 continue;
 
-            CreateSpellSlot(spell);
+            CreateSpellInventoryEntry(spell);
         }
     }
 
@@ -502,7 +633,7 @@ public class InventoryPanelController : MonoBehaviour
         quantityText.margin = Vector4.zero;
     }
 
-    private void CreateSpellSlot(Spell spell)
+    private void CreateSpellInventoryEntry(Spell spell)
     {
         GameObject slotObject = new GameObject(
             "InventorySpell_" + spell.SpellId,
@@ -616,45 +747,75 @@ public class InventoryPanelController : MonoBehaviour
             selectedSlot != null &&
             selectedSlot.ItemData != null;
 
+        bool isSpellSelected =
+            selectedSlot != null &&
+            selectedSlot.SpellData != null;
+
         if (EquipButton != null)
-            EquipButton.interactable = isItemSelected;
+            EquipButton.interactable = isItemSelected || isSpellSelected;
 
         if (UnequipButton != null)
             UnequipButton.interactable =
-                isItemSelected && IsSelectedItemEquipped();
+                (isItemSelected && IsSelectedItemEquipped()) ||
+                (isSpellSelected && IsSelectedSpellActive());
     }
 
     private bool IsSelectedItemEquipped()
     {
+        return GetSelectedItemEquipment() != null;
+    }
+
+    private PlayerEquipment GetSelectedItemEquipment()
+    {
         if (selectedSlot == null || selectedSlot.ItemData == null)
-            return false;
-
-        Item item = selectedSlot.ItemData;
-
-        if (!item.EquipmentSlotId.HasValue)
-            return false;
+            return null;
 
         int playerId =
             GameBootstrapper.Instance.GameSession.CurrentPlayerId;
 
         PlayerHasItem playerItem =
             GameBootstrapper.Instance.PlayerHasItemService
-                .GetByPlayerAndItem(playerId, item.ItemId);
+                .GetByPlayerAndItem(playerId, selectedSlot.ItemData.ItemId);
 
         if (playerItem == null)
+            return null;
+
+        List<PlayerEquipment> equipment =
+            GameBootstrapper.Instance.PlayerEquipmentService
+                .GetPlayerEquipment(playerId);
+
+        return equipment.Find(
+            assignment => assignment.PlayerHasItemId == playerItem.PlayerHasItemId);
+    }
+
+    private bool IsSelectedSpellActive()
+    {
+        if (selectedSlot == null || selectedSlot.SpellData == null)
             return false;
 
-        PlayerEquipment equipment =
-            GameBootstrapper.Instance.PlayerEquipmentService
-                .GetBySlot(playerId, item.EquipmentSlotId.Value);
+        int playerId =
+            GameBootstrapper.Instance.GameSession.CurrentPlayerId;
 
-        return equipment != null &&
-               equipment.PlayerHasItemId == playerItem.PlayerHasItemId;
+        PlayerActiveSpell activeSpell =
+            GameBootstrapper.Instance.PlayerActiveSpellService
+                .GetByPlayerAndSlot(playerId, ActiveSpellSlot);
+
+        return activeSpell != null &&
+               activeSpell.SpellId == selectedSlot.SpellData.SpellId;
     }
 
     private void EquipSelectedItem()
     {
-        if (selectedSlot == null || selectedSlot.ItemData == null)
+        if (selectedSlot == null)
+            return;
+
+        if (selectedSlot.SpellData != null)
+        {
+            EquipSelectedSpell();
+            return;
+        }
+
+        if (selectedSlot.ItemData == null)
             return;
 
         Item item = selectedSlot.ItemData;
@@ -678,10 +839,21 @@ public class InventoryPanelController : MonoBehaviour
 
     private void UnequipSelectedItem()
     {
-        if (selectedSlot == null || selectedSlot.ItemData == null)
+        if (selectedSlot == null)
             return;
 
-        if (!IsSelectedItemEquipped())
+        if (selectedSlot.SpellData != null)
+        {
+            UnequipSelectedSpell();
+            return;
+        }
+
+        if (selectedSlot.ItemData == null)
+            return;
+
+        PlayerEquipment equipment = GetSelectedItemEquipment();
+
+        if (equipment == null)
             return;
 
         Item item = selectedSlot.ItemData;
@@ -692,8 +864,104 @@ public class InventoryPanelController : MonoBehaviour
         bool success =
             GameBootstrapper.Instance.PlayerEquipmentService.UnequipItem(
                 playerId,
-                item.EquipmentSlotId.Value
+                equipment.EquipmentSlotId
             );
+
+        if (success)
+            RefreshSelectedItem(item.ItemId);
+    }
+
+    private void EquipSelectedSpell()
+    {
+        if (selectedSlot == null || selectedSlot.SpellData == null)
+            return;
+
+        Spell spell = selectedSlot.SpellData;
+
+        if (EquipSpell(spell))
+            RefreshSelectedSpell(spell.SpellId);
+    }
+
+    private bool EquipSpell(Spell spell)
+    {
+        if (spell == null || spell.IsActive != 1)
+            return false;
+
+        int playerId =
+            GameBootstrapper.Instance.GameSession.CurrentPlayerId;
+
+        PlayerActiveSpellService activeSpellService =
+            GameBootstrapper.Instance.PlayerActiveSpellService;
+
+        PlayerActiveSpell existingSpell =
+            activeSpellService.GetByPlayerAndSpell(playerId, spell.SpellId);
+
+        if (existingSpell != null && existingSpell.SpellSlot != ActiveSpellSlot &&
+            !activeSpellService.DeactivateSpell(existingSpell.PlayerActiveSpellId))
+        {
+            return false;
+        }
+
+        return activeSpellService.ActivateSpell(
+            playerId,
+            spell.SpellId,
+            ActiveSpellSlot) > 0;
+    }
+
+    private void UnequipSelectedSpell()
+    {
+        if (selectedSlot == null || selectedSlot.SpellData == null ||
+            !IsSelectedSpellActive())
+        {
+            return;
+        }
+
+        int playerId =
+            GameBootstrapper.Instance.GameSession.CurrentPlayerId;
+
+        PlayerActiveSpell activeSpell =
+            GameBootstrapper.Instance.PlayerActiveSpellService
+                .GetByPlayerAndSlot(playerId, ActiveSpellSlot);
+
+        if (activeSpell != null &&
+            GameBootstrapper.Instance.PlayerActiveSpellService
+                .DeactivateSpell(activeSpell.PlayerActiveSpellId))
+        {
+            RefreshSelectedSpell(selectedSlot.SpellData.SpellId);
+        }
+    }
+
+    private void HandleEquipmentSlotDrop(
+        InventoryItemSlotUI draggedSlot,
+        int equipmentSlotId)
+    {
+        if (draggedSlot == null)
+            return;
+
+        if (equipmentSlotId == SpellEquipmentSlotId)
+        {
+            if (draggedSlot.SpellData != null && EquipSpell(draggedSlot.SpellData))
+                RefreshSelectedSpell(draggedSlot.SpellData.SpellId);
+
+            return;
+        }
+
+        Item item = draggedSlot.ItemData;
+
+        if (item == null || !item.EquipmentSlotId.HasValue ||
+            item.EquipmentSlotId.Value != equipmentSlotId)
+        {
+            return;
+        }
+
+        int playerId =
+            GameBootstrapper.Instance.GameSession.CurrentPlayerId;
+
+        bool success =
+            GameBootstrapper.Instance.PlayerEquipmentService.EquipItem(
+                playerId,
+                item.ItemId,
+                equipmentSlotId);
 
         if (success)
             RefreshSelectedItem(item.ItemId);
@@ -711,6 +979,22 @@ public class InventoryPanelController : MonoBehaviour
                 itemSlot.ItemData != null &&
                 itemSlot.ItemData.ItemId == itemId
         );
+
+        if (slot != null)
+            OnSlotSelected(slot);
+    }
+
+    private void RefreshSelectedSpell(int spellId)
+    {
+        RefreshEquipmentPart();
+        RefreshCharacterStats();
+
+        LoadInventoryItems(currentCategory);
+
+        InventoryItemSlotUI slot = itemSlots.Find(
+            itemSlot =>
+                itemSlot.SpellData != null &&
+                itemSlot.SpellData.SpellId == spellId);
 
         if (slot != null)
             OnSlotSelected(slot);
@@ -741,6 +1025,8 @@ public class InventoryPanelController : MonoBehaviour
 
         SetEquipmentButtonSprite(
             bootsEquipmentImage, defaultBootsSprite);
+
+        SetEquipmentButtonSprite(spellEquipmentImage, defaultSpellSprite);
 
         int playerId =
             GameBootstrapper.Instance.GameSession.CurrentPlayerId;
@@ -780,6 +1066,25 @@ public class InventoryPanelController : MonoBehaviour
                 itemSprite
             );
         }
+
+        PlayerActiveSpell activeSpell =
+            GameBootstrapper.Instance.PlayerActiveSpellService
+                .GetByPlayerAndSlot(playerId, ActiveSpellSlot);
+
+        if (activeSpell == null)
+            return;
+
+        Spell equippedSpell =
+            GameBootstrapper.Instance.SpellService
+                .GetSpellById(activeSpell.SpellId);
+
+        if (equippedSpell == null || equippedSpell.IsActive != 1)
+            return;
+
+        Sprite spellSprite =
+            Resources.Load<Sprite>("Items/Spells/" + equippedSpell.SpellName);
+
+        SetEquipmentButtonSprite(spellEquipmentImage, spellSprite);
     }
 
     private void SetEquipmentSlotSprite(int equipmentSlotId, Sprite sprite)

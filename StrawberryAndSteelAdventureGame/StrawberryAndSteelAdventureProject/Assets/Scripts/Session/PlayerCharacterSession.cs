@@ -1,5 +1,6 @@
 
 using System;
+using UnityEngine;
 
 public class PlayerCharacterSession
 {
@@ -9,7 +10,7 @@ public class PlayerCharacterSession
 
     // Health
     public int MaxHealth { get; private set; }
-    public int CurrentHealth { get; private set; }
+    public float CurrentHealth { get; private set; }
 
     // Mana
     public int MaxMana { get; private set; }
@@ -76,9 +77,19 @@ public class PlayerCharacterSession
         OnStatsChanged?.Invoke();
     }
 
+    // XP successfully saved to database.
     public void MarkXPSaved()
     {
         SavedXP = CurrentXP;
+        OnStatsChanged?.Invoke();
+    }
+
+    // Discard XP earned in an unfinished level.
+    public void DiscardUnsavedXP()
+    {
+        CurrentXP = SavedXP;
+
+        OnStatsChanged?.Invoke();
     }
 
     public void TakeDamage(int damage)
@@ -86,17 +97,19 @@ public class PlayerCharacterSession
         if (damage <= 0 || IsDead)
             return;
 
-        CurrentHealth = Math.Max(0, CurrentHealth - damage);
+        CurrentHealth = Math.Max(0f, CurrentHealth - damage);
 
         OnStatsChanged?.Invoke();
     }
 
-    public void RestoreHealth(int amount)
+    public void RestoreHealth(float amount)
     {
         if (amount <= 0 || IsDead)
             return;
 
-        CurrentHealth = Math.Min(MaxHealth, CurrentHealth + amount);
+        CurrentHealth = Math.Min(
+            (float)MaxHealth,
+            CurrentHealth + amount);
 
         OnStatsChanged?.Invoke();
     }

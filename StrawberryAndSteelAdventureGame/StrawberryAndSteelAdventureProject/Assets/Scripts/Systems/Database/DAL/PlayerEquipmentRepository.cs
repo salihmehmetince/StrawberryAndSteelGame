@@ -45,6 +45,95 @@ public class PlayerEquipmentRepository
         return database.Update(playerEquipment) > 0;
     }
 
+    public bool EquipOrReplace(
+        int playerId,
+        int playerHasItemId,
+        int equipmentSlotId)
+    {
+        bool success = false;
+
+        database.RunInTransaction(() =>
+        {
+            List<PlayerEquipment> playerAssignments =
+                GetByPlayerId(playerId);
+
+            PlayerEquipment existingItemAssignment = playerAssignments.Find(
+                assignment => assignment.PlayerHasItemId == playerHasItemId);
+
+            PlayerEquipment targetAssignment = playerAssignments.Find(
+                assignment => assignment.EquipmentSlotId == equipmentSlotId);
+
+            if (targetAssignment != null &&
+                targetAssignment.PlayerHasItemId == playerHasItemId)
+            {
+                DeleteAssignmentsForItemExcept(
+                    playerAssignments,
+                    playerHasItemId,
+                    targetAssignment.PlayerEquipmentId);
+                success = true;
+                return;
+            }
+
+            if (targetAssignment != null)
+            {
+                targetAssignment.PlayerHasItemId = playerHasItemId;
+
+                if (database.Update(targetAssignment) <= 0)
+                    return;
+
+                DeleteAssignmentsForItemExcept(
+                    playerAssignments,
+                    playerHasItemId,
+                    targetAssignment.PlayerEquipmentId);
+
+                success = true;
+                return;
+            }
+
+            if (existingItemAssignment != null)
+            {
+                existingItemAssignment.EquipmentSlotId = equipmentSlotId;
+                if (database.Update(existingItemAssignment) <= 0)
+                    return;
+
+                DeleteAssignmentsForItemExcept(
+                    playerAssignments,
+                    playerHasItemId,
+                    existingItemAssignment.PlayerEquipmentId);
+                success = true;
+                return;
+            }
+
+            PlayerEquipment newAssignment = new PlayerEquipment
+            {
+                PlayerId = playerId,
+                PlayerHasItemId = playerHasItemId,
+                EquipmentSlotId = equipmentSlotId
+            };
+
+            database.Insert(newAssignment);
+            success = newAssignment.PlayerEquipmentId > 0;
+        });
+
+        return success;
+    }
+
+    private void DeleteAssignmentsForItemExcept(
+        List<PlayerEquipment> assignments,
+        int playerHasItemId,
+        int retainedEquipmentId)
+    {
+        foreach (PlayerEquipment assignment in assignments)
+        {
+            if (assignment.PlayerHasItemId == playerHasItemId &&
+                assignment.PlayerEquipmentId != retainedEquipmentId)
+            {
+                database.Delete<PlayerEquipment>(
+                    assignment.PlayerEquipmentId);
+            }
+        }
+    }
+
     public bool Delete(int playerEquipmentId)
     {
         return database.Delete<PlayerEquipment>(playerEquipmentId) > 0;

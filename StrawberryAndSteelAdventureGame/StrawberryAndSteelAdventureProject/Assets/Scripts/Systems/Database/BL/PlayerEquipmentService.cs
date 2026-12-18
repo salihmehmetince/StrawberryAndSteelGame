@@ -64,27 +64,10 @@ public class PlayerEquipmentService
         if (playerItem == null || playerItem.Quantity <= 0)
             return false;
 
-        PlayerEquipment existingEquipment =
-            equipmentRepository.GetByPlayerAndSlot(
-                playerId,
-                equipmentSlotId
-            );
-
-        if (existingEquipment != null)
-        {
-            existingEquipment.PlayerHasItemId = playerItem.PlayerHasItemId;
-
-            return equipmentRepository.Update(existingEquipment);
-        }
-
-        PlayerEquipment equipment = new PlayerEquipment
-        {
-            PlayerId = playerId,
-            PlayerHasItemId = playerItem.PlayerHasItemId,
-            EquipmentSlotId = equipmentSlotId
-        };
-
-        return equipmentRepository.Add(equipment) > 0;
+        return equipmentRepository.EquipOrReplace(
+            playerId,
+            playerItem.PlayerHasItemId,
+            equipmentSlotId);
     }
 
     public bool UnequipItem(int playerId, int equipmentSlotId)

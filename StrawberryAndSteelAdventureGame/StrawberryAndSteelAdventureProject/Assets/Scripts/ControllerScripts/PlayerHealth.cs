@@ -1,4 +1,5 @@
 using System;
+using System.Collections;
 using UnityEngine;
 
 /// <summary>
@@ -7,12 +8,15 @@ using UnityEngine;
 /// </summary>
 public class PlayerHealth : MonoBehaviour
 {
+    private const float HealingIntervalSeconds = 5f;
+
     public event Action OnHealthChanged;
 
     private PlayerCharacterSession characterSession;
     private PlayerDefence playerDefence;
+    private Coroutine healingCoroutine;
 
-    public int CurrentHealth => characterSession != null
+    public float CurrentHealth => characterSession != null
         ? characterSession.CurrentHealth
         : 0;
 
@@ -30,6 +34,9 @@ public class PlayerHealth : MonoBehaviour
     private void OnEnable()
     {
         BindSession();
+
+        if (healingCoroutine == null)
+            healingCoroutine = StartCoroutine(RegenerateHealthOverTime());
     }
 
     private void Start()
@@ -40,6 +47,12 @@ public class PlayerHealth : MonoBehaviour
 
     private void OnDisable()
     {
+        if (healingCoroutine != null)
+        {
+            StopCoroutine(healingCoroutine);
+            healingCoroutine = null;
+        }
+
         if (characterSession != null)
             characterSession.OnStatsChanged -= ForwardHealthChanged;
 
@@ -63,7 +76,7 @@ public class PlayerHealth : MonoBehaviour
         characterSession.TakeDamage(finalDamage);
     }
 
-    public void RestoreHealth(int amount)
+    public void RestoreHealth(float amount)
     {
         BindSession();
 
@@ -71,6 +84,50 @@ public class PlayerHealth : MonoBehaviour
             return;
 
         characterSession.RestoreHealth(amount);
+    }
+
+    private IEnumerator RegenerateHealthOverTime()
+    {
+        WaitForSeconds interval =
+            new WaitForSeconds(HealingIntervalSeconds);
+
+        while (true)
+        {
+            yield return interval;
+            HealFromHealingStat();
+        }
+    }
+
+    private void HealFromHealingStat()
+    {
+        BindSession();
+
+        if (characterSession == null ||
+            characterSession.IsDead ||
+            CurrentHealth >= MaxHealth)
+            return;
+
+        GameBootstrapper bootstrapper = GameBootstrapper.Instance;
+
+        if (bootstrapper == null ||
+            bootstrapper.GameSession == null ||
+            bootstrapper.PlayerCharacterLevelStatsService == null)
+        {
+            return;
+        }
+
+        int playerId = bootstrapper.GameSession.CurrentPlayerId;
+
+        if (playerId <= 0)
+            return;
+
+        PlayerCharacterLevelStats stats =
+            bootstrapper.PlayerCharacterLevelStatsService.GetLevelStats(playerId);
+
+        if (stats == null || stats.HealingPower <= 0f)
+            return;
+
+        RestoreHealth(stats.HealingPower);
     }
 
     private void BindSession()
