@@ -6,9 +6,39 @@ public class PlayerSpellAttackController : MonoBehaviour
     [Header("Spell Attack")]
     [SerializeField] private TMP_Text SpellAttackText;
 
-    private void Start()
+    private PlayerCharacterSession characterSession;
+
+    private void OnEnable()
     {
+        BindCharacterSession();
         RefreshSpellAttack();
+    }
+
+    private void OnDisable()
+    {
+        if (characterSession != null)
+            characterSession.OnStatsChanged -= RefreshSpellAttack;
+
+        characterSession = null;
+    }
+
+    private void BindCharacterSession()
+    {
+        GameBootstrapper bootstrapper = GameBootstrapper.Instance;
+        PlayerCharacterSession activeSession = bootstrapper != null
+            ? bootstrapper.PlayerCharacterSession
+            : null;
+
+        if (characterSession == activeSession)
+            return;
+
+        if (characterSession != null)
+            characterSession.OnStatsChanged -= RefreshSpellAttack;
+
+        characterSession = activeSession;
+
+        if (characterSession != null)
+            characterSession.OnStatsChanged += RefreshSpellAttack;
     }
 
     private void RefreshSpellAttack()

@@ -6,9 +6,39 @@ public class PlayerMovementSpeedController : MonoBehaviour
     [Header("Movement Speed")]
     [SerializeField] private TMP_Text MovementSpeedText;
 
-    private void Start()
+    private PlayerCharacterSession characterSession;
+
+    private void OnEnable()
     {
+        BindCharacterSession();
         RefreshMovementSpeed();
+    }
+
+    private void OnDisable()
+    {
+        if (characterSession != null)
+            characterSession.OnStatsChanged -= RefreshMovementSpeed;
+
+        characterSession = null;
+    }
+
+    private void BindCharacterSession()
+    {
+        GameBootstrapper bootstrapper = GameBootstrapper.Instance;
+        PlayerCharacterSession activeSession = bootstrapper != null
+            ? bootstrapper.PlayerCharacterSession
+            : null;
+
+        if (characterSession == activeSession)
+            return;
+
+        if (characterSession != null)
+            characterSession.OnStatsChanged -= RefreshMovementSpeed;
+
+        characterSession = activeSession;
+
+        if (characterSession != null)
+            characterSession.OnStatsChanged += RefreshMovementSpeed;
     }
 
     private void RefreshMovementSpeed()

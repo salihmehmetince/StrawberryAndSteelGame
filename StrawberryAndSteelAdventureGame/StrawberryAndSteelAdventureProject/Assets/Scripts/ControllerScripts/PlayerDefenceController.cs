@@ -6,9 +6,39 @@ public class PlayerDefenceController : MonoBehaviour
     [Header("Defence")]
     [SerializeField] private TMP_Text DefenceText;
 
-    private void Start()
+    private PlayerCharacterSession characterSession;
+
+    private void OnEnable()
     {
+        BindCharacterSession();
         RefreshDefence();
+    }
+
+    private void OnDisable()
+    {
+        if (characterSession != null)
+            characterSession.OnStatsChanged -= RefreshDefence;
+
+        characterSession = null;
+    }
+
+    private void BindCharacterSession()
+    {
+        GameBootstrapper bootstrapper = GameBootstrapper.Instance;
+        PlayerCharacterSession activeSession = bootstrapper != null
+            ? bootstrapper.PlayerCharacterSession
+            : null;
+
+        if (characterSession == activeSession)
+            return;
+
+        if (characterSession != null)
+            characterSession.OnStatsChanged -= RefreshDefence;
+
+        characterSession = activeSession;
+
+        if (characterSession != null)
+            characterSession.OnStatsChanged += RefreshDefence;
     }
 
     private void RefreshDefence()

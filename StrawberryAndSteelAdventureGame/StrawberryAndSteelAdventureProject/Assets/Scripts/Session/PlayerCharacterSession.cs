@@ -90,8 +90,20 @@ public class PlayerCharacterSession
             return;
         }
 
+        float multiplierRatio = multiplier / TemporaryStatMultiplier;
         TemporaryStatMultiplier = multiplier;
+
+        // Scale current resources before the new maximums are applied.
+        // Clamping to the smaller normal maximum first would halve an
+        // already clamped value and lose the transformation bonus.
+        CurrentHealth = Mathf.Max(0f, CurrentHealth * multiplierRatio);
+        CurrentMana = Mathf.Max(
+            0,
+            Mathf.RoundToInt(CurrentMana * multiplierRatio)
+        );
+
         RecalculateMaximumResources();
+
         OnStatsChanged?.Invoke();
     }
 
