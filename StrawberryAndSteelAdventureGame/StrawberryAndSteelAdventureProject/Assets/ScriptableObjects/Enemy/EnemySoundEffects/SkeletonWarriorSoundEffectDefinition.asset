@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 47ad4059156ee60439c73d3f3973ce23, type: 3}
+  m_Name: SkeletonWarriorSoundEffectDefinition
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyStateAudioDefinition
+  defaultAudio: {fileID: 8300000, guid: 7592d3abb53e14da8b29227d4b2011e3, type: 3}
+  idleAudio: {fileID: 8300000, guid: 4efbc380fa09d42a58aa2525a076ea31, type: 3}
+  patrolAudio: {fileID: 8300000, guid: 96a2f6f95f4994aceb198857afee6516, type: 3}
+  chaseAudio: {fileID: 8300000, guid: bbd6f387f9dab4575982b233ba2dad90, type: 3}
+  attackAudio: {fileID: 8300000, guid: 9a2d033f7760b4ef09400945a538ccd9, type: 3}
+  specialAttackAudio: {fileID: 0}
+  hurtAudio: {fileID: 8300000, guid: c55fb47f6865f480c989e8407de1d19c, type: 3}
+  deathAudio: {fileID: 8300000, guid: 8a42266be58db4c518b5d4e47cc0f780, type: 3}
+  healAudio: {fileID: 0}

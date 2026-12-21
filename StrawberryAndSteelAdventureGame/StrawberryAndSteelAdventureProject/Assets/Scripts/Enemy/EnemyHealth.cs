@@ -14,6 +14,10 @@ public class EnemyHealth : MonoBehaviour
     [SerializeField] private int blinkCount = 3;
     [SerializeField] private float blinkInterval = 0.15f;
 
+    [Header("Hurt Feedback")]
+    [Tooltip("Disable when an enemy brain controls hurt stagger/animation itself (e.g. armored enemies).")]
+    [SerializeField] private bool playHurtAnimation = true;
+
     private EnemyAnimationController animationController;
     private SpriteRenderer[] spriteRenderers;
     private Collider2D[] enemyColliders;
@@ -82,7 +86,9 @@ public class EnemyHealth : MonoBehaviour
 
         OnDamageReceived?.Invoke(damage, isCritical);
         OnHealthChanged?.Invoke(CurrentHealth, MaxHealth);
-        animationController?.PlayHurt();
+
+        if (playHurtAnimation)
+            animationController?.PlayHurt();
     }
 
     public void Heal(int amount)

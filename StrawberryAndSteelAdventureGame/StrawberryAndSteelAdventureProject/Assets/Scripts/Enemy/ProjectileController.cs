@@ -8,6 +8,10 @@ public class ProjectileController : MonoBehaviour
     [Header("References")]
     [SerializeField] private ProjectileDefinition projectileDefinition;
 
+    [Header("Hit Behavior")]
+    [Tooltip("If enabled, projectile is destroyed immediately on hitting the player (arrows, fireballs) instead of sticking.")]
+    [SerializeField] private bool destroyOnPlayerHit;
+
     [Header("Sticky Effect")]
     [SerializeField, Min(0.1f)] private float stuckDuration = 2.5f;
 
@@ -130,7 +134,12 @@ public class ProjectileController : MonoBehaviour
         {
             hasHitPlayer = true;
             OnPlayerHit?.Invoke(projectileDefinition, other);
-            StickToPlayer(other);
+
+            if (destroyOnPlayerHit)
+                Destroy(gameObject);
+            else
+                StickToPlayer(other);
+
             return;
         }
 

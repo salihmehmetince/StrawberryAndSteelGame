@@ -6,14 +6,35 @@ public class EnemyAnimationController
     private static readonly int IdleId = Animator.StringToHash("IsIdle");
     private static readonly int RunId = Animator.StringToHash("IsRun");
     private static readonly int AttackId = Animator.StringToHash("IsAttack");
+    private static readonly int SpecialAttackId = Animator.StringToHash("IsSpecialAttack");
     private static readonly int HurtId = Animator.StringToHash("IsHurt");
     private static readonly int DeathId = Animator.StringToHash("IsDeath");
 
     private readonly Animator animator;
+    private readonly bool hasSpecialAttackParameter;
 
     public EnemyAnimationController(Animator animator)
     {
         this.animator = animator;
+        hasSpecialAttackParameter = HasBoolParameter(animator, SpecialAttackId);
+    }
+
+    private static bool HasBoolParameter(Animator targetAnimator, int parameterHash)
+    {
+        if (targetAnimator == null || targetAnimator.runtimeAnimatorController == null)
+            return false;
+
+        AnimatorControllerParameter[] parameters = targetAnimator.parameters;
+        for (int i = 0; i < parameters.Length; i++)
+        {
+            if (parameters[i].nameHash == parameterHash &&
+                parameters[i].type == AnimatorControllerParameterType.Bool)
+            {
+                return true;
+            }
+        }
+
+        return false;
     }
 
     public void PlayIdle()
@@ -29,6 +50,14 @@ public class EnemyAnimationController
     public void PlayAttack()
     {
         SetAnimation("IsAttack");
+    }
+
+    public void PlaySpecialAttack()
+    {
+        if (hasSpecialAttackParameter)
+            SetAnimation("IsSpecialAttack");
+        else
+            SetAnimation("IsAttack");
     }
 
     public void PlayHurt()
@@ -118,12 +147,15 @@ public class EnemyAnimationController
         bool idle = parameter == "IsIdle";
         bool run = parameter == "IsRun";
         bool attack = parameter == "IsAttack";
+        bool specialAttack = parameter == "IsSpecialAttack";
         bool hurt = parameter == "IsHurt";
         bool death = parameter == "IsDeath";
 
         animator.SetBool(IdleId, idle);
         animator.SetBool(RunId, run);
         animator.SetBool(AttackId, attack);
+        if (hasSpecialAttackParameter)
+            animator.SetBool(SpecialAttackId, specialAttack);
         animator.SetBool(HurtId, hurt);
         animator.SetBool(DeathId, death);
     }
