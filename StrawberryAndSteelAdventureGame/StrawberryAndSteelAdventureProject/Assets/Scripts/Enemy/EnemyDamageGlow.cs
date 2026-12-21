@@ -37,13 +37,13 @@ public class EnemyDamageGlow : MonoBehaviour
     private void OnEnable()
     {
         if (enemyHealth != null)
-            enemyHealth.OnHealthChanged += HandleHealthChanged;
+            enemyHealth.OnDamageReceived += HandleDamageReceived;
     }
 
     private void OnDisable()
     {
         if (enemyHealth != null)
-            enemyHealth.OnHealthChanged -= HandleHealthChanged;
+            enemyHealth.OnDamageReceived -= HandleDamageReceived;
 
         if (glowCoroutine != null)
         {
@@ -55,18 +55,15 @@ public class EnemyDamageGlow : MonoBehaviour
             spriteRenderer.color = originalColor;
     }
 
-    private void HandleHealthChanged(float currentHealth, float maxHealth)
+    private void HandleDamageReceived(int damage, bool isCritical)
     {
-        if (enemyHealth.IsDead)
+        if (enemyHealth.IsDead || enemyHealth.CurrentHealth <= 0f || damage <= 0)
             return;
 
-        if (currentHealth < maxHealth)
-        {
-            if (glowCoroutine != null)
-                StopCoroutine(glowCoroutine);
+        if (glowCoroutine != null)
+            StopCoroutine(glowCoroutine);
 
-            glowCoroutine = StartCoroutine(PlayGlow());
-        }
+        glowCoroutine = StartCoroutine(PlayGlow());
     }
 
     private IEnumerator PlayGlow()

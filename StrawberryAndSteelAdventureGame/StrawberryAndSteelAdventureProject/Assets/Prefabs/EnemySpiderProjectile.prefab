@@ -97,7 +97,7 @@ CircleCollider2D:
   m_CompositeOperation: 0
   m_CompositeOrder: 0
   m_Offset: {x: 0, y: 0}
-  m_Radius: 0.4
+  m_Radius: 0.34
 --- !u!114 &6538807330995410115
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -112,6 +112,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ProjectileController
   projectileDefinition: {fileID: 11400000, guid: a83a1682738fbe84a8821d8b5859f69d, type: 2}
   stuckDuration: 2.5
+  obstacleLayers:
+    serializedVersion: 2
+    m_Bits: 1032
+  rotateTowardsDirection: 0
 --- !u!1 &2878722289222163779
 GameObject:
   m_ObjectHideFlags: 0

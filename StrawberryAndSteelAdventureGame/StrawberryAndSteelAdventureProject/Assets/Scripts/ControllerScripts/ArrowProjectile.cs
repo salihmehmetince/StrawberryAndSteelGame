@@ -58,7 +58,7 @@ public class ArrowProjectile : MonoBehaviour
 
     private void OnTriggerEnter2D(Collider2D other)
     {
-        if (!initialized)
+        if (!initialized || other.isTrigger)
             return;
 
         EnemyHealth enemyHealth = other.GetComponentInParent<EnemyHealth>();

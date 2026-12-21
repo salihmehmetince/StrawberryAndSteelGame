@@ -15,6 +15,12 @@ public class EnemyCombat : MonoBehaviour
 
     public void Attack()
     {
+        if (enemyDefinition == null)
+        {
+            Debug.LogError("EnemyCombat: EnemyDefinition is not assigned!", this);
+            return;
+        }
+
         ResolvePlayerHealth();
 
         if (playerHealth == null || playerHealth.IsDead)
@@ -41,6 +47,12 @@ public class EnemyCombat : MonoBehaviour
         GameObject player = GameObject.FindGameObjectWithTag("Player");
 
         if (player != null)
+        {
             playerHealth = player.GetComponent<PlayerHealth>();
+            if (playerHealth == null)
+                playerHealth = player.GetComponentInChildren<PlayerHealth>();
+            if (playerHealth == null)
+                playerHealth = player.GetComponentInParent<PlayerHealth>();
+        }
     }
 }

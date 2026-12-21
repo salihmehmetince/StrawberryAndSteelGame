@@ -1,4 +1,3 @@
-
 using System;
 using System.Collections;
 using UnityEngine;
@@ -11,6 +10,11 @@ public class ProjectileController : MonoBehaviour
 
     [Header("Sticky Effect")]
     [SerializeField, Min(0.1f)] private float stuckDuration = 2.5f;
+
+    [Header("Collision")]
+    [Tooltip("Layers that destroy the projectile on contact (e.g. Ground, Obstacle).")]
+    [SerializeField] private LayerMask obstacleLayers;
+    [SerializeField] private bool rotateTowardsDirection;
 
     private Rigidbody2D rb;
     private Collider2D projectileCollider;
@@ -26,6 +30,7 @@ public class ProjectileController : MonoBehaviour
     public ProjectileDefinition Definition => projectileDefinition;
 
     public event Action<ProjectileDefinition, Collider2D> OnPlayerHit;
+    public event Action<ProjectileController> OnDestroyed;
 
     private void Awake()
     {
@@ -44,7 +49,7 @@ public class ProjectileController : MonoBehaviour
 
     private void FixedUpdate()
     {
-        if (!isLaunched || isStuck || rb == null)
+        if (!isLaunched || isStuck || rb == null || !rb.simulated)
             return;
 
         rb.linearVelocity = movementDirection * currentSpeed;
@@ -57,7 +62,7 @@ public class ProjectileController : MonoBehaviour
 
         if (projectileDefinition == null)
         {
-            Debug.LogError("[ProjectileController] Projectile Definition atanmamýþ!", this);
+            Debug.LogError("[ProjectileController] Projectile Definition atanmamÄ±ÅŸ!", this);
             Destroy(gameObject);
             return;
         }
@@ -67,19 +72,25 @@ public class ProjectileController : MonoBehaviour
 
         if (rb == null)
         {
-            Debug.LogError("[ProjectileController] Rigidbody2D bulunamadý!", this);
+            Debug.LogError("[ProjectileController] Rigidbody2D bulunamadÄ±!", this);
             Destroy(gameObject);
             return;
         }
 
         if (direction.sqrMagnitude <= 0.0001f)
         {
-            Debug.LogWarning("[ProjectileController] Geçersiz fýrlatma yönü!", this);
+            Debug.LogWarning("[ProjectileController] GeÃ§ersiz fÄ±rlatma yÃ¶nÃ¼!", this);
             Destroy(gameObject);
             return;
         }
 
         movementDirection = direction.normalized;
+
+        if (rotateTowardsDirection)
+        {
+            float angle = Mathf.Atan2(movementDirection.y, movementDirection.x) * Mathf.Rad2Deg;
+            transform.rotation = Quaternion.Euler(0f, 0f, angle);
+        }
 
         currentSpeed = projectileDefinition.MovementSpeed;
         remainingLifetime = projectileDefinition.Lifetime;
@@ -107,7 +118,7 @@ public class ProjectileController : MonoBehaviour
 
     private void OnTriggerEnter2D(Collider2D other)
     {
-        if (!isLaunched || hasHitPlayer || isStuck)
+        if (!isLaunched || hasHitPlayer || isStuck || other == null)
             return;
 
         bool hitPlayer = other.CompareTag("Player") ||
@@ -115,14 +126,20 @@ public class ProjectileController : MonoBehaviour
              other.attachedRigidbody.CompareTag("Player")) ||
             other.transform.root.CompareTag("Player");
 
-        if (!hitPlayer)
+        if (hitPlayer)
+        {
+            hasHitPlayer = true;
+            OnPlayerHit?.Invoke(projectileDefinition, other);
+            StickToPlayer(other);
+            return;
+        }
+
+        if (other.isTrigger)
             return;
 
-        hasHitPlayer = true;
-
-        OnPlayerHit?.Invoke(projectileDefinition, other);
-
-        StickToPlayer(other);
+        int otherLayerMask = 1 << other.gameObject.layer;
+        if ((obstacleLayers.value & otherLayerMask) != 0)
+            Destroy(gameObject);
     }
 
     private void StickToPlayer(Collider2D playerCollider)
@@ -143,7 +160,7 @@ public class ProjectileController : MonoBehaviour
                 ? playerCollider.attachedRigidbody.transform
                 : playerCollider.transform.root;
 
-        // Mermiyi oyuncunun tam merkezine yerleþtir.
+        // Mermiyi oyuncunun tam merkezine yerleÅŸtir.
         transform.SetParent(playerTransform, false);
         transform.localPosition = Vector3.zero;
         transform.localRotation = Quaternion.identity;
@@ -160,8 +177,13 @@ public class ProjectileController : MonoBehaviour
 
     private void OnDisable()
     {
-        if (rb != null)
+        if (rb != null && rb.simulated)
             rb.linearVelocity = Vector2.zero;
+    }
+
+    private void OnDestroy()
+    {
+        OnDestroyed?.Invoke(this);
     }
 
     private void OnValidate()

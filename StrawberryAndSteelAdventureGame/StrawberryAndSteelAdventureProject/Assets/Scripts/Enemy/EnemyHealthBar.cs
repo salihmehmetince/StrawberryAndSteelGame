@@ -1,4 +1,3 @@
-
 using UnityEngine;
 using UnityEngine.UI;
 
@@ -18,12 +17,15 @@ public class EnemyHealthBar : MonoBehaviour
     [SerializeField] private float fadeInDuration = 0.2f;
     [SerializeField] private float fadeOutDuration = 0.4f;
 
+    private Vector3 initialLocalScale;
     private float hideTimer;
     private float targetAlpha;
     private float previousHealth;
 
     private void Awake()
     {
+        initialLocalScale = transform.localScale;
+
         if (enemyHealth == null)
             enemyHealth = GetComponentInParent<EnemyHealth>();
 
@@ -56,6 +58,7 @@ public class EnemyHealthBar : MonoBehaviour
 
         enemyHealth.OnHealthChanged += UpdateHealthBar;
         enemyHealth.OnDamageReceived += ShowDamageNumber;
+        enemyHealth.OnDied += HandleEnemyDied;
 
         UpdateHealthBar(
             enemyHealth.CurrentHealth,
@@ -69,22 +72,34 @@ public class EnemyHealthBar : MonoBehaviour
         {
             enemyHealth.OnHealthChanged -= UpdateHealthBar;
             enemyHealth.OnDamageReceived -= ShowDamageNumber;
+            enemyHealth.OnDied -= HandleEnemyDied;
         }
+    }
+
+    private void LateUpdate()
+    {
+        if (transform.parent == null)
+            return;
+
+        float direction = transform.parent.lossyScale.x < 0f ? -1f : 1f;
+
+        transform.localScale = new Vector3(
+            Mathf.Abs(initialLocalScale.x) * direction,
+            initialLocalScale.y,
+            initialLocalScale.z
+        );
     }
 
     private void Update()
     {
-        if (targetAlpha > 0f)
+        if (targetAlpha > 0f && hideTimer > 0f)
         {
-            if (hideTimer > 0f)
-            {
-                hideTimer -= Time.deltaTime;
+            hideTimer -= Time.deltaTime;
 
-                if (hideTimer <= 0f)
-                {
-                    hideTimer = 0f;
-                    targetAlpha = 0f;
-                }
+            if (hideTimer <= 0f)
+            {
+                hideTimer = 0f;
+                targetAlpha = 0f;
             }
         }
 
@@ -114,13 +129,24 @@ public class EnemyHealthBar : MonoBehaviour
         healthSlider.maxValue = maxHealth;
         healthSlider.value = currentHealth;
 
-        if (currentHealth < previousHealth)
+        if (currentHealth <= 0f || (enemyHealth != null && enemyHealth.IsDead))
+        {
+            hideTimer = 0f;
+            targetAlpha = 0f;
+        }
+        else if (currentHealth < previousHealth)
         {
             targetAlpha = 1f;
             hideTimer = visibleDuration;
         }
 
         previousHealth = currentHealth;
+    }
+
+    private void HandleEnemyDied()
+    {
+        hideTimer = 0f;
+        targetAlpha = 0f;
     }
 
     private void ShowDamageNumber(int damage, bool isCritical)
@@ -131,7 +157,7 @@ public class EnemyHealthBar : MonoBehaviour
         if (damageNumberSpawnPoint == null)
         {
             Debug.LogWarning(
-                "EnemyHealthBar: Damage Number Spawn Point atanmadý!",
+                "EnemyHealthBar: Damage Number Spawn Point atanmadÄ±!",
                 this
             );
             return;

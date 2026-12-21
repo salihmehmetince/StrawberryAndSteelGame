@@ -97,4 +97,13 @@ public class EnemyDetection : MonoBehaviour
             circleCollider.radius = detectionRadius;
         }
     }
+
+    private void OnDrawGizmosSelected()
+    {
+        Gizmos.color = new Color(1f, 0.85f, 0.1f, 0.85f);
+        Gizmos.DrawWireSphere(transform.position, detectionRadius);
+
+        Gizmos.color = new Color(1f, 0.2f, 0.2f, 0.9f);
+        Gizmos.DrawWireSphere(transform.position, attackRadius);
+    }
 }

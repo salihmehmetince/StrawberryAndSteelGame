@@ -9,7 +9,6 @@ public class EnemyDialogue : MonoBehaviour
     [SerializeField] private bool debugLogs = true;
 
     private AudioSource audioSource;
-    private AudioClip currentDialogueClip;
 
     public bool IsPlaying => audioSource != null && audioSource.isPlaying;
 
@@ -54,7 +53,6 @@ public class EnemyDialogue : MonoBehaviour
         }
 
         audioSource.PlayOneShot(dialogueClip);
-        currentDialogueClip = dialogueClip;
 
         if (debugLogs)
             Debug.Log($"[EnemyDialogue] State={state}; SFX='{dialogueClip.name}' started.", this);
@@ -62,8 +60,8 @@ public class EnemyDialogue : MonoBehaviour
 
     public void StopSpeaking()
     {
-        audioSource.Stop();
-        currentDialogueClip = null;
+        if (audioSource != null)
+            audioSource.Stop();
     }
 
     private AudioClip GetDialogueClip(EnemyState state)

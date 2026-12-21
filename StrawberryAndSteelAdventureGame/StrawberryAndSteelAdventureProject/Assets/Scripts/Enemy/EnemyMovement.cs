@@ -19,6 +19,9 @@ public class EnemyMovement : MonoBehaviour
 
     private bool movingToFirstPoint = true;
 
+    public MovementMode CurrentMode => currentMode;
+    public bool IsMoving => currentMode != MovementMode.None;
+
     private const float ArrivalDistance = 0.05f;
 
     private void Awake()
@@ -42,18 +45,22 @@ public class EnemyMovement : MonoBehaviour
 
     public void Walk(float x)
     {
+        bool modeChanged = currentMode != MovementMode.Walk;
         targetPosition = new Vector2(x, transform.localPosition.y);
         currentMode = MovementMode.Walk;
 
-        PlayMovementAnimation();
+        if (modeChanged)
+            PlayMovementAnimation();
     }
 
     public void Run(float x)
     {
+        bool modeChanged = currentMode != MovementMode.Run;
         targetPosition = new Vector2(x, transform.localPosition.y);
         currentMode = MovementMode.Run;
 
-        PlayMovementAnimation();
+        if (modeChanged)
+            PlayMovementAnimation();
     }
 
     public void WalkBetween(float x1, float x2)
@@ -74,10 +81,12 @@ public class EnemyMovement : MonoBehaviour
 
     public void Fly(float x, float y)
     {
+        bool modeChanged = currentMode != MovementMode.Fly;
         targetPosition = new Vector2(x, y);
         currentMode = MovementMode.Fly;
 
-        PlayMovementAnimation();
+        if (modeChanged)
+            PlayMovementAnimation();
     }
 
     public void FlyBetween(float x1, float y1, float x2, float y2)
@@ -90,6 +99,13 @@ public class EnemyMovement : MonoBehaviour
 
     private void StartBetweenMovement(MovementMode movementMode)
     {
+        if (Mathf.Abs(firstPoint.x - secondPoint.x) <= ArrivalDistance &&
+            Mathf.Abs(firstPoint.y - secondPoint.y) <= ArrivalDistance)
+        {
+            Stop();
+            return;
+        }
+
         movingToFirstPoint = true;
         targetPosition = firstPoint;
         currentMode = movementMode;
@@ -99,6 +115,12 @@ public class EnemyMovement : MonoBehaviour
 
     private void MoveTowardsTarget()
     {
+        if (enemyDefinition == null)
+        {
+            Stop();
+            return;
+        }
+
         Vector2 currentPosition = transform.localPosition;
         Vector2 difference = targetPosition - currentPosition;
         bool isFlying = currentMode == MovementMode.Fly ||

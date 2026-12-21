@@ -3,6 +3,12 @@ using UnityEngine;
 
 public class EnemyAnimationController
 {
+    private static readonly int IdleId = Animator.StringToHash("IsIdle");
+    private static readonly int RunId = Animator.StringToHash("IsRun");
+    private static readonly int AttackId = Animator.StringToHash("IsAttack");
+    private static readonly int HurtId = Animator.StringToHash("IsHurt");
+    private static readonly int DeathId = Animator.StringToHash("IsDeath");
+
     private readonly Animator animator;
 
     public EnemyAnimationController(Animator animator)
@@ -47,7 +53,14 @@ public class EnemyAnimationController
         }
 
         AnimatorStateInfo stateInfo = animator.GetCurrentAnimatorStateInfo(0);
-        return stateInfo.IsName(stateName) && stateInfo.normalizedTime >= 1f;
+
+        // The requested one-shot may have been interrupted or the Animator may
+        // use a different state name. Treat "not in that state" as finished so
+        // the brain's one-shot wait can never lock forever.
+        if (!stateInfo.IsName(stateName))
+            return true;
+
+        return stateInfo.normalizedTime >= 1f;
     }
 
     /// <summary>Returns the live Animator state and clip names for diagnostics.</summary>
@@ -102,10 +115,16 @@ public class EnemyAnimationController
 
     private void SetAnimation(string parameter)
     {
-        animator.SetBool("IsIdle", parameter == "IsIdle");
-        animator.SetBool("IsRun", parameter == "IsRun");
-        animator.SetBool("IsAttack", parameter == "IsAttack");
-        animator.SetBool("IsHurt", parameter == "IsHurt");
-        animator.SetBool("IsDeath", parameter == "IsDeath");
+        bool idle = parameter == "IsIdle";
+        bool run = parameter == "IsRun";
+        bool attack = parameter == "IsAttack";
+        bool hurt = parameter == "IsHurt";
+        bool death = parameter == "IsDeath";
+
+        animator.SetBool(IdleId, idle);
+        animator.SetBool(RunId, run);
+        animator.SetBool(AttackId, attack);
+        animator.SetBool(HurtId, hurt);
+        animator.SetBool(DeathId, death);
     }
 }

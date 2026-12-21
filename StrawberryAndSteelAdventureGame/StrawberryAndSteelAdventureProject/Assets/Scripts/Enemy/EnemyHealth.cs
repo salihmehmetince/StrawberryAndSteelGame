@@ -16,13 +16,16 @@ public class EnemyHealth : MonoBehaviour
 
     private EnemyAnimationController animationController;
     private SpriteRenderer[] spriteRenderers;
+    private Collider2D[] enemyColliders;
+    private Rigidbody2D rb;
 
     public float CurrentHealth { get; private set; }
-    public float MaxHealth => enemyDefinition.MaxHealth;
+    public float MaxHealth => enemyDefinition != null ? enemyDefinition.MaxHealth : 0f;
     public bool IsDead { get; private set; }
 
     public event Action<float, float> OnHealthChanged;
     public event Action<int, bool> OnDamageReceived;
+    public event Action OnDied;
 
     private void Awake()
     {
@@ -43,6 +46,8 @@ public class EnemyHealth : MonoBehaviour
             Debug.LogWarning("EnemyHealth: EnemyDialogue not found!", this);
 
         spriteRenderers = GetComponentsInChildren<SpriteRenderer>();
+        enemyColliders = GetComponentsInChildren<Collider2D>(true);
+        rb = GetComponent<Rigidbody2D>();
 
         CurrentHealth = enemyDefinition.MaxHealth;
 
@@ -67,15 +72,16 @@ public class EnemyHealth : MonoBehaviour
 
         CurrentHealth = Mathf.Max(0, CurrentHealth - damage);
 
-        OnDamageReceived?.Invoke(damage, isCritical);
-        OnHealthChanged?.Invoke(CurrentHealth, MaxHealth);
-
         if (CurrentHealth == 0)
         {
+            OnDamageReceived?.Invoke(damage, isCritical);
+            OnHealthChanged?.Invoke(CurrentHealth, MaxHealth);
             Die();
             return;
         }
 
+        OnDamageReceived?.Invoke(damage, isCritical);
+        OnHealthChanged?.Invoke(CurrentHealth, MaxHealth);
         animationController?.PlayHurt();
     }
 
@@ -96,13 +102,34 @@ public class EnemyHealth : MonoBehaviour
 
         IsDead = true;
 
+        DisableCollidersAndPhysics();
         GiveXPReward();
 
         animationController?.PlayDeath();
 
         enemyDialogue?.Speak(EnemyState.Death, true);
 
+        OnDied?.Invoke();
+
         StartCoroutine(DeathEffect());
+    }
+
+    private void DisableCollidersAndPhysics()
+    {
+        if (enemyColliders != null)
+        {
+            foreach (Collider2D col in enemyColliders)
+            {
+                if (col != null)
+                    col.enabled = false;
+            }
+        }
+
+        if (rb != null)
+        {
+            rb.linearVelocity = Vector2.zero;
+            rb.simulated = false;
+        }
     }
 
     private void GiveXPReward()

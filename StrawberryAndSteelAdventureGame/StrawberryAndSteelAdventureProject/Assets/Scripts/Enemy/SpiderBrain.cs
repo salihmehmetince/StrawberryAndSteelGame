@@ -1,4 +1,3 @@
-
 using System.Collections.Generic;
 using UnityEngine;
 
@@ -21,7 +20,7 @@ public sealed class SpiderBrain : MonoBehaviour
     [SerializeField, Min(0f)] private float patrolIdleDuration = 3f;
 
     [Header("Visual")]
-    [Tooltip("Sprite, localScale.x pozitifken saða bakýyorsa açýk býrak. Sola bakýyorsa kapat.")]
+    [Tooltip("Sprite, localScale.x pozitifken saÄŸa bakÄ±yorsa aÃ§Ä±k bÄ±rak. Sola bakÄ±yorsa kapat.")]
     [SerializeField] private bool spriteFacesRight = true;
 
     [Header("Combat")]
@@ -36,7 +35,7 @@ public sealed class SpiderBrain : MonoBehaviour
     [SerializeField, Min(0f)] private float stateAudioInterval = 5f;
 
     [Header("Debug")]
-    [SerializeField] private bool debugLogs = true;
+    [SerializeField] private bool debugLogs;
 
     private const float ArriveDistance = 0.08f;
     private const float FaceDeadZone = 0.05f;
@@ -61,7 +60,6 @@ public sealed class SpiderBrain : MonoBehaviour
     private float hurtTimer;
     private float patrolTimer;
     private float patrolIdleTimer;
-    private float previousHealth;
     private float lastFaceX;
     private bool stateInitialized;
     private bool patrolStarted;
@@ -74,6 +72,7 @@ public sealed class SpiderBrain : MonoBehaviour
     private string lastLoggedAnimationInfo;
     private float debugLogTimer;
     private Transform boundPlayerTransform;
+    private PlayerHealth boundPlayerHealth;
 
     private void Start()
     {
@@ -100,9 +99,11 @@ public sealed class SpiderBrain : MonoBehaviour
             return;
         }
 
+        health.OnDamageReceived += HandleDamageReceived;
+        health.OnDied += StopForDeath;
+
         startingLocalPosition = transform.localPosition;
         lastFaceX = transform.position.x;
-        previousHealth = health.CurrentHealth;
 
         specialAttackMaximumInterval = Mathf.Max(
             specialAttackMinimumInterval,
@@ -116,13 +117,13 @@ public sealed class SpiderBrain : MonoBehaviour
 
     private void OnDestroy()
     {
-        for (int i = 0; i < activeProjectiles.Count; i++)
+        if (health != null)
         {
-            if (activeProjectiles[i] != null)
-                activeProjectiles[i].OnPlayerHit -= OnProjectileHit;
+            health.OnDamageReceived -= HandleDamageReceived;
+            health.OnDied -= StopForDeath;
         }
 
-        activeProjectiles.Clear();
+        ClearActiveProjectileSubscriptions();
     }
 
     private void LateUpdate()
@@ -160,25 +161,6 @@ public sealed class SpiderBrain : MonoBehaviour
         attackTimer = Mathf.Max(0f, attackTimer - dt);
         attackAnimationTimer = Mathf.Max(0f, attackAnimationTimer - dt);
 
-        // Hasar alma: can her azaldýðýnda Hurt.
-        if (health.CurrentHealth < previousHealth)
-        {
-            previousHealth = health.CurrentHealth;
-            hurtTimer = hurtDuration;
-            patrolTimer = 0f;
-            patrolIdleTimer = 0f;
-            isPatrolIdle = false;
-            specialRecoveryTimer = 0f;
-            attackAnimationTimer = 0f;
-            StopMoving();
-            PlayAnimation(BrainAnimation.Hurt, true);
-            SetState(EnemyState.Hurt, true);
-        }
-        else
-        {
-            previousHealth = health.CurrentHealth;
-        }
-
         if (hurtTimer > 0f)
         {
             hurtTimer -= dt;
@@ -190,7 +172,6 @@ public sealed class SpiderBrain : MonoBehaviour
             }
         }
 
-        // Özel saldýrý sonrasý toparlanma: diðer kararlar çalýþmaz.
         // Keep one-shot actions visible until their Animator state completes.
         if (IsOneShotAnimationPending())
         {
@@ -199,6 +180,7 @@ public sealed class SpiderBrain : MonoBehaviour
             return;
         }
 
+        // Ã–zel saldÄ±rÄ± sonrasÄ± toparlanma: diÄŸer kararlar Ã§alÄ±ÅŸmaz.
         if (specialRecoveryTimer > 0f)
         {
             specialRecoveryTimer -= dt;
@@ -211,11 +193,11 @@ public sealed class SpiderBrain : MonoBehaviour
 
         Transform player = detection.PlayerTransform;
 
-        if (!detection.IsPlayerDetected || player == null)
+        if (!detection.IsPlayerDetected || player == null || (boundPlayerHealth != null && boundPlayerHealth.IsDead))
         {
             if (playerWasDetected)
             {
-                // Takip bitti: önce baþlangýç noktasýna dön, sonra devriyeye devam et.
+                // Takip bitti: Ã¶nce baÅŸlangÄ±Ã§ noktasÄ±na dÃ¶n, sonra devriyeye devam et.
                 playerWasDetected = false;
                 returningToStart = true;
             }
@@ -258,7 +240,7 @@ public sealed class SpiderBrain : MonoBehaviour
 
             bool attackReady = attackTimer <= 0f;
 
-            // Yeni state'e girerken ses bir kez çalar; menzilde kalýrsak her vuruþta yeniden baþlar.
+            // Yeni state'e girerken ses bir kez Ã§alar; menzilde kalÄ±rsak her vuruÅŸta yeniden baÅŸlar.
             SetState(EnemyState.Attack, attackReady);
 
             if (attackReady)
@@ -268,10 +250,9 @@ public sealed class SpiderBrain : MonoBehaviour
                 attackTimer = Mathf.Max(0.05f, attackCooldown);
                 attackAnimationTimer = attackAnimationDuration;
             }
-            else
+            else if (attackAnimationTimer <= 0f)
             {
-                if (attackAnimationTimer <= 0f)
-                    PlayAnimation(BrainAnimation.Idle); // sadece deðiþince çaðrýlýr
+                PlayAnimation(BrainAnimation.Idle);
             }
         }
         else
@@ -282,22 +263,54 @@ public sealed class SpiderBrain : MonoBehaviour
                 ? transform.parent.InverseTransformPoint(player.position).x
                 : player.position.x;
 
-            movement.Walk(playerLocalX);
-            SetState(EnemyState.Chase);
-            PlayAnimation(BrainAnimation.Run);
+            float horizontalDistance = Mathf.Abs(playerLocalX - transform.localPosition.x);
+
+            if (horizontalDistance <= ArriveDistance)
+            {
+                // Oyuncu tam Ã¼stte/altta (dikeyde menzil dÄ±ÅŸÄ±): yerinde yÃ¼rÃ¼meyi Ã¶nle.
+                StopMoving();
+                SetState(EnemyState.Idle);
+                PlayAnimation(BrainAnimation.Idle);
+            }
+            else
+            {
+                movement.Walk(playerLocalX);
+                SetState(EnemyState.Chase);
+                PlayAnimation(BrainAnimation.Run);
+            }
         }
 
         UpdateStateAudio();
+    }
+
+    private void HandleDamageReceived(int damage, bool isCritical)
+    {
+        if (deathHandled || health == null || health.IsDead || health.CurrentHealth <= 0f || damage <= 0)
+            return;
+
+        hurtTimer = hurtDuration;
+        patrolTimer = 0f;
+        patrolIdleTimer = 0f;
+        isPatrolIdle = false;
+        specialRecoveryTimer = 0f;
+        attackAnimationTimer = 0f;
+        StopMoving();
+        PlayAnimation(BrainAnimation.Hurt, true);
+        SetState(EnemyState.Hurt, true);
     }
 
     private void BindPlayerHealth()
     {
         Transform player = detection != null ? detection.PlayerTransform : null;
 
-        if (player == null || combat == null)
+        if (player == null)
+        {
+            boundPlayerTransform = null;
+            boundPlayerHealth = null;
             return;
+        }
 
-        if (player == boundPlayerTransform)
+        if (player == boundPlayerTransform && boundPlayerHealth != null)
             return;
 
         boundPlayerTransform = player;
@@ -310,6 +323,7 @@ public sealed class SpiderBrain : MonoBehaviour
         if (playerHealth == null)
             playerHealth = player.GetComponentInParent<PlayerHealth>();
 
+        boundPlayerHealth = playerHealth;
         combat.SetPlayerHealth(playerHealth);
     }
 
@@ -394,15 +408,14 @@ public sealed class SpiderBrain : MonoBehaviour
 
     private void PatrolOrReturn()
     {
-        SetState(EnemyState.Patrol);
-        PlayAnimation(BrainAnimation.Run);
-
         if (returningToStart)
         {
             float distance = Mathf.Abs(transform.localPosition.x - startingLocalPosition.x);
 
             if (distance > ArriveDistance)
             {
+                SetState(EnemyState.Patrol);
+                PlayAnimation(BrainAnimation.Run);
                 movement.Walk(startingLocalPosition.x);
                 return;
             }
@@ -410,20 +423,22 @@ public sealed class SpiderBrain : MonoBehaviour
             returningToStart = false;
         }
 
+        SetState(EnemyState.Patrol);
         StartPatrol();
+        PlayAnimation(movement.IsMoving ? BrainAnimation.Run : BrainAnimation.Idle);
     }
 
     private bool TrySpecialAttack(Transform player, float dt)
     {
-        if (projectilePrefab == null || projectileSpawnPoint == null || health.MaxHealth <= 0)
+        if (projectilePrefab == null || projectileSpawnPoint == null || health.MaxHealth <= 0f)
         {
             specialTimerStarted = false;
             return false;
         }
 
-        float healthPercent = (float)health.CurrentHealth / health.MaxHealth * 100f;
+        float healthPercent = health.CurrentHealth / health.MaxHealth * 100f;
 
-        // Can ilk kez eþik deðerin ALTINA düþtüyse bekleme süresini atla.
+        // Can ilk kez eÅŸik deÄŸerin ALTINA dÃ¼ÅŸtÃ¼yse bekleme sÃ¼resini atla.
         bool shouldTriggerLowHealthAttack =
             healthPercent < specialAttackHealthThreshold &&
             !lowHealthSpecialAttackUsed;
@@ -435,7 +450,7 @@ public sealed class SpiderBrain : MonoBehaviour
         }
         else if (!specialTimerStarted)
         {
-            // Normal özel saldýrý döngüsü: rastgele 4-7 saniye.
+            // Normal Ã¶zel saldÄ±rÄ± dÃ¶ngÃ¼sÃ¼: rastgele min-max saniye.
             specialAttackTimer = Random.Range(
                 specialAttackMinimumInterval,
                 specialAttackMaximumInterval);
@@ -443,7 +458,7 @@ public sealed class SpiderBrain : MonoBehaviour
             specialTimerStarted = true;
         }
 
-        // Anlýk düþük can saldýrýsý deðilse normal süreyi azalt.
+        // AnlÄ±k dÃ¼ÅŸÃ¼k can saldÄ±rÄ±sÄ± deÄŸilse normal sÃ¼reyi azalt.
         if (!shouldTriggerLowHealthAttack)
             specialAttackTimer -= dt;
 
@@ -463,6 +478,8 @@ public sealed class SpiderBrain : MonoBehaviour
         SetState(EnemyState.SpecialAttack, true);
         PlayAnimation(BrainAnimation.Attack, true);
 
+        PruneActiveProjectiles();
+
         ProjectileController projectile = Instantiate(
             projectilePrefab,
             projectileSpawnPoint.position,
@@ -471,10 +488,11 @@ public sealed class SpiderBrain : MonoBehaviour
         if (projectile != null)
         {
             projectile.OnPlayerHit += OnProjectileHit;
+            projectile.OnDestroyed += OnProjectileDestroyed;
             activeProjectiles.Add(projectile);
             projectile.Launch(direction.normalized);
 
-            // Düþük can nedeniyle yapýlan anlýk saldýrý yalnýzca bir kez gerçekleþir.
+            // DÃ¼ÅŸÃ¼k can nedeniyle yapÄ±lan anlÄ±k saldÄ±rÄ± yalnÄ±zca bir kez gerÃ§ekleÅŸir.
             if (shouldTriggerLowHealthAttack)
             {
                 lowHealthSpecialAttackUsed = true;
@@ -505,25 +523,59 @@ public sealed class SpiderBrain : MonoBehaviour
         combat.SpecialAttack(damage);
     }
 
-    // ---------- Yön ----------
+    private void OnProjectileDestroyed(ProjectileController projectile)
+    {
+        if (projectile == null)
+            return;
+
+        projectile.OnPlayerHit -= OnProjectileHit;
+        projectile.OnDestroyed -= OnProjectileDestroyed;
+        activeProjectiles.Remove(projectile);
+    }
+
+    private void PruneActiveProjectiles()
+    {
+        for (int i = activeProjectiles.Count - 1; i >= 0; i--)
+        {
+            if (activeProjectiles[i] == null)
+                activeProjectiles.RemoveAt(i);
+        }
+    }
+
+    private void ClearActiveProjectileSubscriptions()
+    {
+        for (int i = 0; i < activeProjectiles.Count; i++)
+        {
+            ProjectileController projectile = activeProjectiles[i];
+            if (projectile == null)
+                continue;
+
+            projectile.OnPlayerHit -= OnProjectileHit;
+            projectile.OnDestroyed -= OnProjectileDestroyed;
+        }
+
+        activeProjectiles.Clear();
+    }
+
+    // ---------- YÃ¶n ----------
 
     private void FacePlayer(Transform player)
     {
         float dx = player.position.x - transform.position.x;
 
         if (Mathf.Abs(dx) < FaceDeadZone)
-            return; // oyuncu tam üstündeyken titremeyi önler
+            return; // oyuncu tam Ã¼stÃ¼ndeyken titremeyi Ã¶nler
 
         SetFacing(dx > 0f);
     }
 
-    /// <summary>Devriye / baþlangýca dönüþ sýrasýnda gerçek hareket yönüne bakar.</summary>
+    /// <summary>Devriye / baÅŸlangÄ±ca dÃ¶nÃ¼ÅŸ sÄ±rasÄ±nda gerÃ§ek hareket yÃ¶nÃ¼ne bakar.</summary>
     private void FaceMovementDirection()
     {
         float x = transform.position.x;
         float dx = x - lastFaceX;
 
-        // Rigidbody2D fizik adýmýnda hareket eder; hareket yoksa yönü deðiþtirme.
+        // Rigidbody2D fizik adÄ±mÄ±nda hareket eder; hareket yoksa yÃ¶nÃ¼ deÄŸiÅŸtirme.
         if (Mathf.Abs(dx) < MoveFaceThreshold)
             return;
 
@@ -542,8 +594,8 @@ public sealed class SpiderBrain : MonoBehaviour
     // ---------- State, ses, animasyon ----------
 
     /// <summary>
-    /// State'i brain'in kendi takibiyle deðiþtirir. State deðiþince (veya restartSound true ise)
-    /// EnemyDialogue'a "kes ve bu state'in sesini çal" komutu gönderilir.
+    /// State'i brain'in kendi takibiyle deÄŸiÅŸtirir. State deÄŸiÅŸince (veya restartSound true ise)
+    /// EnemyDialogue'a "kes ve bu state'in sesini Ã§al" komutu gÃ¶nderilir.
     /// </summary>
     private void SetState(EnemyState state, bool restartSound = false)
     {
@@ -566,13 +618,12 @@ public sealed class SpiderBrain : MonoBehaviour
 
     private void PlayAnimation(BrainAnimation kind, bool restart = false)
     {
-        var animation = enemyController.Animation;
+        EnemyAnimationController animation = enemyController.Animation;
 
         if (animation == null)
             return;
 
-        // Run her karede yeniden set edilir (bool parametre, zararsýz); diðerleri sadece deðiþince.
-        if (!restart && kind != BrainAnimation.Run && currentAnimation == kind)
+        if (!restart && currentAnimation == kind)
             return;
 
         if (debugLogs && currentAnimation != kind)
@@ -616,11 +667,39 @@ public sealed class SpiderBrain : MonoBehaviour
         if (enemyController != null)
         {
             enemyController.SetState(EnemyState.Death);
-            enemyController.Animation?.PlayDeath();
-            dialogue?.Speak(EnemyState.Death, true);
 
             if (debugLogs)
                 Debug.Log("[SpiderBrain] Death", this);
+        }
+
+        // Death animation & audio are already triggered by EnemyHealth.Die()
+        // when death comes through health; avoid restarting/cutting off the clip.
+        if (health == null || !health.IsDead)
+        {
+            enemyController?.Animation?.PlayDeath();
+            dialogue?.Speak(EnemyState.Death, true);
+        }
+    }
+
+    private void OnDrawGizmosSelected()
+    {
+        float y = transform.localPosition.y;
+        float z = transform.localPosition.z;
+        Vector3 localA = new Vector3(patrolPointA, y, z);
+        Vector3 localB = new Vector3(patrolPointB, y, z);
+
+        Vector3 worldA = transform.parent != null ? transform.parent.TransformPoint(localA) : localA;
+        Vector3 worldB = transform.parent != null ? transform.parent.TransformPoint(localB) : localB;
+
+        Gizmos.color = new Color(0.2f, 0.9f, 1f, 0.85f);
+        Gizmos.DrawLine(worldA, worldB);
+        Gizmos.DrawWireSphere(worldA, 0.2f);
+        Gizmos.DrawWireSphere(worldB, 0.2f);
+
+        if (projectileSpawnPoint != null)
+        {
+            Gizmos.color = new Color(1f, 0.4f, 0.9f, 0.9f);
+            Gizmos.DrawWireSphere(projectileSpawnPoint.position, 0.1f);
         }
     }
 
