@@ -20,7 +20,7 @@ public class EnemyCombat : MonoBehaviour
         if (playerHealth == null || playerHealth.IsDead)
             return;
 
-        playerHealth.TakeDamage(enemyDefinition.AttackDamage);
+        playerHealth.TakeDamage(enemyDefinition.AttackDamage, transform.position);
     }
 
     public void SpecialAttack(int damage)
@@ -30,7 +30,7 @@ public class EnemyCombat : MonoBehaviour
         if (playerHealth == null || playerHealth.IsDead || damage <= 0)
             return;
 
-        playerHealth.TakeDamage(damage);
+        playerHealth.TakeDamage(damage, transform.position);
     }
 
     private void ResolvePlayerHealth()

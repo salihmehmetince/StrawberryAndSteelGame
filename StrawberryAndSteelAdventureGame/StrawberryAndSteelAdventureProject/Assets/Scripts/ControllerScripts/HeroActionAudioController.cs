@@ -15,8 +15,6 @@ public class HeroActionAudioController : MonoBehaviour
 
     private AudioSource audioSource;
     private HeroActionState currentState = HeroActionState.None;
-    private float lastHealth;
-    private bool hasHealthSnapshot;
 
     public HeroActionState CurrentState => currentState;
 
@@ -38,19 +36,14 @@ public class HeroActionAudioController : MonoBehaviour
         ResolveReferences();
 
         if (health != null)
-        {
-            lastHealth = health.CurrentHealth;
-            hasHealthSnapshot = health.MaxHealth > 0;
-            health.OnHealthChanged += HandleHealthChanged;
-        }
+            health.OnDamageReceived += HandleDamageReceived;
     }
 
     private void OnDisable()
     {
         if (health != null)
-            health.OnHealthChanged -= HandleHealthChanged;
+            health.OnDamageReceived -= HandleDamageReceived;
 
-        hasHealthSnapshot = false;
         currentState = HeroActionState.None;
     }
 
@@ -117,28 +110,14 @@ public class HeroActionAudioController : MonoBehaviour
         audioSource.PlayOneShot(clip, volume);
     }
 
-    private void HandleHealthChanged()
+    private void HandleDamageReceived()
     {
         if (health == null || health.MaxHealth <= 0)
             return;
 
-        float currentHealth = health.CurrentHealth;
-
-        if (!hasHealthSnapshot)
-        {
-            lastHealth = currentHealth;
-            hasHealthSnapshot = true;
-            return;
-        }
-
-        if (currentHealth < lastHealth)
-        {
-            SetState(currentHealth <= 0f
-                ? HeroActionState.Dead
-                : HeroActionState.Hurt);
-        }
-
-        lastHealth = currentHealth;
+        PlayTransitionSound(health.IsDead
+            ? HeroActionState.Dead
+            : HeroActionState.Hurt);
     }
 
     private void ResolveReferences()

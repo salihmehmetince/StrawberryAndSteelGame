@@ -35,8 +35,8 @@ MonoBehaviour:
     clip: {fileID: 8300000, guid: 4c236f2b1fc83e04ea4d16066e4fcb66, type: 3}
     volume: 0.3
   - state: 8
-    clip: {fileID: 0}
-    volume: 0.35
+    clip: {fileID: 8300000, guid: 6857c17d0b39a594298d2c0ebc09f389, type: 3}
+    volume: 0.25
   - state: 9
     clip: {fileID: 0}
     volume: 0.4

@@ -16,6 +16,10 @@ public class PlayerMovement : MonoBehaviour
     [SerializeField] private Animator animator;
     [SerializeField] private PlayerSwordAttack swordAttack;
 
+    [Header("Damage Reaction")]
+    [SerializeField, Min(0f)] private float hitKnockbackSpeed = 4.5f;
+    [SerializeField, Min(0f)] private float hitKnockbackDuration = 0.16f;
+
     private const float MovementSpeedConversion = 5f / 30f;
     private const float DashSpeedMultiplier = 3f;
 
@@ -33,11 +37,41 @@ public class PlayerMovement : MonoBehaviour
     private float dashTimer;
     private float dashCooldownTimer;
     private float dashDirection;
+    private float hitKnockbackTimer;
 
     public bool IsDashing => isDashing;
     public bool IsFacingRight => wasFacingRight;
     public float DashCooldownRemaining => dashCooldownTimer;
     public float DashCooldownDuration => PlayerActionDuration.DashCooldown;
+
+    public void ApplyDamageKnockback(Vector2 damageSourcePosition)
+    {
+        if (rb == null)
+            return;
+
+        if (isDashing)
+        {
+            isDashing = false;
+            dashTimer = 0f;
+            dashCooldownTimer = PlayerActionDuration.DashCooldown;
+
+            if (dashAfterimage != null)
+                dashAfterimage.StopAfterimages();
+        }
+
+        float horizontalDirection = transform.position.x - damageSourcePosition.x;
+        if (Mathf.Abs(horizontalDirection) <= 0.01f)
+            horizontalDirection = wasFacingRight ? -1f : 1f;
+
+        hitKnockbackTimer = Mathf.Max(
+            hitKnockbackTimer,
+            hitKnockbackDuration
+        );
+        rb.linearVelocity = new Vector2(
+            Mathf.Sign(horizontalDirection) * hitKnockbackSpeed,
+            rb.linearVelocity.y
+        );
+    }
 
     private void Awake()
     {
@@ -137,6 +171,15 @@ public class PlayerMovement : MonoBehaviour
         if (rb == null || inputHandler == null)
             return;
 
+        if (hitKnockbackTimer > 0f)
+        {
+            hitKnockbackTimer = Mathf.Max(
+                0f,
+                hitKnockbackTimer - Time.fixedDeltaTime
+            );
+            return;
+        }
+
         if (swordAttack != null && swordAttack.IsAttacking)
         {
             rb.linearVelocity = new Vector2(
@@ -191,6 +234,12 @@ public class PlayerMovement : MonoBehaviour
         if (inputHandler == null || rb == null)
             return;
 
+        if (hitKnockbackTimer > 0f)
+        {
+            inputHandler.ConsumeJump();
+            return;
+        }
+
         if (swordAttack != null && swordAttack.IsAttacking)
         {
             inputHandler.ConsumeJump();
@@ -220,6 +269,12 @@ public class PlayerMovement : MonoBehaviour
     {
         if (inputHandler == null || rb == null)
             return;
+
+        if (hitKnockbackTimer > 0f)
+        {
+            inputHandler.ConsumeDash();
+            return;
+        }
 
         if (swordAttack != null && swordAttack.IsAttacking)
         {

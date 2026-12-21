@@ -307,6 +307,8 @@ MonoBehaviour:
   inputHandler: {fileID: 883247984602243266}
   animator: {fileID: 7811618984741860344}
   swordAttack: {fileID: 3317654126890737403}
+  hitKnockbackSpeed: 4.5
+  hitKnockbackDuration: 0.16
 --- !u!114 &883247984602243266
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -407,6 +409,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5e97b18b67ab458a95960f21c81972e5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerHealth
+  heroSpriteRenderer: {fileID: 1211240777597952860}
+  playerMovement: {fileID: 4726180096080341893}
+  damageFlashColor: {r: 1, g: 0.72, b: 0.72, a: 1}
+  damageFlashDuration: 0.45
+  damageFlashCycles: 3
 --- !u!114 &910000000000000002
 MonoBehaviour:
   m_ObjectHideFlags: 0
