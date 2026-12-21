@@ -4697,6 +4697,9 @@ Transform:
   m_Children:
   - {fileID: 1061198239}
   - {fileID: 9190000000000000002}
+  - {fileID: 9201000000000000002}
+  - {fileID: 9202000000000000002}
+  - {fileID: 9203000000000000002}
   m_Father: {fileID: 690337099}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &598267573
@@ -32304,6 +32307,192 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: dcfb7ea7c160a5b438db74a0a7c39f0e, type: 3}
+--- !u!4 &9201000000000000002 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 200002, guid: c9f1a2b3d4e54f678901234567890015, type: 3}
+  m_PrefabInstance: {fileID: 9201000000000000001}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &9201000000000000001
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 593561309}
+    m_Modifications:
+    - target: {fileID: 200002, guid: c9f1a2b3d4e54f678901234567890015, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 200002, guid: c9f1a2b3d4e54f678901234567890015, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -2.44
+      objectReference: {fileID: 0}
+    - target: {fileID: 200002, guid: c9f1a2b3d4e54f678901234567890015, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 200002, guid: c9f1a2b3d4e54f678901234567890015, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 200002, guid: c9f1a2b3d4e54f678901234567890015, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 200002, guid: c9f1a2b3d4e54f678901234567890015, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 200002, guid: c9f1a2b3d4e54f678901234567890015, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 200002, guid: c9f1a2b3d4e54f678901234567890015, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 200002, guid: c9f1a2b3d4e54f678901234567890015, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 200002, guid: c9f1a2b3d4e54f678901234567890015, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 200001, guid: c9f1a2b3d4e54f678901234567890015, type: 3}
+      propertyPath: m_Name
+      value: EnemySkeletonMage
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: c9f1a2b3d4e54f678901234567890015, type: 3}
+--- !u!4 &9202000000000000002 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 200002, guid: c9f1a2b3d4e54f678901234567890016, type: 3}
+  m_PrefabInstance: {fileID: 9202000000000000001}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &9202000000000000001
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 593561309}
+    m_Modifications:
+    - target: {fileID: 200002, guid: c9f1a2b3d4e54f678901234567890016, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 14
+      objectReference: {fileID: 0}
+    - target: {fileID: 200002, guid: c9f1a2b3d4e54f678901234567890016, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -2.44
+      objectReference: {fileID: 0}
+    - target: {fileID: 200002, guid: c9f1a2b3d4e54f678901234567890016, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 200002, guid: c9f1a2b3d4e54f678901234567890016, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 200002, guid: c9f1a2b3d4e54f678901234567890016, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 200002, guid: c9f1a2b3d4e54f678901234567890016, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 200002, guid: c9f1a2b3d4e54f678901234567890016, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 200002, guid: c9f1a2b3d4e54f678901234567890016, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 200002, guid: c9f1a2b3d4e54f678901234567890016, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 200002, guid: c9f1a2b3d4e54f678901234567890016, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 200001, guid: c9f1a2b3d4e54f678901234567890016, type: 3}
+      propertyPath: m_Name
+      value: EnemySkeletonArcher
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: c9f1a2b3d4e54f678901234567890016, type: 3}
+--- !u!4 &9203000000000000002 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 200002, guid: c9f1a2b3d4e54f678901234567890017, type: 3}
+  m_PrefabInstance: {fileID: 9203000000000000001}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &9203000000000000001
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 593561309}
+    m_Modifications:
+    - target: {fileID: 200002, guid: c9f1a2b3d4e54f678901234567890017, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 19
+      objectReference: {fileID: 0}
+    - target: {fileID: 200002, guid: c9f1a2b3d4e54f678901234567890017, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -2.44
+      objectReference: {fileID: 0}
+    - target: {fileID: 200002, guid: c9f1a2b3d4e54f678901234567890017, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 200002, guid: c9f1a2b3d4e54f678901234567890017, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 200002, guid: c9f1a2b3d4e54f678901234567890017, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 200002, guid: c9f1a2b3d4e54f678901234567890017, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 200002, guid: c9f1a2b3d4e54f678901234567890017, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 200002, guid: c9f1a2b3d4e54f678901234567890017, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 200002, guid: c9f1a2b3d4e54f678901234567890017, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 200002, guid: c9f1a2b3d4e54f678901234567890017, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 200001, guid: c9f1a2b3d4e54f678901234567890017, type: 3}
+      propertyPath: m_Name
+      value: EnemySkeletonWarrior
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: c9f1a2b3d4e54f678901234567890017, type: 3}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
