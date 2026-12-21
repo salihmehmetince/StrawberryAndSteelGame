@@ -65,6 +65,7 @@ public class GameBootstrapper : MonoBehaviour
 
     private void OnSceneLoaded(Scene scene, LoadSceneMode mode)
     {
+        PlayerCharacterLevelStatsService?.InvalidateLevelStatsCache();
         EnsureMobileCooldownFeedback();
     }
 

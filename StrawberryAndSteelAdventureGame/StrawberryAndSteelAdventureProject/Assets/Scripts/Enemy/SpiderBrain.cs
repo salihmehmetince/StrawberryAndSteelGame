@@ -72,6 +72,8 @@ public sealed class SpiderBrain : MonoBehaviour
     private bool deathHandled;
     private bool isPatrolIdle;
     private string lastLoggedAnimationInfo;
+    private float debugLogTimer;
+    private Transform boundPlayerTransform;
 
     private void Start()
     {
@@ -127,6 +129,13 @@ public sealed class SpiderBrain : MonoBehaviour
     {
         if (!debugLogs || enemyController == null || enemyController.Animation == null)
             return;
+
+        debugLogTimer -= Time.deltaTime;
+
+        if (debugLogTimer > 0f)
+            return;
+
+        debugLogTimer = 0.5f;
 
         string animationInfo = enemyController.Animation.GetDebugStateDescription();
 
@@ -287,6 +296,11 @@ public sealed class SpiderBrain : MonoBehaviour
 
         if (player == null || combat == null)
             return;
+
+        if (player == boundPlayerTransform)
+            return;
+
+        boundPlayerTransform = player;
 
         PlayerHealth playerHealth = player.GetComponent<PlayerHealth>();
 

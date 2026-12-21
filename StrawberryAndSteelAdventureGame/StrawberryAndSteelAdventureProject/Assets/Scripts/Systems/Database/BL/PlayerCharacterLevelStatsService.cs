@@ -1,4 +1,5 @@
 
+using System;
 using System.Collections.Generic;
 using UnityEngine;
 
@@ -10,6 +11,16 @@ public class PlayerCharacterLevelStatsService
     private readonly PlayerHasItemService playerHasItemService;
     private readonly ItemService itemService;
     private readonly ItemStatModifierService modifierService;
+
+    // OnStatsChanged has many subscribers (all stat labels, health/mana bars,
+    // movement, health). They all ask for the same stats in the same frame.
+    // Without this cache each event triggers hundreds of synchronous SQLite
+    // queries and causes a visible hitch in combat.
+    private bool hasCachedStats;
+    private int cachedPlayerId;
+    private long cachedTotalXP;
+    private float cachedMultiplier;
+    private PlayerCharacterLevelStats cachedStats;
 
     public PlayerCharacterLevelStatsService(
         PlayerCharacterStatsService characterStatsService,
@@ -25,6 +36,14 @@ public class PlayerCharacterLevelStatsService
         this.playerHasItemService = playerHasItemService;
         this.itemService = itemService;
         this.modifierService = modifierService;
+
+        PlayerEquipmentService.EquipmentChanged += InvalidateLevelStatsCache;
+    }
+
+    public void InvalidateLevelStatsCache()
+    {
+        cachedStats = null;
+        hasCachedStats = false;
     }
 
     public PlayerCharacterLevelStats GetLevelStats(int playerId)
@@ -37,32 +56,56 @@ public class PlayerCharacterLevelStatsService
             return null;
         }
 
-        PlayerCharacterStats characterStats =
-            characterStatsService.GetStats(playerId);
-
-        if (characterStats == null)
-        {
-            Debug.LogError(
-                "GetLevelStats: PlayerCharacterStats not found. PlayerId: " +
-                playerId
-            );
-            return null;
-        }
-
-        long totalXP = characterStats.TotalXP;
+        long totalXP = -1;
         GameBootstrapper bootstrapper = GameBootstrapper.Instance;
-
-        if (bootstrapper != null &&
+        bool hasActiveSession =
+            bootstrapper != null &&
             bootstrapper.GameSession != null &&
             bootstrapper.GameSession.HasActivePlayer &&
             bootstrapper.GameSession.CurrentPlayerId == playerId &&
             bootstrapper.PlayerCharacterSession != null &&
-            bootstrapper.PlayerCharacterSession.IsXPInitialized)
-        {
+            bootstrapper.PlayerCharacterSession.IsXPInitialized;
+
+        if (hasActiveSession)
             totalXP = bootstrapper.PlayerCharacterSession.CurrentXP;
+        else
+        {
+            PlayerCharacterStats characterStats =
+                characterStatsService.GetStats(playerId);
+
+            if (characterStats == null)
+            {
+                Debug.LogError(
+                    "GetLevelStats: PlayerCharacterStats not found. PlayerId: " +
+                    playerId
+                );
+                return null;
+            }
+
+            totalXP = characterStats.TotalXP;
         }
 
-        return BuildLevelStats(playerId, totalXP, true);
+        float multiplier = GetTemporaryStatMultiplier(playerId);
+
+        if (hasCachedStats &&
+            cachedStats != null &&
+            cachedPlayerId == playerId &&
+            cachedTotalXP == totalXP &&
+            Mathf.Approximately(cachedMultiplier, multiplier))
+        {
+            return cachedStats;
+        }
+
+        PlayerCharacterLevelStats stats =
+            BuildLevelStats(playerId, totalXP, true);
+
+        hasCachedStats = true;
+        cachedPlayerId = playerId;
+        cachedTotalXP = totalXP;
+        cachedMultiplier = multiplier;
+        cachedStats = stats;
+
+        return stats;
     }
 
     public PlayerCharacterLevelStats GetLevelStats(

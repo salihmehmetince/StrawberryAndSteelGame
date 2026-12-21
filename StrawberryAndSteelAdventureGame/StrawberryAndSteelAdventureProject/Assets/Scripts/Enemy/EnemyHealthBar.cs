@@ -88,6 +88,9 @@ public class EnemyHealthBar : MonoBehaviour
             }
         }
 
+        if (Mathf.Approximately(canvasGroup.alpha, targetAlpha))
+            return;
+
         float fadeDuration = targetAlpha > canvasGroup.alpha
             ? fadeInDuration
             : fadeOutDuration;

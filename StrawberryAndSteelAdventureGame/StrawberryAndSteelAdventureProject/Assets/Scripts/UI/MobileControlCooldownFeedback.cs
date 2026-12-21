@@ -25,16 +25,20 @@ public class MobileControlCooldownFeedback : MonoBehaviour
     private PlayerSwordAttack swordAttack;
     private PlayerBowAttack bowAttack;
     private PlayerMovement playerMovement;
+    private float retryTimer;
 
     private sealed class Feedback
     {
         public string ActionName;
         public Image Fill;
+        public InputAction PressAction;
         public Func<float> GetRemaining;
         public Func<float> GetDuration;
 
         public float LocalRemaining;
         public float LocalDuration;
+        public float LastAmount = -1f;
+        public bool LastVisible;
 
         public void Tick(float deltaTime)
         {
@@ -50,8 +54,21 @@ public class MobileControlCooldownFeedback : MonoBehaviour
             if (Fill == null)
                 return;
 
-            Fill.fillAmount = amount;
-            Fill.enabled = amount > 0.001f;
+            // Writing these every frame dirties the UI canvas and rebuilds
+            // its mesh, which is a noticeable hitch on mobile.
+            if (Mathf.Abs(amount - LastAmount) > 0.001f)
+            {
+                Fill.fillAmount = amount;
+                LastAmount = amount;
+            }
+
+            bool visible = amount > 0.001f;
+
+            if (visible != LastVisible)
+            {
+                Fill.enabled = visible;
+                LastVisible = visible;
+            }
         }
 
         public void StartLocalCooldown(float duration)
@@ -66,21 +83,51 @@ public class MobileControlCooldownFeedback : MonoBehaviour
         EnsureCircleSprite();
         BuildFeedbacks();
         CachePlayerComponents();
+        CacheInputActions();
     }
 
     private void Update()
     {
-        CachePlayerComponents();
+        // Scene/search lookups are expensive. Retry at a low frequency only
+        // while references are missing instead of doing it every frame.
+        if (playerInput == null ||
+            transformationController == null ||
+            swordAttack == null ||
+            bowAttack == null ||
+            playerMovement == null)
+        {
+            retryTimer -= Time.deltaTime;
+
+            if (retryTimer <= 0f)
+            {
+                retryTimer = 0.5f;
+                CachePlayerComponents();
+                CacheInputActions();
+            }
+        }
 
         foreach (Feedback feedback in feedbacks.Values)
         {
             if (feedback.GetRemaining == null &&
-                WasActionPressed(feedback.ActionName))
+                WasActionPressed(feedback.PressAction))
             {
                 feedback.StartLocalCooldown(feedback.LocalDuration);
             }
 
             feedback.Tick(Time.deltaTime);
+        }
+    }
+
+    private void CacheInputActions()
+    {
+        if (playerInput == null || playerInput.actions == null)
+            return;
+
+        foreach (Feedback feedback in feedbacks.Values)
+        {
+            if (feedback.PressAction == null)
+                feedback.PressAction =
+                    playerInput.actions.FindAction(feedback.ActionName, false);
         }
     }
 
@@ -242,14 +289,8 @@ public class MobileControlCooldownFeedback : MonoBehaviour
             playerMovement = player.GetComponent<PlayerMovement>();
     }
 
-    private bool WasActionPressed(string actionName)
+    private static bool WasActionPressed(InputAction action)
     {
-        if (playerInput == null || playerInput.actions == null)
-            return false;
-
-        InputAction action =
-            playerInput.actions.FindAction(actionName, false);
-
         return action != null && action.enabled && action.WasPressedThisFrame();
     }
 

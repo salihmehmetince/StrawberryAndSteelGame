@@ -12,6 +12,7 @@ public class PlayerHealthBarController : MonoBehaviour
     [SerializeField] private TextMeshProUGUI healthPercentageText;
 
     private PlayerHealth playerHealth;
+    private float bindRetryTimer;
 
     private void OnEnable()
     {
@@ -21,8 +22,16 @@ public class PlayerHealthBarController : MonoBehaviour
 
     private void Update()
     {
-        if (playerHealth == null)
-            BindPlayerHealth();
+        if (playerHealth != null)
+            return;
+
+        bindRetryTimer -= Time.deltaTime;
+
+        if (bindRetryTimer > 0f)
+            return;
+
+        bindRetryTimer = 0.5f;
+        BindPlayerHealth();
     }
 
     private void OnDisable()
