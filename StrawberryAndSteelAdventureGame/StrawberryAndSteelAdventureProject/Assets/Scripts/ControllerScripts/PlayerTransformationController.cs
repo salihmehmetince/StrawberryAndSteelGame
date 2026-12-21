@@ -7,6 +7,7 @@ public class PlayerTransformationController : MonoBehaviour
 
     [Header("References")]
     [SerializeField] private PlayerInputHandler inputHandler;
+    [SerializeField] private HeroActionAudioController actionAudioController;
 
     private float transformationTimeRemaining;
     private float cooldownTimeRemaining;
@@ -24,6 +25,9 @@ public class PlayerTransformationController : MonoBehaviour
     {
         if (inputHandler == null)
             inputHandler = GetComponent<PlayerInputHandler>();
+
+        if (actionAudioController == null)
+            actionAudioController = GetComponent<HeroActionAudioController>();
     }
 
     private void Update()
@@ -75,6 +79,11 @@ public class PlayerTransformationController : MonoBehaviour
         characterSession.SetTemporaryStatMultiplier(
             TransformationStatMultiplier
         );
+
+        if (actionAudioController != null)
+            actionAudioController.PlayTransitionSound(
+                HeroActionState.Transforming
+            );
 
         OnTransformationStarted?.Invoke();
         return true;
