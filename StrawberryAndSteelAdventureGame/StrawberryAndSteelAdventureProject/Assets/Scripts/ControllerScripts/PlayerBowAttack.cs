@@ -41,6 +41,7 @@ public class PlayerBowAttack : MonoBehaviour
     private bool arrowFired;
 
     private float attackCooldownTimer;
+    private float lastCooldownDuration;
     private float previousAnimatorSpeed = 1f;
 
     private int currentAttackDamage;
@@ -48,6 +49,8 @@ public class PlayerBowAttack : MonoBehaviour
     private Coroutine attackCoroutine;
 
     public bool IsAttacking => isAttacking;
+    public float CooldownRemaining => attackCooldownTimer;
+    public float CooldownDuration => lastCooldownDuration;
 
     private float FireNormalizedTime =>
         animationLength > 0f ? Mathf.Clamp01(fireTime / animationLength) : 0.5f;
@@ -124,6 +127,7 @@ public class PlayerBowAttack : MonoBehaviour
         float attackSpeed = Mathf.Max(0.01f, stats.AttackSpeed);
 
         attackCooldownTimer = Mathf.Max(MinimumCooldown, baseCooldown / attackSpeed);
+        lastCooldownDuration = attackCooldownTimer;
 
         currentAttackDamage = Mathf.Max(0, Mathf.RoundToInt(stats.RangedAttack));
 

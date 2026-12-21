@@ -20499,9 +20499,9 @@ RectTransform:
   - {fileID: 658017937}
   - {fileID: 1250816254}
   - {fileID: 1711368188}
+  - {fileID: 832473124}
   - {fileID: 1982565999}
   - {fileID: 1881421615}
-  - {fileID: 832473124}
   m_Father: {fileID: 450979971}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}

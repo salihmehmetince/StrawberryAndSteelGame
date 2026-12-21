@@ -1,5 +1,6 @@
 
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class GameBootstrapper : MonoBehaviour
 {
@@ -53,6 +54,29 @@ public class GameBootstrapper : MonoBehaviour
         InitializeSession();
         InitializeDatabase();
         InitializeRepositoriesAndServices();
+
+        SceneManager.sceneLoaded += OnSceneLoaded;
+    }
+
+    private void Start()
+    {
+        EnsureMobileCooldownFeedback();
+    }
+
+    private void OnSceneLoaded(Scene scene, LoadSceneMode mode)
+    {
+        EnsureMobileCooldownFeedback();
+    }
+
+    private static void EnsureMobileCooldownFeedback()
+    {
+        GameObject controls = GameObject.Find("Controls");
+
+        if (controls == null ||
+            controls.GetComponent<MobileControlCooldownFeedback>() != null)
+            return;
+
+        controls.AddComponent<MobileControlCooldownFeedback>();
     }
 
     private void InitializeSession()
@@ -252,6 +276,8 @@ public class GameBootstrapper : MonoBehaviour
 
     private void OnDestroy()
     {
+        SceneManager.sceneLoaded -= OnSceneLoaded;
+
         if (Instance != this)
             return;
 

@@ -36,6 +36,8 @@ public class PlayerMovement : MonoBehaviour
 
     public bool IsDashing => isDashing;
     public bool IsFacingRight => wasFacingRight;
+    public float DashCooldownRemaining => dashCooldownTimer;
+    public float DashCooldownDuration => PlayerActionDuration.DashCooldown;
 
     private void Awake()
     {

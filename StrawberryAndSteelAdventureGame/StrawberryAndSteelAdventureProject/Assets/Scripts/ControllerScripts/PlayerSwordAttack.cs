@@ -38,6 +38,7 @@ public class PlayerSwordAttack : MonoBehaviour
     private bool hitPerformed;
 
     private float attackCooldownTimer;
+    private float lastCooldownDuration;
     private float previousAnimatorSpeed = 1f;
 
     private int currentAttackDamage;
@@ -48,6 +49,8 @@ public class PlayerSwordAttack : MonoBehaviour
     private readonly Collider2D[] hitBuffer = new Collider2D[16];
 
     public bool IsAttacking => isAttacking;
+    public float CooldownRemaining => attackCooldownTimer;
+    public float CooldownDuration => lastCooldownDuration;
 
     private void Awake()
     {
@@ -124,6 +127,7 @@ public class PlayerSwordAttack : MonoBehaviour
             MinimumCooldown,
             PlayerActionDuration.SwordAttackCooldown / attackSpeed
         );
+        lastCooldownDuration = attackCooldownTimer;
 
         currentAttackDamage = Mathf.Max(0, Mathf.RoundToInt(stats.Attack));
 

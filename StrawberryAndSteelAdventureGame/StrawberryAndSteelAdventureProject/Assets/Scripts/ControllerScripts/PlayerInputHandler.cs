@@ -13,6 +13,7 @@ public class PlayerInputHandler : MonoBehaviour
     private bool transformPressed;
     private bool dashPressed;
     private bool interactPressed;
+    private float interactPressedAt;
     private bool castSpellPressed;
     private bool pausePressed;
 
@@ -92,7 +93,10 @@ public class PlayerInputHandler : MonoBehaviour
     public void OnInteract(InputValue value)
     {
         if (value.isPressed)
+        {
             interactPressed = true;
+            interactPressedAt = Time.time;
+        }
     }
 
     // Tek aktif büyü: T / Gamepad Left Shoulder.
@@ -146,9 +150,16 @@ public class PlayerInputHandler : MonoBehaviour
 
     public bool ConsumeInteract()
     {
-        bool pressed = interactPressed;
+        if (!interactPressed)
+            return false;
+
         interactPressed = false;
-        return pressed;
+
+        // A press is only valid for a short window. Otherwise a press made at
+        // the level start would stay latched and trigger the exit portal on
+        // first contact much later.
+        return Time.time - interactPressedAt <=
+            PlayerActionDuration.InteractCooldown;
     }
 
     public bool ConsumeCastSpell()
@@ -187,6 +198,7 @@ public class PlayerInputHandler : MonoBehaviour
         transformPressed = false;
         dashPressed = false;
         interactPressed = false;
+        interactPressedAt = 0f;
         castSpellPressed = false;
         pausePressed = false;
 
